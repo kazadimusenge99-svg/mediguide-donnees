@@ -1,33 +1,33 @@
 {
- "dateActualites": "29 novembre 2026",
- "dateIsoActualites": "2026-11-29",
+ "dateActualites": "30 novembre 2026",
+ "dateIsoActualites": "2026-11-30",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · MOVEMBER, SANTÉ DES HOMMES",
-   "titre": "Cancer de la prostate",
-   "lieu": "Monde · Afrique subsaharienne · RDC",
-   "chiffre": "1,47 million de nouveaux cas et 397 000 décès dans le monde (CIRC, GLOBOCAN 2022)",
-   "texte": "Le mois de Movember, consacré à la santé des hommes, s'achève demain. Le cancer de la prostate est le cancer le plus fréquent de l'homme en Afrique subsaharienne ; il y est souvent découvert au stade de métastases osseuses.",
+   "etiquette": "SUJET DU JOUR · EBOLA : 6 000 DÉCÈS EN RDC",
+   "titre": "Ebola : cap des 6 000",
+   "lieu": "RDC (8 provinces) · essai vaccinal en Ouganda",
+   "chiffre": "12 254 cas confirmés et 6 025 décès en RDC (données gouvernementales du 28/11/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, déclarée le 15 mai, a franchi le cap des 6 000 décès : c'est la pire de l'histoire de la RDC. Le 27 novembre, l'Ouganda a lancé le premier essai africain d'un vaccin à ARN messager contre ce virus.",
    "details": [
-    "Selon le CIRC (GLOBOCAN 2022), 1 467 854 nouveaux cas et 397 430 décès par an dans le monde, dont environ 103 000 nouveaux cas en Afrique ; la Commission du Lancet sur le cancer de la prostate prévoit un doublement des cas d'ici 2040, surtout dans les pays à revenu faible ou intermédiaire",
-    "Nouveau : une étude suédoise publiée dans JAMA Network Open (59 067 hommes) montre qu'un score de risque génétique affine le risque chez les hommes ayant un PSA entre 1 et 3 ng/ml (risque à 10 ans de 3,0 % à 9,4 % selon le score) ; ces tests ne sont pas disponibles en routine en RDC, mais l'âge, l'ascendance africaine et les antécédents familiaux restent des facteurs de risque majeurs",
-    "Informer les hommes et discuter un dépistage individuel (PSA et toucher rectal) à partir de 50 ans, dès 45 ans en cas d'ascendance africaine ou d'antécédents familiaux ; un PSA s'interprète selon l'âge et peut être élevé par une infection ou une rétention",
-    "Penser au cancer devant des troubles urinaires de l'homme âgé, une hématurie, des douleurs osseuses (dos, bassin), une anémie ou une insuffisance rénale : toucher rectal, PSA, créatinine, et orientation pour biopsie",
-    "Urgence : douleur du dos avec faiblesse des jambes ou troubles sphinctériens = compression médullaire : dexaméthasone 16 mg par jour sans attendre et transfert immédiat",
-    "Forme métastatique : la suppression des androgènes (orchidectomie bilatérale, peu coûteuse et immédiate, ou agoniste de la LH-RH avec bicalutamide au début) contrôle la maladie pendant des années ; associer antalgiques et soins de support dès le diagnostic"
+    "Bilan gouvernemental publié le 28 novembre : 12 254 cas confirmés, 6 025 décès (létalité d'environ 49 %) et 3 387 guérisons dans 8 provinces ; l'Ituri et le Nord-Kivu concentrent 94,5 % des cas confirmés",
+    "Selon l'Africa CDC, plus de 60 % des décès surviennent hors des centres de traitement, et une analyse d'images satellite de Reuters suggère une sous-estimation des décès dans deux des zones les plus touchées : beaucoup de malades arrivent tard ou ne sont pas pris en charge",
+    "Nouveau : l'Institut de recherche sur les virus de l'Ouganda (UVRI) teste à Entebbe le vaccin à ARNm mRNA-1469 (Moderna) chez 224 volontaires de 1 à 65 ans (phase I, sécurité et réponse immunitaire, première évaluation chez l'enfant) ; ce candidat a été retenu par un groupe consultatif de l'OMS pour l'essai de vaccination en anneau TUMAINI en RDC",
+    "Il n'existe toujours ni vaccin ni traitement homologué contre le virus Bundibugyo ; des soins de soutien précoces (réhydratation orale ou IV, correction des troubles électrolytiques, traitement de la douleur, de la fièvre et des infections associées) améliorent nettement la survie",
+    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte et orientation vers un centre de traitement ; faire aussi un TDR paludisme",
+    "Protéger les soignants : hygiène des mains, triage à l'entrée de chaque structure, aucun soin sans EPI adapté ; encourager les enterrements dignes et sécurisés et le suivi des contacts pendant 21 jours"
    ],
-   "couleur": "#1A237E",
-   "icone": "🎗️",
-   "pathologie": 234,
-   "source": "CIRC, fiche GLOBOCAN 2022 « Prostate » (v1.1) ; The Lancet, Commission sur le cancer de la prostate du 04/04/2024 ; JAMA Network Open, étude de l'Institut Karolinska relayée le 25/11/2026",
-   "pictogramme": "ruban"
+   "couleur": "#B71C1C",
+   "icone": "🦠",
+   "pathologie": 63,
+   "source": "Gouvernement de la RDC, données du 28/11/2026 (Reuters ; Al Jazeera du 29/11/2026) ; UVRI et ministère de la Santé de l'Ouganda, annonce du 27/11/2026 (Al Jazeera du 28/11/2026 ; Xinhua du 29/11/2026) ; Africa CDC",
+   "pictogramme": "virus"
   },
   {
-   "etiquette": "1er DÉCEMBRE · JOURNÉE MONDIALE DU SIDA",
+   "etiquette": "DEMAIN · JOURNÉE MONDIALE DU SIDA",
    "titre": "Journée du sida",
    "lieu": "Monde · RDC",
    "chiffre": "1,2 million de nouvelles infections et 570 000 décès en 2025 (ONUSIDA, 24/11/2026)",
-   "texte": "La Journée mondiale du sida aura lieu lundi 1er décembre ; l'ONUSIDA rappelle que près de 9 millions de personnes vivant avec le VIH n'ont toujours pas accès au traitement.",
+   "texte": "La Journée mondiale du sida a lieu demain, 1er décembre ; l'ONUSIDA rappelle que près de 9 millions de personnes vivant avec le VIH n'ont toujours pas accès au traitement.",
    "details": [
     "32,1 millions de personnes reçoivent un traitement antirétroviral ; environ 5 millions ignorent leur séropositivité",
     "Profiter de la journée pour proposer le dépistage du VIH à chaque contact (CPN, tuberculose, IST, malnutrition, hospitalisation) et confirmer tout test réactif selon l'algorithme national",
@@ -41,26 +41,6 @@
    "pictogramme": "ruban"
   },
   {
-   "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola Bundibugyo",
-   "lieu": "RDC (8 provinces) · Kenya · cas importé au Nigeria",
-   "chiffre": "12 021 cas confirmés et 5 904 décès en RDC (données gouvernementales du 26/11/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus grande épidémie d'Ebola jamais enregistrée en RDC, reste une urgence de santé publique de portée internationale ; l'OMS a publié le 25 novembre des recommandations actualisées demandant plus de sécurité pour la riposte et des essais accélérés de vaccins et de traitements.",
-   "details": [
-    "RDC au 26 novembre : 12 021 cas confirmés dont 5 904 décès (létalité environ 49 %) dans 69 zones de santé de 8 provinces : Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud-Ubangi et Nord-Ubangi ; l'Ituri, épicentre, compte 8 140 cas confirmés et 3 843 décès",
-    "Recommandations temporaires de l'OMS (25 novembre, après le 3e Comité d'urgence du 17 novembre) : intensifier la riposte là où la transmission communautaire augmente, réduire le délai entre début des symptômes, diagnostic et soins de support, accélérer les essais cliniques ; pas de restriction des voyages ni du commerce",
-    "Selon l'Africa CDC, sur 10 659 cas confirmés (semaines 19 à 45), seuls 1 146 figuraient sur les listes de contacts : de nombreux malades sont identifiés tard, d'où l'importance du triage de tout patient fébrile",
-    "Hors RDC : Ouganda (épidémie terminée), Kenya (9 cas confirmés, dernier patient sorti le 11 novembre), Nigeria (1 cas importé, contacts sortis de quarantaine le 13 novembre)",
-    "Aucun vaccin ni traitement homologué contre le virus Bundibugyo ; deux vaccins candidats doivent être évalués dans l'essai TUMAINI à Bunia ; des soins de soutien précoces (réhydratation, correction des troubles électrolytiques) améliorent nettement la survie",
-    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte ; faire aussi un TDR paludisme"
-   ],
-   "couleur": "#B71C1C",
-   "icone": "🦠",
-   "pathologie": 63,
-   "source": "Gouvernement de la RDC, données du 26/11/2026 (ONU Info ; allAfrica du 27/11/2026) ; OMS, recommandations actualisées du 25/11/2026 (communiqué du 27/11/2026) ; ECDC, point du 25/11/2026 ; Africa CDC",
-   "pictogramme": "virus"
-  },
-  {
    "etiquette": "ÉPIDÉMIE EN HAUSSE",
    "titre": "Choléra en RDC",
    "lieu": "RDC · Nord-Kivu et Sud-Kivu en tête · cas à Kinshasa",
@@ -68,7 +48,7 @@
    "texte": "L'OMS qualifie l'épidémie de choléra en RDC de pire depuis des décennies ; en semaine 44, 2 083 nouveaux cas et 46 décès, avec des cas le long du fleuve Congo et à Kinshasa.",
    "details": [
     "Cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès ; semaine 44 : 2 083 cas (−4,7 % par rapport à la semaine 43) et 46 décès, létalité 2,2 % ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
-    "Sud-Kivu en semaine 46 : 584 cas et 7 décès (20 cas de plus que la semaine précédente, Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; à Lwindi (Mwenga), la société civile signale près de 50 décès parmi les déplacés",
+    "Sud-Kivu en semaine 46 : 584 cas et 7 décès (Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; la société civile signale 105 cas dont 57 décès à Kasika et Kilimbwe (Lwindi, Mwenga) du 5 au 21 novembre, chiffres non officiels",
     "Kinshasa : 3 cas signalés à Kingabwa début novembre ; campagne de vaccination orale visant environ 2 millions de personnes à Kinshasa et à Brazzaville",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
     "Chloration de l'eau, désinfection des selles et vomissements (solutions chlorées 0,05 % et 0,5 %), notification immédiate de tout cas suspect"
@@ -76,8 +56,26 @@
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Actualite.cd du 28/11/2026",
+   "source": "OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe)",
    "pictogramme": "goutte"
+  },
+  {
+   "etiquette": "ÉPIDÉMIES EN AFRIQUE",
+   "titre": "Rougeole",
+   "lieu": "Monde · 28 pays africains en flambée",
+   "chiffre": "72 000 décès et 9,8 millions de cas dans le monde en 2025 (OMS, 27/11/2026)",
+   "texte": "Le rapport de l'OMS du 27 novembre signale 28 flambées importantes de rougeole dans la Région africaine en 2025 ; la RDC reste très touchée.",
+   "details": [
+    "59 pays ont connu des flambées importantes en 2025, dont 28 dans la Région africaine ; 11 pays auparavant indemnes ont perdu leur statut d'élimination ; la RDC a dépassé 108 000 cas suspects et 1 390 décès de janvier à juillet 2026 (MSF, août 2026)",
+    "Suspecter la rougeole devant fièvre + éruption maculopapuleuse + toux, rhume ou conjonctivite ; notifier chaque cas et isoler l'enfant (contagieux 4 jours avant et après l'éruption)",
+    "Traiter : vitamine A à J1 et J2 (50 000 UI avant 6 mois, 100 000 UI de 6 à 11 mois, 200 000 UI à partir de 12 mois), dépister la malnutrition (PB, œdèmes), traiter tôt pneumonie, diarrhée et atteinte oculaire",
+    "Prévenir : vérifier le carnet à chaque contact et rattraper RR1 (9 mois) et RR2 (15-18 mois) ; en épidémie ou à l'hospitalisation, vacciner dès 6 mois (dose supplémentaire)"
+   ],
+   "couleur": "#AD1457",
+   "icone": "💉",
+   "pathologie": 12,
+   "source": "OMS, communiqué « Historic low in measles deaths, but immunization gaps threaten progress » du 27/11/2026 ; MSF, données de janvier à juillet 2026 (août 2026)",
+   "pictogramme": "seringue"
   },
   {
    "etiquette": "SURVEILLANCE",
