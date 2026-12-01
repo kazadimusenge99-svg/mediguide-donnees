@@ -1,44 +1,44 @@
 {
- "dateActualites": "30 novembre 2026",
- "dateIsoActualites": "2026-11-30",
+ "dateActualites": "1er décembre 2026",
+ "dateIsoActualites": "2026-12-01",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · EBOLA : 6 000 DÉCÈS EN RDC",
-   "titre": "Ebola : cap des 6 000",
-   "lieu": "RDC (8 provinces) · essai vaccinal en Ouganda",
-   "chiffre": "12 254 cas confirmés et 6 025 décès en RDC (données gouvernementales du 28/11/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, déclarée le 15 mai, a franchi le cap des 6 000 décès : c'est la pire de l'histoire de la RDC. Le 27 novembre, l'Ouganda a lancé le premier essai africain d'un vaccin à ARN messager contre ce virus.",
+   "etiquette": "SUJET DU JOUR · JOURNÉE MONDIALE DU SIDA",
+   "titre": "Sida : l'accès d'abord",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "Plus de 189 000 personnes ont reçu une première injection de lénacapavir (Fonds mondial, novembre 2026)",
+   "texte": "Pour la Journée mondiale du sida, sur le thème « Mettre fin au sida commence par l'accès », l'OMS appelle à garantir à tous la prévention, le dépistage et le traitement du VIH. Les premières doses de lénacapavir générique, injection préventive deux fois par an, sont arrivées en Zambie le 25 novembre.",
    "details": [
-    "Bilan gouvernemental publié le 28 novembre : 12 254 cas confirmés, 6 025 décès (létalité d'environ 49 %) et 3 387 guérisons dans 8 provinces ; l'Ituri et le Nord-Kivu concentrent 94,5 % des cas confirmés",
-    "Selon l'Africa CDC, plus de 60 % des décès surviennent hors des centres de traitement, et une analyse d'images satellite de Reuters suggère une sous-estimation des décès dans deux des zones les plus touchées : beaucoup de malades arrivent tard ou ne sont pas pris en charge",
-    "Nouveau : l'Institut de recherche sur les virus de l'Ouganda (UVRI) teste à Entebbe le vaccin à ARNm mRNA-1469 (Moderna) chez 224 volontaires de 1 à 65 ans (phase I, sécurité et réponse immunitaire, première évaluation chez l'enfant) ; ce candidat a été retenu par un groupe consultatif de l'OMS pour l'essai de vaccination en anneau TUMAINI en RDC",
-    "Il n'existe toujours ni vaccin ni traitement homologué contre le virus Bundibugyo ; des soins de soutien précoces (réhydratation orale ou IV, correction des troubles électrolytiques, traitement de la douleur, de la fièvre et des infections associées) améliorent nettement la survie",
-    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte et orientation vers un centre de traitement ; faire aussi un TDR paludisme",
-    "Protéger les soignants : hygiène des mains, triage à l'entrée de chaque structure, aucun soin sans EPI adapté ; encourager les enterrements dignes et sécurisés et le suivi des contacts pendant 21 jours"
-   ],
-   "couleur": "#B71C1C",
-   "icone": "🦠",
-   "pathologie": 63,
-   "source": "Gouvernement de la RDC, données du 28/11/2026 (Reuters ; Al Jazeera du 29/11/2026) ; UVRI et ministère de la Santé de l'Ouganda, annonce du 27/11/2026 (Al Jazeera du 28/11/2026 ; Xinhua du 29/11/2026) ; Africa CDC",
-   "pictogramme": "virus"
-  },
-  {
-   "etiquette": "DEMAIN · JOURNÉE MONDIALE DU SIDA",
-   "titre": "Journée du sida",
-   "lieu": "Monde · RDC",
-   "chiffre": "1,2 million de nouvelles infections et 570 000 décès en 2025 (ONUSIDA, 24/11/2026)",
-   "texte": "La Journée mondiale du sida a lieu demain, 1er décembre ; l'ONUSIDA rappelle que près de 9 millions de personnes vivant avec le VIH n'ont toujours pas accès au traitement.",
-   "details": [
-    "32,1 millions de personnes reçoivent un traitement antirétroviral ; environ 5 millions ignorent leur séropositivité",
-    "Profiter de la journée pour proposer le dépistage du VIH à chaque contact (CPN, tuberculose, IST, malnutrition, hospitalisation) et confirmer tout test réactif selon l'algorithme national",
-    "Test positif : TLD le jour même ou dans les 7 jours, dépistage de la tuberculose, recherche d'une maladie avancée (CD4 < 200) et cotrimoxazole si indiqué",
-    "Prévention : préservatifs, PrEP pour les personnes à risque élevé, PEP dans les 72 heures, traitement immédiat de la femme enceinte"
+    "En 2025, 1,2 million de nouvelles infections et 570 000 décès liés au sida ; 32,1 millions de personnes sont sous traitement antirétroviral, mais environ 9 millions n'y ont toujours pas accès (ONUSIDA, 24/11/2026)",
+    "Nouveau : le lénacapavir générique, recommandé par l'OMS pour la PrEP, devrait coûter environ 55 dollars US par personne et par an ; plus de 189 000 personnes ont reçu une première dose et 24 pays devraient en avoir reçu d'ici fin 2026 (OMS et Fonds mondial)",
+    "En RDC, le PNLS a retenu le thème « Jeunesse engagée, prévention renforcée vers une RDC sans sida d'ici 2030 » : proposer le dépistage du VIH à chaque contact (CPN, tuberculose, IST, malnutrition, hospitalisation, violences sexuelles) et confirmer tout test réactif selon l'algorithme national",
+    "Test positif : TLD (ténofovir + lamivudine + dolutégravir) le jour même ou dans les 7 jours, dépistage de la tuberculose, recherche d'une maladie avancée (CD4 < 200, stade 3 ou 4) et cotrimoxazole si indiqué ; charge virale à 6 mois puis chaque année",
+    "Prévention : préservatifs, PrEP orale (ou injectable selon la disponibilité nationale) pour les personnes à risque élevé, PEP dans les 72 heures, traitement immédiat de la femme enceinte et prophylaxie du nouveau-né"
    ],
    "couleur": "#C62828",
    "icone": "🎗️",
    "pathologie": 6,
-   "source": "ONUSIDA, rapport « Mettre fin au sida commence par l'accès » du 24/11/2026",
+   "source": "OMS, déclaration du 30/11/2026 et campagne Journée mondiale du sida 2026 ; Fonds mondial, communiqué du 25/11/2026 ; ONUSIDA, rapport du 24/11/2026 ; PNLS (Radio Okapi du 29/11/2026)",
    "pictogramme": "ruban"
+  },
+  {
+   "etiquette": "ALERTE · URGENCE INTERNATIONALE",
+   "titre": "Ebola : essai vaccinal",
+   "lieu": "RDC (8 provinces) · Ituri épicentre",
+   "chiffre": "12 254 cas confirmés et 6 025 décès (gouvernement de la RDC, 28/11/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo a dépassé 6 000 décès ; le 30 novembre, les premiers participants ont reçu à Bunia le vaccin ChAdOx1 BDBV, premier candidat conçu contre ce virus testé pour son efficacité.",
+   "details": [
+    "Bilan gouvernemental du 28 novembre : 12 254 cas confirmés, 6 025 décès (létalité proche de 50 %) et 3 387 guérisons ; l'OMS a confirmé le 18 novembre que l'épidémie reste une urgence de santé publique de portée internationale",
+    "Le vaccin ChAdOx1 BDBV (Université d'Oxford, Serum Institute of India) rejoint l'essai de phase 2/3 TUMAINI, par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
+    "Les violences ralentissent la riposte en Ituri et au Nord-Kivu : de nombreux malades arrivent tard ou meurent hors des centres de traitement",
+    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme",
+    "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), triage à l'entrée de chaque structure, enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
+   ],
+   "couleur": "#B71C1C",
+   "icone": "🦠",
+   "pathologie": 63,
+   "source": "Gouvernement de la RDC, données du 28/11/2026 (Xinhua du 30/11/2026 ; ONU Info, novembre 2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026",
+   "pictogramme": "virus"
   },
   {
    "etiquette": "ÉPIDÉMIE EN HAUSSE",
