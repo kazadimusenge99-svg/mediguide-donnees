@@ -1,43 +1,61 @@
 {
- "dateActualites": "1er décembre 2026",
- "dateIsoActualites": "2026-12-01",
+ "dateActualites": "2 décembre 2026",
+ "dateIsoActualites": "2026-12-02",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · JOURNÉE MONDIALE DU SIDA",
-   "titre": "Sida : l'accès d'abord",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "Plus de 189 000 personnes ont reçu une première injection de lénacapavir (Fonds mondial, novembre 2026)",
-   "texte": "Pour la Journée mondiale du sida, sur le thème « Mettre fin au sida commence par l'accès », l'OMS appelle à garantir à tous la prévention, le dépistage et le traitement du VIH. Les premières doses de lénacapavir générique, injection préventive deux fois par an, sont arrivées en Zambie le 25 novembre.",
+   "etiquette": "SUJET DU JOUR · EL NIÑO, URGENCE SANITAIRE",
+   "titre": "El Niño : alerte santé",
+   "lieu": "Monde · Afrique de l'Est et centrale · RDC",
+   "chiffre": "Urgence sanitaire de grade 3 d'octobre 2026 à septembre 2027 (OMS, COP31, novembre 2026)",
+   "texte": "Pour la première fois, l'OMS a classé les effets sanitaires attendus d'un épisode El Niño comme une urgence de grade 3. Le phénomène, qui pourrait être l'un des plus intenses depuis 1950, devrait culminer vers décembre 2026 et durer au moins jusqu'en février 2027.",
    "details": [
-    "En 2025, 1,2 million de nouvelles infections et 570 000 décès liés au sida ; 32,1 millions de personnes sont sous traitement antirétroviral, mais environ 9 millions n'y ont toujours pas accès (ONUSIDA, 24/11/2026)",
-    "Nouveau : le lénacapavir générique, recommandé par l'OMS pour la PrEP, devrait coûter environ 55 dollars US par personne et par an ; plus de 189 000 personnes ont reçu une première dose et 24 pays devraient en avoir reçu d'ici fin 2026 (OMS et Fonds mondial)",
-    "En RDC, le PNLS a retenu le thème « Jeunesse engagée, prévention renforcée vers une RDC sans sida d'ici 2030 » : proposer le dépistage du VIH à chaque contact (CPN, tuberculose, IST, malnutrition, hospitalisation, violences sexuelles) et confirmer tout test réactif selon l'algorithme national",
-    "Test positif : TLD (ténofovir + lamivudine + dolutégravir) le jour même ou dans les 7 jours, dépistage de la tuberculose, recherche d'une maladie avancée (CD4 < 200, stade 3 ou 4) et cotrimoxazole si indiqué ; charge virale à 6 mois puis chaque année",
-    "Prévention : préservatifs, PrEP orale (ou injectable selon la disponibilité nationale) pour les personnes à risque élevé, PEP dans les 72 heures, traitement immédiat de la femme enceinte et prophylaxie du nouveau-né"
+    "L'OMM estime à près de 100 % la probabilité qu'El Niño persiste jusqu'en février 2027, avec un pic des températures du Pacifique vers décembre 2026 ; l'OMS a activé une réponse de grade 3, son niveau le plus élevé, pour la période d'octobre 2026 à septembre 2027",
+    "Selon l'analyse de l'OMS, l'Afrique de l'Est et l'Afrique centrale sont exposées à un risque élevé à très élevé d'inondations, l'Afrique australe à la sécheresse ; les principaux risques sont le choléra et les autres maladies hydriques, le paludisme, la dengue, la fièvre jaune, la fièvre de la vallée du Rift, la malnutrition et les maladies liées à la chaleur",
+    "En RDC, ces risques s'ajoutent à une épidémie de choléra déjà historique, à Ebola et à une insécurité alimentaire record : anticiper dès maintenant les stocks de SRO, Ringer lactate, TDR, CTA, artésunate injectable, ATPE et solutions chlorées",
+    "Après des pluies ou des inondations : tester par TDR toute fièvre et traiter sans délai (CTA, artésunate si signes de gravité), réhydrater précocement toute diarrhée aqueuse et notifier immédiatement tout cas suspect de choléra",
+    "Dépister la malnutrition chez chaque enfant de 6 à 59 mois (PB, œdèmes), promouvoir les moustiquaires imprégnées, l'eau chlorée et le lavage des mains, et protéger nourrissons, personnes âgées et malades chroniques lors des fortes chaleurs (hydratation, refroidissement immédiat en cas de coup de chaleur)"
    ],
-   "couleur": "#C62828",
-   "icone": "🎗️",
+   "couleur": "#004D40",
+   "icone": "🌊",
+   "pathologie": 1,
+   "source": "OMS, classement en urgence de grade 3 annoncé à la COP31 (BioBioChile du 12/11/2026 ; ONU Info, novembre 2026) ; OMM, mise à jour El Niño d'octobre 2026 (La Jornada du 08/10/2026) ; OMS, analyse de la situation sanitaire mondiale liée à El Niño (septembre 2026)",
+   "pictogramme": "globe"
+  },
+  {
+   "etiquette": "NOUVEAU RAPPORT OMS",
+   "titre": "Accès aux médicaments",
+   "lieu": "Monde · Région africaine",
+   "chiffre": "Traitement du VIH : 83 % de couverture dans la Région africaine, 78 % dans le monde (OMS, 30/11/2026)",
+   "texte": "Le rapport de l'OMS sur l'accès équitable, publié le 30 novembre, dresse le bilan de vingt ans d'accès aux médicaments et diagnostics du VIH, de la tuberculose, des hépatites virales et des IST, et fixe sept priorités jusqu'en 2030.",
+   "details": [
+    "Les prix des traitements clés ont fortement baissé et le coût de plusieurs outils de diagnostic a diminué d'environ 30 à 70 % ; l'OMS signale toutefois des inégalités persistantes et des risques liés aux baisses de financement",
+    "Le rapport prévoit la demande de médicaments et de diagnostics jusqu'en 2030 et appelle à lever les obstacles structurels, financiers et de prestation de services",
+    "En pratique : proposer le dépistage du VIH, de l'hépatite B et de la syphilis à chaque CPN, utiliser un test moléculaire (GeneXpert) devant toute présomption de tuberculose et démarrer le TLD le plus tôt possible après un diagnostic de VIH",
+    "Signaler à la zone de santé toute rupture de stock de tests ou d'antirétroviraux pour éviter les interruptions de traitement"
+   ],
+   "couleur": "#283593",
+   "icone": "💊",
    "pathologie": 6,
-   "source": "OMS, déclaration du 30/11/2026 et campagne Journée mondiale du sida 2026 ; Fonds mondial, communiqué du 25/11/2026 ; ONUSIDA, rapport du 24/11/2026 ; PNLS (Radio Okapi du 29/11/2026)",
-   "pictogramme": "ruban"
+   "source": "OMS, Equitable access report 2026 et communiqué du 30/11/2026",
+   "pictogramme": "comprime"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : essai vaccinal",
-   "lieu": "RDC (8 provinces) · Ituri épicentre",
-   "chiffre": "12 254 cas confirmés et 6 025 décès (gouvernement de la RDC, 28/11/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo a dépassé 6 000 décès ; le 30 novembre, les premiers participants ont reçu à Bunia le vaccin ChAdOx1 BDBV, premier candidat conçu contre ce virus testé pour son efficacité.",
+   "titre": "Ebola : 69 zones touchées",
+   "lieu": "RDC (9 provinces) · Ituri épicentre",
+   "chiffre": "12 366 cas confirmés et 6 082 décès (autorités congolaises, via l'AFP, 01/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, a dépassé 6 000 décès et touche 69 zones de santé ; l'essai du vaccin ChAdOx1 BDBV a débuté à Bunia le 30 novembre.",
    "details": [
-    "Bilan gouvernemental du 28 novembre : 12 254 cas confirmés, 6 025 décès (létalité proche de 50 %) et 3 387 guérisons ; l'OMS a confirmé le 18 novembre que l'épidémie reste une urgence de santé publique de portée internationale",
-    "Le vaccin ChAdOx1 BDBV (Université d'Oxford, Serum Institute of India) rejoint l'essai de phase 2/3 TUMAINI, par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
-    "Les violences ralentissent la riposte en Ituri et au Nord-Kivu : de nombreux malades arrivent tard ou meurent hors des centres de traitement",
+    "Selon les données des autorités consultées par l'AFP : 12 366 cas confirmés, 6 082 décès (létalité 49,2 %) et 3 421 guérisons ; l'Ituri compte 8 219 cas et 3 879 décès, le Nord-Kivu 3 314 cas et 1 860 décès ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
+    "L'insécurité en Ituri et au Nord-Kivu freine la riposte, et de nombreux décès surviennent hors des centres de traitement, sans test : le bilan réel pourrait être plus élevé",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), triage à l'entrée de chaque structure, enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Gouvernement de la RDC, données du 28/11/2026 (Xinhua du 30/11/2026 ; ONU Info, novembre 2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026",
+   "source": "Autorités sanitaires de la RDC, données consultées par l'AFP (APA News et allAfrica du 01/12/2026) ; OMS, bilan du 28/11/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026",
    "pictogramme": "virus"
   },
   {
@@ -113,23 +131,6 @@
    "pathologie": 30,
    "source": "IPC, 25e cycle d'analyse présenté le 12/11/2026 (Radio Okapi du 13/11/2026 ; Actualite.cd du 14/11/2026)",
    "pictogramme": "pomme"
-  },
-  {
-   "etiquette": "PREMIÈRE CAUSE DE CONSULTATION",
-   "titre": "Paludisme",
-   "lieu": "RDC · tout le pays",
-   "chiffre": "Plus de 280 000 cas traités par MSF au Nord-Kivu en 2025",
-   "texte": "Le paludisme reste la première cause de morbidité en RDC : tester toute fièvre (TDR) et traiter sans délai.",
-   "details": [
-    "En 2025, au Nord-Kivu : plus de 255 000 cas simples et plus de 26 000 cas graves traités par MSF",
-    "Paludisme grave : artésunate IV ou IM, puis CTA de 3 jours",
-    "Une fièvre en zone Ebola doit aussi faire penser à Ebola (TDR paludisme ET précautions)"
-   ],
-   "couleur": "#2E7D32",
-   "icone": "🦟",
-   "pathologie": 2,
-   "source": "MSF, communiqué du 26/10/2026",
-   "pictogramme": "moustique"
   }
  ]
 }
