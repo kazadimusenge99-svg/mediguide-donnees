@@ -1,43 +1,43 @@
 {
- "dateActualites": "2 décembre 2026",
- "dateIsoActualites": "2026-12-02",
+ "dateActualites": "3 décembre 2026",
+ "dateIsoActualites": "2026-12-03",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · EL NIÑO, URGENCE SANITAIRE",
-   "titre": "El Niño : alerte santé",
-   "lieu": "Monde · Afrique de l'Est et centrale · RDC",
-   "chiffre": "Urgence sanitaire de grade 3 d'octobre 2026 à septembre 2027 (OMS, COP31, novembre 2026)",
-   "texte": "Pour la première fois, l'OMS a classé les effets sanitaires attendus d'un épisode El Niño comme une urgence de grade 3. Le phénomène, qui pourrait être l'un des plus intenses depuis 1950, devrait culminer vers décembre 2026 et durer au moins jusqu'en février 2027.",
+   "etiquette": "SUJET DU JOUR · JOURNÉE INTERNATIONALE DES PERSONNES HANDICAPÉES",
+   "titre": "Handicap : soigner mieux",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "1,3 milliard de personnes, soit 1 sur 6, vivent avec un handicap important (OMS)",
+   "texte": "Le 3 décembre, l'ONU célèbre la Journée internationale des personnes handicapées, qui marque cette année les 20 ans de la Convention relative aux droits des personnes handicapées. Selon l'OMS, les inégalités d'accès aux soins font mourir certaines personnes handicapées jusqu'à 20 ans plus tôt.",
    "details": [
-    "L'OMM estime à près de 100 % la probabilité qu'El Niño persiste jusqu'en février 2027, avec un pic des températures du Pacifique vers décembre 2026 ; l'OMS a activé une réponse de grade 3, son niveau le plus élevé, pour la période d'octobre 2026 à septembre 2027",
-    "Selon l'analyse de l'OMS, l'Afrique de l'Est et l'Afrique centrale sont exposées à un risque élevé à très élevé d'inondations, l'Afrique australe à la sécheresse ; les principaux risques sont le choléra et les autres maladies hydriques, le paludisme, la dengue, la fièvre jaune, la fièvre de la vallée du Rift, la malnutrition et les maladies liées à la chaleur",
-    "En RDC, ces risques s'ajoutent à une épidémie de choléra déjà historique, à Ebola et à une insécurité alimentaire record : anticiper dès maintenant les stocks de SRO, Ringer lactate, TDR, CTA, artésunate injectable, ATPE et solutions chlorées",
-    "Après des pluies ou des inondations : tester par TDR toute fièvre et traiter sans délai (CTA, artésunate si signes de gravité), réhydrater précocement toute diarrhée aqueuse et notifier immédiatement tout cas suspect de choléra",
-    "Dépister la malnutrition chez chaque enfant de 6 à 59 mois (PB, œdèmes), promouvoir les moustiquaires imprégnées, l'eau chlorée et le lavage des mains, et protéger nourrissons, personnes âgées et malades chroniques lors des fortes chaleurs (hydratation, refroidissement immédiat en cas de coup de chaleur)"
+    "L'OMS estime que 1,3 milliard de personnes, soit 16 % de la population mondiale, vivent avec un handicap important ; certaines meurent jusqu'à 20 ans plus tôt que les personnes sans handicap, surtout en raison d'inégalités évitables dans l'accès aux soins",
+    "Elles ont un risque deux fois plus élevé de dépression, d'asthme, de diabète, d'AVC, d'obésité et de mauvaise santé bucco-dentaire ; selon l'OMS, chaque dollar investi dans la prévention et la prise en charge des maladies non transmissibles accessibles aux personnes handicapées en rapporte environ dix",
+    "Au cabinet : s'adresser directement au patient, adapter la communication (écrit, gestes, accompagnant, interprète), examiner sur place si le patient ne peut pas monter sur la table et rechercher systématiquement HTA, diabète, dépression, douleurs, escarres et infections urinaires",
+    "Prévenir le handicap : vaccination complète (poliomyélite, rougeole), prise en charge rapide de l'AVC avec mobilisation et rééducation précoces, dépistage précoce des troubles de la vue et de l'audition chez l'enfant, soins de la peau et de la vessie du blessé médullaire",
+    "Orienter vers la kinésithérapie, les aides techniques (fauteuil, cannes, orthèses, lunettes) et la réadaptation à base communautaire, et rappeler que la Convention de l'ONU, adoptée le 13 décembre 2006, garantit le droit des personnes handicapées à des soins de même qualité que les autres"
    ],
-   "couleur": "#004D40",
-   "icone": "🌊",
-   "pathologie": 1,
-   "source": "OMS, classement en urgence de grade 3 annoncé à la COP31 (BioBioChile du 12/11/2026 ; ONU Info, novembre 2026) ; OMM, mise à jour El Niño d'octobre 2026 (La Jornada du 08/10/2026) ; OMS, analyse de la situation sanitaire mondiale liée à El Niño (septembre 2026)",
-   "pictogramme": "globe"
+   "couleur": "#1A237E",
+   "icone": "♿",
+   "pathologie": 195,
+   "source": "ONU, Journée internationale des personnes handicapées du 03/12/2026 ; OMS, aide-mémoire « Handicap et santé » du 07/03/2023 ; OMS, Rapport mondial sur l'équité en santé des personnes handicapées du 02/12/2022",
+   "pictogramme": "patient"
   },
   {
-   "etiquette": "NOUVEAU RAPPORT OMS",
-   "titre": "Accès aux médicaments",
-   "lieu": "Monde · Région africaine",
-   "chiffre": "Traitement du VIH : 83 % de couverture dans la Région africaine, 78 % dans le monde (OMS, 30/11/2026)",
-   "texte": "Le rapport de l'OMS sur l'accès équitable, publié le 30 novembre, dresse le bilan de vingt ans d'accès aux médicaments et diagnostics du VIH, de la tuberculose, des hépatites virales et des IST, et fixe sept priorités jusqu'en 2030.",
+   "etiquette": "NOUVEAU GUIDE OMS",
+   "titre": "Alimentation saine",
+   "lieu": "Monde",
+   "chiffre": "29 groupes d'aliments standardisés pour mesurer la qualité de l'alimentation (FAO, UNICEF, OMS, 02/12/2026)",
+   "texte": "La FAO, l'UNICEF et l'OMS ont publié le 2 décembre un guide commun pour mesurer la qualité de l'alimentation des populations, à partir de 2 ans, afin de mieux prévenir la malnutrition et les maladies liées à l'alimentation.",
    "details": [
-    "Les prix des traitements clés ont fortement baissé et le coût de plusieurs outils de diagnostic a diminué d'environ 30 à 70 % ; l'OMS signale toutefois des inégalités persistantes et des risques liés aux baisses de financement",
-    "Le rapport prévoit la demande de médicaments et de diagnostics jusqu'en 2030 et appelle à lever les obstacles structurels, financiers et de prestation de services",
-    "En pratique : proposer le dépistage du VIH, de l'hépatite B et de la syphilis à chaque CPN, utiliser un test moléculaire (GeneXpert) devant toute présomption de tuberculose et démarrer le TLD le plus tôt possible après un diagnostic de VIH",
-    "Signaler à la zone de santé toute rupture de stock de tests ou d'antirétroviraux pour éviter les interruptions de traitement"
+    "Le guide, qui remplace celui de 2024, retient trois propriétés d'une alimentation saine : adéquation des apports, diversité et modération ; il recommande le questionnaire sur la qualité de l'alimentation (Diet Quality Questionnaire) et 29 groupes d'aliments standardisés",
+    "Ces mesures doivent permettre aux pays de suivre l'évolution des habitudes alimentaires, à la fois pour la dénutrition et pour les maladies chroniques (diabète, HTA, maladies cardiovasculaires)",
+    "En consultation : conseiller une alimentation variée (céréales complètes, légumineuses, légumes, fruits), limiter le sel à moins de 5 g par jour, les sucres ajoutés et les boissons sucrées, et privilégier les huiles végétales aux graisses saturées",
+    "Chez tout adulte : mesurer le poids, le tour de taille et la PA, et rechercher un diabète en cas de facteurs de risque ; chez l'enfant, promouvoir l'allaitement exclusif jusqu'à 6 mois puis une alimentation de complément diversifiée"
    ],
-   "couleur": "#283593",
-   "icone": "💊",
-   "pathologie": 6,
-   "source": "OMS, Equitable access report 2026 et communiqué du 30/11/2026",
-   "pictogramme": "comprime"
+   "couleur": "#2E7D32",
+   "icone": "🥗",
+   "pathologie": 44,
+   "source": "FAO, UNICEF et OMS, « Guidance for national and global assessment of the healthiness of diets » du 02/12/2026",
+   "pictogramme": "pomme"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
@@ -48,14 +48,14 @@
    "details": [
     "Selon les données des autorités consultées par l'AFP : 12 366 cas confirmés, 6 082 décès (létalité 49,2 %) et 3 421 guérisons ; l'Ituri compte 8 219 cas et 3 879 décès, le Nord-Kivu 3 314 cas et 1 860 décès ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
-    "L'insécurité en Ituri et au Nord-Kivu freine la riposte, et de nombreux décès surviennent hors des centres de traitement, sans test : le bilan réel pourrait être plus élevé",
-    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme",
+    "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
+    "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), triage à l'entrée de chaque structure, enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Autorités sanitaires de la RDC, données consultées par l'AFP (APA News et allAfrica du 01/12/2026) ; OMS, bilan du 28/11/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026",
+   "source": "Autorités sanitaires de la RDC, données consultées par l'AFP (APA News et allAfrica du 01/12/2026) ; OMS, bilan du 28/11/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport « When Neglect Turns Deadly » (Reuters du 02/12/2026) ; MSF, via Actualite.cd (Congo Quotidien du 02/12/2026)",
    "pictogramme": "virus"
   },
   {
