@@ -1,25 +1,26 @@
 {
- "dateActualites": "3 décembre 2026",
- "dateIsoActualites": "2026-12-03",
+ "dateActualites": "4 décembre 2026",
+ "dateIsoActualites": "2026-12-04",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · JOURNÉE INTERNATIONALE DES PERSONNES HANDICAPÉES",
-   "titre": "Handicap : soigner mieux",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET",
+   "titre": "Dengue : 12 fois plus",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "1,3 milliard de personnes, soit 1 sur 6, vivent avec un handicap important (OMS)",
-   "texte": "Le 3 décembre, l'ONU célèbre la Journée internationale des personnes handicapées, qui marque cette année les 20 ans de la Convention relative aux droits des personnes handicapées. Selon l'OMS, les inégalités d'accès aux soins font mourir certaines personnes handicapées jusqu'à 20 ans plus tôt.",
+   "chiffre": "37,5 millions de cas symptomatiques et 52 700 décès en 2023 (GBD, The Lancet Infectious Diseases, 01/12/2026)",
+   "texte": "Selon l'étude Global Burden of Disease publiée le 1er décembre, les infections symptomatiques de dengue ont été multipliées par 12 depuis 1990 et aucune région du monde n'est en voie d'atteindre les objectifs de l'OMS pour 2030.",
    "details": [
-    "L'OMS estime que 1,3 milliard de personnes, soit 16 % de la population mondiale, vivent avec un handicap important ; certaines meurent jusqu'à 20 ans plus tôt que les personnes sans handicap, surtout en raison d'inégalités évitables dans l'accès aux soins",
-    "Elles ont un risque deux fois plus élevé de dépression, d'asthme, de diabète, d'AVC, d'obésité et de mauvaise santé bucco-dentaire ; selon l'OMS, chaque dollar investi dans la prévention et la prise en charge des maladies non transmissibles accessibles aux personnes handicapées en rapporte environ dix",
-    "Au cabinet : s'adresser directement au patient, adapter la communication (écrit, gestes, accompagnant, interprète), examiner sur place si le patient ne peut pas monter sur la table et rechercher systématiquement HTA, diabète, dépression, douleurs, escarres et infections urinaires",
-    "Prévenir le handicap : vaccination complète (poliomyélite, rougeole), prise en charge rapide de l'AVC avec mobilisation et rééducation précoces, dépistage précoce des troubles de la vue et de l'audition chez l'enfant, soins de la peau et de la vessie du blessé médullaire",
-    "Orienter vers la kinésithérapie, les aides techniques (fauteuil, cannes, orthèses, lunettes) et la réadaptation à base communautaire, et rappeler que la Convention de l'ONU, adoptée le 13 décembre 2006, garantit le droit des personnes handicapées à des soins de même qualité que les autres"
+    "L'étude, coordonnée par l'IHME, estime à 37,5 millions le nombre d'infections symptomatiques et à 52 700 le nombre de décès dus à la dengue en 2023 (intervalle d'incertitude des décès : 25 200 à 109 000) ; de 1990 à 2023, les infections symptomatiques ont augmenté d'environ 1 200 % et les décès d'environ 260 %",
+    "Depuis 2015, les infections progressent d'environ 8,5 % par an ; l'Amérique latine et les Caraïbes concentrent plus de 70 % des infections, l'Asie le plus grand nombre de décès, et les enfants de moins de 5 ans portent la charge la plus élevée rapportée à la population",
+    "La feuille de route de l'OMS sur les maladies tropicales négligées vise d'ici 2030 une baisse de 75 % des décès et de 25 % de la charge de la dengue : aucune région n'est sur la bonne trajectoire ; en Afrique, où circule aussi le moustique Aedes, la surveillance limitée fait sous-estimer la maladie, souvent confondue avec le paludisme",
+    "Devant une fièvre brutale avec céphalées, douleur rétro-orbitaire et courbatures : TDR paludisme (co-infections fréquentes), test NS1 (jours 1 à 5) ou IgM (après le 5e jour) si disponible, hémogramme avec hématocrite et plaquettes",
+    "Traitement : paracétamol et hydratation abondante, jamais d'aspirine, d'ibuprofène ni d'injection IM ; revoir chaque jour jusqu'à 48 h après la fin de la fièvre et hospitaliser devant un signe d'alerte (douleur abdominale, vomissements persistants, saignement des muqueuses, léthargie, hématocrite qui monte avec des plaquettes qui chutent) pour une perfusion de cristalloïde bien dosée",
+    "Prévention : supprimer les gîtes larvaires autour des maisons et des structures de soins (pneus, bidons, récipients d'eau couverts), répulsifs et vêtements couvrants en journée, car l'Aedes pique le jour"
    ],
-   "couleur": "#1A237E",
-   "icone": "♿",
-   "pathologie": 195,
-   "source": "ONU, Journée internationale des personnes handicapées du 03/12/2026 ; OMS, aide-mémoire « Handicap et santé » du 07/03/2023 ; OMS, Rapport mondial sur l'équité en santé des personnes handicapées du 02/12/2022",
-   "pictogramme": "patient"
+   "couleur": "#BF360C",
+   "icone": "🦟",
+   "pathologie": 89,
+   "source": "IHME, étude GBD 2023 « Global, regional, and national dengue burden, 1990–2023 », The Lancet Infectious Diseases du 01/12/2026 (communiqué EurekAlert du 01/12/2026)",
+   "pictogramme": "moustique"
   },
   {
    "etiquette": "NOUVEAU GUIDE OMS",
@@ -41,12 +42,12 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 69 zones touchées",
+   "titre": "Ebola : 12 484 cas",
    "lieu": "RDC (9 provinces) · Ituri épicentre",
-   "chiffre": "12 366 cas confirmés et 6 082 décès (autorités congolaises, via l'AFP, 01/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, a dépassé 6 000 décès et touche 69 zones de santé ; l'essai du vaccin ChAdOx1 BDBV a débuté à Bunia le 30 novembre.",
+   "chiffre": "12 484 cas confirmés et 6 162 décès (INSP, bilan au 01/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, atteint 6 162 décès ; elle reste circonscrite aux 69 zones de santé déjà touchées, et l'essai du vaccin ChAdOx1 BDBV a débuté à Bunia le 30 novembre.",
    "details": [
-    "Selon les données des autorités consultées par l'AFP : 12 366 cas confirmés, 6 082 décès (létalité 49,2 %) et 3 421 guérisons ; l'Ituri compte 8 219 cas et 3 879 décès, le Nord-Kivu 3 314 cas et 1 860 décès ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Selon l'Institut national de santé publique (INSP), bilan au 1er décembre : 12 484 cas confirmés et 6 162 décès (létalité 49,4 %) ; 46 des 69 zones de santé touchées se trouvent en Ituri et au Nord-Kivu ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
     "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -55,7 +56,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Autorités sanitaires de la RDC, données consultées par l'AFP (APA News et allAfrica du 01/12/2026) ; OMS, bilan du 28/11/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport « When Neglect Turns Deadly » (Reuters du 02/12/2026) ; MSF, via Actualite.cd (Congo Quotidien du 02/12/2026)",
+   "source": "INSP de la RDC, bilan du 01/12/2026 (relayé par Anadolu) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport « When Neglect Turns Deadly » (Reuters du 02/12/2026) ; MSF, via Actualite.cd (Congo Quotidien du 02/12/2026)",
    "pictogramme": "virus"
   },
   {
