@@ -1,26 +1,25 @@
 {
- "dateActualites": "4 décembre 2026",
- "dateIsoActualites": "2026-12-04",
+ "dateActualites": "5 décembre 2026",
+ "dateIsoActualites": "2026-12-05",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET",
-   "titre": "Dengue : 12 fois plus",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "37,5 millions de cas symptomatiques et 52 700 décès en 2023 (GBD, The Lancet Infectious Diseases, 01/12/2026)",
-   "texte": "Selon l'étude Global Burden of Disease publiée le 1er décembre, les infections symptomatiques de dengue ont été multipliées par 12 depuis 1990 et aucune région du monde n'est en voie d'atteindre les objectifs de l'OMS pour 2030.",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET GLOBAL HEALTH",
+   "titre": "Paludisme et grossesse",
+   "lieu": "Zambie · Afrique · RDC",
+   "chiffre": "5 436 femmes enceintes incluses dans l'essai ASPIRE (The Lancet Global Health, décembre 2026)",
+   "texte": "Le grand essai ASPIRE, mené en Zambie, confirme la sulfadoxine-pyriméthamine (SP) comme traitement préventif intermittent du paludisme pendant la grossesse : aucun schéma testé avec du métronidazole ne l'a dépassée pour les issues de la grossesse.",
    "details": [
-    "L'étude, coordonnée par l'IHME, estime à 37,5 millions le nombre d'infections symptomatiques et à 52 700 le nombre de décès dus à la dengue en 2023 (intervalle d'incertitude des décès : 25 200 à 109 000) ; de 1990 à 2023, les infections symptomatiques ont augmenté d'environ 1 200 % et les décès d'environ 260 %",
-    "Depuis 2015, les infections progressent d'environ 8,5 % par an ; l'Amérique latine et les Caraïbes concentrent plus de 70 % des infections, l'Asie le plus grand nombre de décès, et les enfants de moins de 5 ans portent la charge la plus élevée rapportée à la population",
-    "La feuille de route de l'OMS sur les maladies tropicales négligées vise d'ici 2030 une baisse de 75 % des décès et de 25 % de la charge de la dengue : aucune région n'est sur la bonne trajectoire ; en Afrique, où circule aussi le moustique Aedes, la surveillance limitée fait sous-estimer la maladie, souvent confondue avec le paludisme",
-    "Devant une fièvre brutale avec céphalées, douleur rétro-orbitaire et courbatures : TDR paludisme (co-infections fréquentes), test NS1 (jours 1 à 5) ou IgM (après le 5e jour) si disponible, hémogramme avec hématocrite et plaquettes",
-    "Traitement : paracétamol et hydratation abondante, jamais d'aspirine, d'ibuprofène ni d'injection IM ; revoir chaque jour jusqu'à 48 h après la fin de la fièvre et hospitaliser devant un signe d'alerte (douleur abdominale, vomissements persistants, saignement des muqueuses, léthargie, hématocrite qui monte avec des plaquettes qui chutent) pour une perfusion de cristalloïde bien dosée",
-    "Prévention : supprimer les gîtes larvaires autour des maisons et des structures de soins (pneus, bidons, récipients d'eau couverts), répulsifs et vêtements couvrants en journée, car l'Aedes pique le jour"
+    "L'essai de phase 3, à trois bras, en double aveugle (Chaponda et al., LSHTM), a comparé chez 5 436 femmes enceintes la SP seule, la SP associée au métronidazole et la dihydroartémisinine-pipéraquine (DHA-PPQ) associée au métronidazole",
+    "Aucune des deux associations n'a fait mieux que la SP seule pour prévenir les issues défavorables de la grossesse et de la naissance ; la DHA-PPQ avec métronidazole a mieux éliminé l'infection palustre (la SP n'a éliminé que 72 % des infections détectées à l'inclusion), mais ses effets sur les petits poids pour l'âge gestationnel la rendent peu adaptée pour remplacer la SP",
+    "Tous les schémas ont réduit de façon comparable les infections sexuellement transmissibles curables et la vaginose bactérienne : un bénéfice de la SP au-delà du paludisme, qui ne remplace pas le traitement des IST selon les recommandations",
+    "En pratique en RDC : TPIp par SP en prise supervisée à chaque consultation prénatale dès 13 semaines, à au moins 1 mois d'intervalle, au moins 3 doses (jamais chez la femme sous cotrimoxazole), et moustiquaire imprégnée dès la première visite",
+    "À chaque CPN : TDR paludisme si fièvre, test combiné VIH-syphilis, recherche d'un écoulement vaginal ou urétral chez la femme et son partenaire, avec traitement syndromique selon la fiche, et supplémentation en fer et acide folique"
    ],
-   "couleur": "#BF360C",
-   "icone": "🦟",
-   "pathologie": 89,
-   "source": "IHME, étude GBD 2023 « Global, regional, and national dengue burden, 1990–2023 », The Lancet Infectious Diseases du 01/12/2026 (communiqué EurekAlert du 01/12/2026)",
-   "pictogramme": "moustique"
+   "couleur": "#4527A0",
+   "icone": "🤰",
+   "pathologie": 207,
+   "source": "Chaponda et al., essai ASPIRE, The Lancet Global Health (en ligne début décembre 2026) ; communiqué de la London School of Hygiene & Tropical Medicine (décembre 2026)",
+   "pictogramme": "grossesse"
   },
   {
    "etiquette": "NOUVEAU GUIDE OMS",
@@ -42,12 +41,12 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 12 484 cas",
-   "lieu": "RDC (9 provinces) · Ituri épicentre",
-   "chiffre": "12 484 cas confirmés et 6 162 décès (INSP, bilan au 01/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, atteint 6 162 décès ; elle reste circonscrite aux 69 zones de santé déjà touchées, et l'essai du vaccin ChAdOx1 BDBV a débuté à Bunia le 30 novembre.",
+   "titre": "Ebola : 12 550 cas",
+   "lieu": "RDC · 69 zones de santé · Ituri épicentre",
+   "chiffre": "12 550 cas confirmés et 6 209 décès (bilan officiel au 02/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, compte 461 nouveaux cas confirmés en 7 jours ; elle reste circonscrite aux 69 zones de santé déjà touchées, et l'essai du vaccin ChAdOx1 BDBV se poursuit à Bunia.",
    "details": [
-    "Selon l'Institut national de santé publique (INSP), bilan au 1er décembre : 12 484 cas confirmés et 6 162 décès (létalité 49,4 %) ; 46 des 69 zones de santé touchées se trouvent en Ituri et au Nord-Kivu ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Bilan officiel au 2 décembre : 12 550 cas confirmés (+461 en 7 jours) et 6 209 décès (létalité 49,5 %) dans 69 zones de santé ; l'Ituri reste l'épicentre avec plus des deux tiers des cas, suivi du Nord-Kivu ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
     "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -56,7 +55,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP de la RDC, bilan du 01/12/2026 (relayé par Anadolu) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport « When Neglect Turns Deadly » (Reuters du 02/12/2026) ; MSF, via Actualite.cd (Congo Quotidien du 02/12/2026)",
+   "source": "Autorités sanitaires de la RDC, bilan au 02/12/2026 (Afreeque du 04/12/2026) ; INSP, point de situation du 01/12/2026 (Anadolu) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026 (Reuters)",
    "pictogramme": "virus"
   },
   {
@@ -68,14 +67,14 @@
    "details": [
     "Cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès ; semaine 44 : 2 083 cas (−4,7 % par rapport à la semaine 43) et 46 décès, létalité 2,2 % ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
     "Sud-Kivu en semaine 46 : 584 cas et 7 décès (Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; la société civile signale 105 cas dont 57 décès à Kasika et Kilimbwe (Lwindi, Mwenga) du 5 au 21 novembre, chiffres non officiels",
-    "Kinshasa : 3 cas signalés à Kingabwa début novembre ; campagne de vaccination orale visant environ 2 millions de personnes à Kinshasa et à Brazzaville",
+    "Kinshasa : 3 cas signalés à Kingabwa début novembre ; Kinshasa et Brazzaville ont mené du 24 au 28 novembre une campagne synchronisée de vaccination orale (projet « Fleuve sans choléra », INSP avec Gavi, OMS et UNICEF)",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
     "Chloration de l'eau, désinfection des selles et vomissements (solutions chlorées 0,05 % et 0,5 %), notification immédiate de tout cas suspect"
    ],
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe)",
+   "source": "OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville)",
    "pictogramme": "goutte"
   },
   {
