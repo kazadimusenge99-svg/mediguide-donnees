@@ -1,6 +1,6 @@
 {
- "version": 103,
- "dateMiseAJour": "2026-11-24",
+ "version": 104,
+ "dateMiseAJour": "2026-12-06",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
   "OMS – Lignes directrices pour le paludisme",
@@ -134,7 +134,7 @@
    "dci": "Artéméther + luméfantrine",
    "noms": "Coartem, Lumartem, Lonart, Artefan, Shal'Artem, Shal'Artem Forte, L-Artem, Cether-L, Lumeart (exemples)",
    "classe": "antipaludiques",
-   "formes": "Comprimé 20 mg/120 mg ; comprimé dispersible 20/120 mg",
+   "formes": "Comprimé 20 mg/120 mg ; comprimé dispersible 20/120 mg ; comprimé dispersible nourrisson 2,5/30 mg (moins de 5 kg)",
    "indications": [
     "Paludisme simple (non compliqué) à P. falciparum",
     "Relais oral après traitement parentéral d'un paludisme grave"
@@ -145,6 +145,7 @@
     "Prendre avec un repas gras ou du lait"
    ],
    "posologieEnfant": [
+    "2 à < 5 kg : comprimé dispersible nourrisson 2,5/30 mg, 2 cp par prise, dispersés dans environ 3 ml d'eau, suivis d'une tétée ou de lait (redonner la dose si vomissement dans l'heure)",
     "5 à < 15 kg : 1 cp par prise",
     "15 à < 25 kg : 2 cp par prise",
     "25 à < 35 kg : 3 cp par prise",
@@ -51876,7 +51877,7 @@
     "CTA pendant 3 jours selon le PNLP : artéméther-luméfantrine (AL) ou artésunate-amodiaquine (ASAQ) ; alternatives OMS : dihydroartémisinine-pipéraquine, artésunate-pyronaridine",
     "Artéméther-luméfantrine (20/120 mg), 6 prises : H0, H8, puis matin et soir les jours 2 et 3 ; 5 à 14 kg : 1 comprimé par prise, 15 à 24 kg : 2, 25 à 34 kg : 3, 35 kg et plus : 4 ; avec un aliment gras ou du lait",
     "Artésunate-amodiaquine, 1 prise par jour pendant 3 jours : 4,5 à 8 kg : 25/67,5 mg ; 9 à 17 kg : 50/135 mg ; 18 à 35 kg : 100/270 mg ; 36 kg et plus : 2 × 100/270 mg",
-    "Nourrisson de moins de 5 kg : CTA à la même dose en mg/kg que pour 5 kg (artéméther-luméfantrine 1 comprimé par prise), sous surveillance",
+    "Nourrisson de moins de 5 kg (à partir de 2 kg) : artéméther-luméfantrine en comprimé dispersible nourrisson 2,5/30 mg (nouvelle formulation, ratio 1:12), 2 comprimés par prise, 6 prises (H0, H8, puis matin et soir les jours 2 et 3), dispersés dans environ 3 ml d'eau, suivis immédiatement d'une tétée ou de lait ; redonner la dose si vomissement dans l'heure ; à défaut de cette formulation, CTA à la même dose cible en mg/kg que pour un enfant de 5 kg, sous surveillance hospitalière ; pas de données en dessous de 2 kg (avis spécialisé)",
     "Femme enceinte : artéméther-luméfantrine à tous les trimestres, y compris le 1er (OMS 2022) ; autre CTA possible aux 2e et 3e trimestres",
     "Donner la 1re dose devant le soignant ; vomissement dans les 30 min : redonner la dose entière ; entre 30 et 60 min : redonner une demi-dose ; vomissements répétés : traiter comme un paludisme grave",
     "Fièvre : paracétamol 15 mg/kg toutes les 6 h (adulte 1 g) ; déshabiller l'enfant, faire boire ; pas d'aspirine chez l'enfant",
@@ -65037,7 +65038,7 @@
    ],
    "traitement": [
     "Schémas recommandés (OMS) : 6H : isoniazide chaque jour pendant 6 mois (adulte 5 mg/kg, maximum 300 mg ; enfant 10 mg/kg, 7 à 15 mg/kg)",
-    "3HP : isoniazide + rifapentine une fois par semaine pendant 3 mois (12 doses), à partir de 2 ans ; adulte 900 mg + 900 mg ; compatible avec le dolutégravir sans adaptation de dose",
+    "3HP : isoniazide + rifapentine une fois par semaine pendant 3 mois (12 doses), à partir de 2 ans ; adulte 900 mg + 900 mg ; compatible avec le dolutégravir sans adaptation de dose ; schéma préféré chez l'adulte et l'adolescent vivant avec le VIH (OMS 2026), les autres schémas restant possibles",
     "1HP : isoniazide + rifapentine chaque jour pendant 1 mois (28 doses), à partir de 13 ans",
     "3HR : isoniazide + rifampicine chaque jour pendant 3 mois (comprimés pédiatriques RH chez l'enfant) ; 4R : rifampicine seule 4 mois ; avec un ARV contenant du dolutégravir, doubler la dose de dolutégravir",
     "Contacts d'un cas de TB-MR : lévofloxacine pendant 6 mois (tous âges, doses selon le poids)",
@@ -65101,7 +65102,7 @@
     "CD4 et dépistage de la maladie avancée (TB-LAM, CrAg) en cas d'échec"
    ],
    "traitement": [
-    "Échec sous TLD (ou autre schéma au dolutégravir) : poursuivre le dolutégravir avec un soutien renforcé à l'observance ; changer pour un schéma à base d'inhibiteur de protéase boosté (ATV/r ou DRV/r + AZT/3TC) seulement si une résistance au dolutégravir est prouvée par génotypage ou selon le protocole national",
+    "Échec sous TLD (ou autre schéma au dolutégravir) : poursuivre le dolutégravir avec un soutien renforcé à l'observance ; changer pour un schéma à base d'inhibiteur de protéase boosté seulement si une résistance au dolutégravir est prouvée par génotypage ou selon le protocole national : darunavir/ritonavir (DRV/r) de préférence (OMS 2026), ATV/r ou LPV/r si le DRV/r n'est pas disponible, associé à 2 INTI (AZT/3TC, ou TDF/3TC dont la réutilisation est possible selon l'OMS)",
     "Échec d'une 1re ligne à base d'éfavirenz ou de névirapine : passer au TLD (efficace même en cas de résistance aux INTI) ou AZT/3TC + dolutégravir",
     "Échec d'une 2e ligne à base d'inhibiteur de protéase : génotypage ; dolutégravir + INTI optimisés, ou 3e ligne : darunavir/ritonavir + dolutégravir 2 fois par jour ± INTI",
     "Enfant : adapter les doses au poids à chaque visite, préférer le dolutégravir pédiatrique dispersible ; impliquer l'aidant",
@@ -67302,7 +67303,7 @@
    ],
    "traitement": [
     "Femme enceinte (TPIp) : sulfadoxine-pyriméthamine 3 comprimés (1 500/75 mg) en prise unique supervisée à chaque consultation prénatale dès 13 semaines, à au moins 1 mois d'intervalle, jusqu'à l'accouchement ; au moins 3 doses ; peut être prise à jeun",
-    "Pas de SP chez la femme sous cotrimoxazole (VIH) ni pendant le 1er trimestre ; donner l'acide folique à 0,4 mg par jour (les fortes doses de 5 mg diminuent l'efficacité de la SP)",
+    "Pas de SP chez la femme sous cotrimoxazole (VIH) ni pendant le 1er trimestre ; chez la femme enceinte vivant avec le VIH, la dihydroartémisinine-pipéraquine n'est pas recommandée en TPIp (OMS 2026) : cotrimoxazole quotidien et moustiquaire imprégnée ; donner l'acide folique à 0,4 mg par jour (les fortes doses de 5 mg diminuent l'efficacité de la SP)",
     "Nourrisson (chimioprévention pérenne) : SP aux contacts du calendrier vaccinal (vers 10 et 14 semaines, 9 mois, puis au cours de la 2e année) selon le programme national",
     "Après une hospitalisation pour anémie sévère (enfant de moins de 5 ans) : traitement complet par CTA (dihydroartémisinine-pipéraquine ou artéméther-luméfantrine) à 2, 6 et 10 semaines après la sortie",
     "Chimioprévention saisonnière (Sahel) : SP + amodiaquine une fois par mois pendant 4 à 5 mois de la saison des pluies",

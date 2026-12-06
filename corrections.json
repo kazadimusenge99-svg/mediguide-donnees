@@ -14,5 +14,107 @@
   ],
   "source": "OMS, Consolidated guidelines on tuberculosis, Module 4: treatment and care (mise à jour 2025 ; 2e édition 2026), recommandations 1.2 (BDLLfxC) et 2.2-2.3 (schémas de 9 mois BLMZ, BLLfxCZ, BDLLfxZ) : https://tbksp.who.int/en/node/2976 ; https://tbksp.who.int/en/node/2977 ; https://www.who.int/publications/i/item/9789240125124",
   "motif": "Le schéma de 9 mois de la fiche ne correspondait à aucun schéma OMS (absence de pyrazinamide, cyclosérine/éthionamide relevant des schémas longs, pas d'exigence d'exclure la résistance aux fluoroquinolones) ; ajout du schéma de 6 mois BDLLfxC recommandé par l'OMS pour tous les âges, y compris enfant et femme enceinte."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "pathologie",
+  "id": 1,
+  "champ": "traitement",
+  "valeur": [
+   "CTA pendant 3 jours selon le PNLP : artéméther-luméfantrine (AL) ou artésunate-amodiaquine (ASAQ) ; alternatives OMS : dihydroartémisinine-pipéraquine, artésunate-pyronaridine",
+   "Artéméther-luméfantrine (20/120 mg), 6 prises : H0, H8, puis matin et soir les jours 2 et 3 ; 5 à 14 kg : 1 comprimé par prise, 15 à 24 kg : 2, 25 à 34 kg : 3, 35 kg et plus : 4 ; avec un aliment gras ou du lait",
+   "Artésunate-amodiaquine, 1 prise par jour pendant 3 jours : 4,5 à 8 kg : 25/67,5 mg ; 9 à 17 kg : 50/135 mg ; 18 à 35 kg : 100/270 mg ; 36 kg et plus : 2 × 100/270 mg",
+   "Nourrisson de moins de 5 kg (à partir de 2 kg) : artéméther-luméfantrine en comprimé dispersible nourrisson 2,5/30 mg (nouvelle formulation, ratio 1:12), 2 comprimés par prise, 6 prises (H0, H8, puis matin et soir les jours 2 et 3), dispersés dans environ 3 ml d'eau, suivis immédiatement d'une tétée ou de lait ; redonner la dose si vomissement dans l'heure ; à défaut de cette formulation, CTA à la même dose cible en mg/kg que pour un enfant de 5 kg, sous surveillance hospitalière ; pas de données en dessous de 2 kg (avis spécialisé)",
+   "Femme enceinte : artéméther-luméfantrine à tous les trimestres, y compris le 1er (OMS 2022) ; autre CTA possible aux 2e et 3e trimestres",
+   "Donner la 1re dose devant le soignant ; vomissement dans les 30 min : redonner la dose entière ; entre 30 et 60 min : redonner une demi-dose ; vomissements répétés : traiter comme un paludisme grave",
+   "Fièvre : paracétamol 15 mg/kg toutes les 6 h (adulte 1 g) ; déshabiller l'enfant, faire boire ; pas d'aspirine chez l'enfant",
+   "Expliquer à la famille : terminer les 3 jours même si la fièvre disparaît, et revenir immédiatement en cas de signe de danger",
+   "Revoir à J3 si la fièvre persiste ; fièvre qui réapparaît dans les 28 jours : goutte épaisse ; échec confirmé : traiter avec une CTA différente",
+   "Co-infection fréquente chez l'enfant : traiter aussi une pneumonie, une diarrhée ou une malnutrition associées (PCIME)",
+   "Agents de santé communautaires : TDR et CTA à domicile, artésunate rectal avant transfert de l'enfant de moins de 6 ans qui ne peut pas avaler"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 (recommandations actualisées 2026) — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf ; résumé de la notice Riamet Baby (artéméther 2,5 mg / luméfantrine 30 mg), WHOPAR MA217 — https://extranet.who.int/prequal/sites/default/files/whopar_files/MA217%20part4v1.pdf",
+  "motif": "OMS 2026 (recommandation forte actualisée) : chez le nourrisson de moins de 5 kg, utiliser la nouvelle formulation d'artéméther-luméfantrine (ratio 1:12) approuvée en 2025. L'ancien texte indiquait « 1 comprimé par prise » de 20/120 mg, ce qui dépasse la dose cible en mg/kg pour un nourrisson de moins de 5 kg."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "medicament",
+  "id": 1,
+  "champ": "formes",
+  "valeur": "Comprimé 20 mg/120 mg ; comprimé dispersible 20/120 mg ; comprimé dispersible nourrisson 2,5/30 mg (moins de 5 kg)",
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 (recommandations actualisées 2026) — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf ; résumé de la notice Riamet Baby (artéméther 2,5 mg / luméfantrine 30 mg), WHOPAR MA217 — https://extranet.who.int/prequal/sites/default/files/whopar_files/MA217%20part4v1.pdf",
+  "motif": "Ajout de la nouvelle formulation nourrisson recommandée par l'OMS en 2026 pour les moins de 5 kg."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "medicament",
+  "id": 1,
+  "champ": "posologieEnfant",
+  "valeur": [
+   "2 à < 5 kg : comprimé dispersible nourrisson 2,5/30 mg, 2 cp par prise, dispersés dans environ 3 ml d'eau, suivis d'une tétée ou de lait (redonner la dose si vomissement dans l'heure)",
+   "5 à < 15 kg : 1 cp par prise",
+   "15 à < 25 kg : 2 cp par prise",
+   "25 à < 35 kg : 3 cp par prise",
+   "Même schéma de 6 prises sur 3 jours",
+   "Redonner la dose si vomissement dans les 30 min"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 (recommandations actualisées 2026) — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf ; résumé de la notice Riamet Baby (artéméther 2,5 mg / luméfantrine 30 mg), WHOPAR MA217 — https://extranet.who.int/prequal/sites/default/files/whopar_files/MA217%20part4v1.pdf",
+  "motif": "OMS 2026 : traitement du paludisme simple du nourrisson de moins de 5 kg par la nouvelle formulation d'artéméther-luméfantrine (ratio 1:12) ; posologie de la notice prequalifiée (2 à < 5 kg : 2 comprimés par prise, 6 prises)."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "pathologie",
+  "id": 207,
+  "champ": "traitement",
+  "valeur": [
+   "Femme enceinte (TPIp) : sulfadoxine-pyriméthamine 3 comprimés (1 500/75 mg) en prise unique supervisée à chaque consultation prénatale dès 13 semaines, à au moins 1 mois d'intervalle, jusqu'à l'accouchement ; au moins 3 doses ; peut être prise à jeun",
+   "Pas de SP chez la femme sous cotrimoxazole (VIH) ni pendant le 1er trimestre ; chez la femme enceinte vivant avec le VIH, la dihydroartémisinine-pipéraquine n'est pas recommandée en TPIp (OMS 2026) : cotrimoxazole quotidien et moustiquaire imprégnée ; donner l'acide folique à 0,4 mg par jour (les fortes doses de 5 mg diminuent l'efficacité de la SP)",
+   "Nourrisson (chimioprévention pérenne) : SP aux contacts du calendrier vaccinal (vers 10 et 14 semaines, 9 mois, puis au cours de la 2e année) selon le programme national",
+   "Après une hospitalisation pour anémie sévère (enfant de moins de 5 ans) : traitement complet par CTA (dihydroartémisinine-pipéraquine ou artéméther-luméfantrine) à 2, 6 et 10 semaines après la sortie",
+   "Chimioprévention saisonnière (Sahel) : SP + amodiaquine une fois par mois pendant 4 à 5 mois de la saison des pluies",
+   "Drépanocytose : chimioprévention selon le protocole national (SP mensuelle ou autre antipaludique), en plus de la pénicilline et de l'acide folique",
+   "Voyageur : doxycycline 100 mg par jour à débuter 1 à 2 jours avant le départ et à poursuivre 4 semaines après le retour (pas avant 8 ans ni pendant la grossesse) ; méfloquine 250 mg par semaine à débuter 2 à 3 semaines avant et à poursuivre 4 semaines après (pas en cas d'antécédent psychiatrique ou de convulsions) ; atovaquone-proguanil si disponible",
+   "Vaccin antipaludique (R21 ou RTS,S) : 4 doses à partir de 5 mois là où il est introduit, en plus de la chimioprévention",
+   "Noter chaque dose dans le carnet (CPN ou santé de l'enfant)"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 (recommandations actualisées 2026) — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf ; résumé de la notice Riamet Baby (artéméther 2,5 mg / luméfantrine 30 mg), WHOPAR MA217 — https://extranet.who.int/prequal/sites/default/files/whopar_files/MA217%20part4v1.pdf",
+  "motif": "Nouvelle recommandation OMS 2026 (conditionnelle, contre ; certitude modérée) : pas de dihydroartémisinine-pipéraquine en traitement préventif intermittent chez la femme enceinte VIH+, quelle que soit la gestité. Précision utile car cette option avait été évoquée après l'essai IMPROVE-2."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "pathologie",
+  "id": 177,
+  "champ": "traitement",
+  "valeur": [
+   "Échec sous TLD (ou autre schéma au dolutégravir) : poursuivre le dolutégravir avec un soutien renforcé à l'observance ; changer pour un schéma à base d'inhibiteur de protéase boosté seulement si une résistance au dolutégravir est prouvée par génotypage ou selon le protocole national : darunavir/ritonavir (DRV/r) de préférence (OMS 2026), ATV/r ou LPV/r si le DRV/r n'est pas disponible, associé à 2 INTI (AZT/3TC, ou TDF/3TC dont la réutilisation est possible selon l'OMS)",
+   "Échec d'une 1re ligne à base d'éfavirenz ou de névirapine : passer au TLD (efficace même en cas de résistance aux INTI) ou AZT/3TC + dolutégravir",
+   "Échec d'une 2e ligne à base d'inhibiteur de protéase : génotypage ; dolutégravir + INTI optimisés, ou 3e ligne : darunavir/ritonavir + dolutégravir 2 fois par jour ± INTI",
+   "Enfant : adapter les doses au poids à chaque visite, préférer le dolutégravir pédiatrique dispersible ; impliquer l'aidant",
+   "Virémie de bas niveau (50 à 999 copies/ml) : soutien à l'observance et contrôle de la charge virale 3 mois plus tard",
+   "Dolutégravir : à prendre 2 h avant ou 6 h après les antiacides, le fer, le calcium, le zinc ; 50 mg 2 fois par jour avec la rifampicine",
+   "Soutien : éducation, rappels (téléphone, alarme), soutien des pairs, visites à domicile, prise en charge de la dépression et de l'alcool, aide alimentaire, annonce au partenaire",
+   "Charge virale 3 mois après tout changement de traitement"
+  ],
+  "source": "OMS, communiqué « WHO releases updated recommendations on HIV clinical management », 7 janvier 2026 — https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management",
+  "motif": "OMS, janvier 2026 : le darunavir/ritonavir devient l'inhibiteur de protéase préféré (à la place de l'atazanavir/ritonavir ou du lopinavir/ritonavir), et la réutilisation du ténofovir dans les schémas suivants est soutenue."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "pathologie",
+  "id": 176,
+  "champ": "traitement",
+  "valeur": [
+   "Schémas recommandés (OMS) : 6H : isoniazide chaque jour pendant 6 mois (adulte 5 mg/kg, maximum 300 mg ; enfant 10 mg/kg, 7 à 15 mg/kg)",
+   "3HP : isoniazide + rifapentine une fois par semaine pendant 3 mois (12 doses), à partir de 2 ans ; adulte 900 mg + 900 mg ; compatible avec le dolutégravir sans adaptation de dose ; schéma préféré chez l'adulte et l'adolescent vivant avec le VIH (OMS 2026), les autres schémas restant possibles",
+   "1HP : isoniazide + rifapentine chaque jour pendant 1 mois (28 doses), à partir de 13 ans",
+   "3HR : isoniazide + rifampicine chaque jour pendant 3 mois (comprimés pédiatriques RH chez l'enfant) ; 4R : rifampicine seule 4 mois ; avec un ARV contenant du dolutégravir, doubler la dose de dolutégravir",
+   "Contacts d'un cas de TB-MR : lévofloxacine pendant 6 mois (tous âges, doses selon le poids)",
+   "Pyridoxine 10 à 25 mg par jour avec l'isoniazide (VIH, grossesse, malnutrition, alcool, diabète)",
+   "Femme enceinte : 6H de préférence ; contraception hormonale moins efficace avec les rifamycines",
+   "Suivi mensuel : symptômes de tuberculose, signes d'hépatite (nausées, ictère), neuropathie, observance ; dispensation pour 1 à 3 mois",
+   "Traitement complet : au moins 80 % des doses prises dans un délai de 1,2 fois la durée prévue"
+  ],
+  "source": "OMS, communiqué « WHO releases updated recommendations on HIV clinical management », 7 janvier 2026 — https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management",
+  "motif": "OMS, janvier 2026 : le 3HP est désormais le traitement préventif de la tuberculose préféré chez l'adulte et l'adolescent vivant avec le VIH."
  }
 ]
