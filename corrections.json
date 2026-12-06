@@ -116,5 +116,42 @@
   ],
   "source": "OMS, communiqué « WHO releases updated recommendations on HIV clinical management », 7 janvier 2026 — https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management",
   "motif": "OMS, janvier 2026 : le 3HP est désormais le traitement préventif de la tuberculose préféré chez l'adulte et l'adolescent vivant avec le VIH."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "medicament",
+  "id": 318,
+  "champ": "indications",
+  "valeur": [
+   "Prévention des rechutes de P. vivax et P. ovale (cure radicale)",
+   "Dose unique faible avec la CTA pour réduire la transmission de P. falciparum, uniquement dans les zones de faible transmission (programmes d'élimination) ; non recommandée en zone de transmission modérée à élevée, comme la plus grande partie de la RDC (OMS 2026)"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf",
+  "motif": "Recommandation OMS actualisée en 2026 : la dose unique faible de primaquine est réservée aux zones de faible transmission et n'est pas recommandée en zone de transmission modérée à élevée."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "medicament",
+  "id": 318,
+  "champ": "posologieAdulte",
+  "valeur": [
+   "Cure radicale : 0,25 à 0,5 mg base/kg/jour pendant 14 jours (ou 0,5 mg/kg/j pendant 7 jours) après un test G6PD normal",
+   "Transmission de P. falciparum (zones de faible transmission seulement) : 0,25 mg base/kg en dose unique avec la CTA, sans test G6PD ; pas chez la femme enceinte, le nourrisson de moins de 1 mois ni la femme allaitant un nourrisson de moins de 1 mois"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf",
+  "motif": "Conditions d'emploi et exclusions de la dose unique faible selon la recommandation OMS 2026."
+ },
+ {
+  "date": "2026-12-06",
+  "cible": "medicament",
+  "id": 213,
+  "champ": "posologieEnfant",
+  "valeur": [
+   "4 doses de 0,5 ml IM à partir de 5 mois : 3 doses à au moins 4 semaines d'intervalle (par ex. 5, 6 et 7 mois), puis 4e dose 6 à 18 mois après la 3e (par ex. vers 15–18 mois)",
+   "Une 5e dose, 1 an après la 4e, peut être donnée en zone de transmission très saisonnière ou si le risque reste élevé pendant la 3e année de vie (selon le programme national)",
+   "Suivre l'âge et le calendrier fixés par le programme national (introduction progressive en RDC)"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 — https://media.malariaworld.org/B09879_eng_compressed_d79030ed4c.pdf",
+  "motif": "OMS, édition de septembre 2026 (recommandation actualisée, forte, certitude élevée) : schéma à 4 doses dès 5 mois, intervalle minimal de 4 semaines, 4e dose 6 à 18 mois après la 3e (l'ancien texte indiquait « 12 mois après la 3e ») ; 5e dose possible dans certains contextes."
  }
 ]
