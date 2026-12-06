@@ -1,473 +1,449 @@
 {
- "dateIsoCas": "2026-11-29",
+ "dateIsoCas": "2026-12-06",
  "casCliniques": [
   {
-   "id": "2026-11-29-palu-simple-al-vomissement",
-   "titre": "Fièvre et TDR positif chez un enfant de 3 ans qui vomit son premier comprimé",
+   "id": "2026-12-06-palu-grave-anemie-severe-enfant",
+   "titre": "Pâleur extrême et respiration rapide chez une fillette de 2 ans fébrile",
    "theme": "paludisme",
-   "niveau": "Niveau 1",
-   "presentation": "Garçon de 3 ans, 13 kg, amené au centre de santé par sa mère pour une fièvre depuis 2 jours avec frissons et perte d'appétit. Température 39,1 °C, FR 32/min, pas de tirage, conscient et joue pendant l'examen, boit normalement, pas de convulsions, pas de pâleur palmaire intense, pas d'ictère, pas de vomissements répétés. Pas de traitement antipaludique depuis 2 mois. Périmètre brachial 14,2 cm, pas d'œdèmes.",
+   "niveau": "Niveau 2",
+   "presentation": "Fille de 2 ans, 10 kg, transférée d'un centre de santé du Sud-Ubangi pour une fièvre depuis 4 jours. Elle est très fatiguée et n'arrive plus à s'asseoir seule. Température 39,4 °C, FR 58/min avec respiration ample, FC 168/min, temps de recoloration 2 secondes, pâleur palmaire et conjonctivale intense, foie à 3 cm, rate à 2 cm. Pas de convulsions, elle répond à la voix. Périmètre brachial 13,6 cm, pas d'œdèmes. TDR paludisme positif.",
    "etapes": [
     {
-     "info": "Le TDR paludisme (HRP2) est positif. Aucun signe de danger n'est retrouvé.",
-     "question": "Quel traitement prescrire ?",
+     "info": "Hémoglobine 3,8 g/dl, glycémie capillaire 4,8 mmol/l (87 mg/dl). Un donneur compatible est disponible.",
+     "question": "Quelle prise en charge débuter immédiatement ?",
      "options": [
-      "Quinine orale 10 mg/kg 3 fois par jour pendant 7 jours",
-      "Artéméther-luméfantrine 20/120 mg : 2 comprimés par prise pendant 3 jours",
-      "Artéméther-luméfantrine 20/120 mg : 1 comprimé par prise, 6 prises (H0, H8, puis matin et soir les jours 2 et 3), avec du lait ou un aliment gras, et paracétamol 15 mg/kg toutes les 6 h si fièvre",
-      "Artésunate injectable 3 mg/kg et transfert à l'hôpital"
-     ],
-     "bonne": 2,
-     "explication": "Paludisme simple confirmé par TDR, sans signe de gravité : CTA par voie orale pendant 3 jours selon le PNLP. Pour l'artéméther-luméfantrine, la dose dépend du poids : de 5 à 14 kg, 1 comprimé par prise ; de 15 à 24 kg, 2 comprimés. À 13 kg, il faut donc 1 comprimé par prise, soit 6 comprimés au total. La prise avec du lait ou un aliment gras améliore l'absorption de la luméfantrine. L'artésunate injectable est réservé au paludisme grave ; la quinine orale n'est plus un traitement de première intention."
-    },
-    {
-     "info": "La première dose est donnée devant l'infirmier. Vingt minutes plus tard, l'enfant vomit une fois ; il est ensuite calme et boit.",
-     "question": "Que faire ?",
-     "options": [
-      "Redonner la dose entière (1 comprimé), avec un peu de lait, puis poursuivre le schéma normalement",
-      "Passer d'emblée à l'artésunate injectable",
-      "Ne rien redonner : la dose est considérée comme absorbée",
-      "Redonner une demi-dose"
-     ],
-     "bonne": 0,
-     "explication": "Vomissement dans les 30 minutes suivant la prise : on redonne la dose entière ; entre 30 et 60 minutes : une demi-dose. Un vomissement isolé chez un enfant qui boit ensuite ne fait pas un paludisme grave. En revanche, des vomissements répétés (l'enfant vomit tout ce qu'il avale) sont un signe de danger : il faut alors traiter comme un paludisme grave (artésunate rectal ou injectable) et transférer."
-    },
-    {
-     "info": "La mère doit rentrer chez elle avec le reste du traitement.",
-     "question": "Quel conseil est le plus important ?",
-     "options": [
-      "Donner la 2e prise 8 heures après la première, terminer les 6 prises même si l'enfant va mieux, revenir immédiatement si l'enfant ne peut plus boire, vomit tout, convulse ou devient somnolent, et revenir à J3 si la fièvre persiste",
-      "Arrêter le traitement dès que la fièvre disparaît pour éviter les effets indésirables",
-      "Revenir seulement après 7 jours pour une goutte épaisse de contrôle",
-      "Donner toutes les prises restantes en une seule fois le soir"
-     ],
-     "bonne": 0,
-     "explication": "L'observance du schéma complet de 6 prises conditionne la guérison et limite les résistances. La 2e prise à H8 est souvent oubliée : il faut l'expliquer clairement (montrer les comprimés, indiquer l'heure). La mère doit connaître les signes de danger qui imposent un retour immédiat et revenir à J3 si la fièvre persiste. Une goutte épaisse de contrôle systématique n'est pas nécessaire si l'enfant guérit."
-    },
-    {
-     "info": "L'enfant guérit. Il revient 18 jours plus tard avec une nouvelle fièvre à 38,8 °C, sans signe de danger. Le TDR HRP2 est encore positif.",
-     "question": "Comment interpréter ce TDR ?",
-     "options": [
-      "Il est faussement positif : ne jamais traiter un enfant revenu dans le mois",
-      "Il prouve un échec thérapeutique : donner de la quinine",
-      "Il peut rester positif 2 à 6 semaines après un paludisme traité (antigène HRP2 persistant) : faire une goutte épaisse et chercher une autre cause de fièvre",
-      "Il prouve une réinfection : redonner la même CTA sans autre examen"
-     ],
-     "bonne": 2,
-     "explication": "L'antigène HRP2 persiste dans le sang 2 à 6 semaines après la disparition des parasites : un TDR HRP2 positif chez un enfant traité récemment ne permet pas de conclure. On fait une goutte épaisse : si elle est positive, une fièvre qui réapparaît dans les 28 jours fait suspecter un échec, traité par une CTA différente (par exemple artésunate-amodiaquine) ; si elle est négative, on recherche une autre cause (pneumonie, otite, infection urinaire, typhoïde…) selon la PCIME."
-    }
-   ],
-   "conclusion": "Le paludisme simple de l'enfant se traite par une CTA dosée selon le poids (artéméther-luméfantrine 1 comprimé par prise de 5 à 14 kg), première dose donnée devant le soignant, à redonner entièrement en cas de vomissement dans les 30 minutes. Après un traitement récent, un TDR HRP2 positif impose une goutte épaisse.",
-   "pathologie": 1,
-   "source": "OMS, Lignes directrices sur le paludisme (2025) ; PNLP RDC ; PCIME (OMS/UNICEF) ; MSF, Guide clinique et thérapeutique"
-  },
-  {
-   "id": "2026-11-29-vih-charge-virale-elevee-tld",
-   "titre": "Charge virale élevée chez une femme sous TLD depuis 2 ans",
-   "theme": "vihtb",
-   "niveau": "Niveau 1",
-   "presentation": "Femme de 32 ans, 58 kg, vivant avec le VIH, sous TLD (ténofovir 300 mg + lamivudine 300 mg + dolutégravir 50 mg) depuis 2 ans, vient au centre de santé pour son renouvellement. Elle se sent bien. Sa dernière charge virale, il y a 12 mois, était indétectable. Le résultat de la charge virale prélevée le mois dernier revient à 4 800 copies/ml. Pas de toux, pas de fièvre, pas d'amaigrissement. Elle n'est pas enceinte (test négatif).",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quelle est la conduite à tenir devant ce résultat ?",
-     "options": [
-      "Rechercher les causes d'une mauvaise observance, organiser des séances de soutien renforcé à l'observance pendant 3 mois, sans changer le traitement, puis refaire une charge virale",
-      "Ne rien faire : 4 800 copies/ml est une virémie de bas niveau",
-      "Arrêter les ARV en attendant un génotypage",
-      "Passer immédiatement à un schéma de 2e ligne à base d'inhibiteur de protéase"
-     ],
-     "bonne": 0,
-     "explication": "Une charge virale ≥ 1 000 copies/ml chez une personne sous ARV impose d'abord un soutien renforcé à l'observance pendant 3 mois, puis une nouvelle charge virale. Le dolutégravir a une barrière génétique élevée : la plupart des virémies sous TLD sont dues à des problèmes d'observance ou d'interactions, et non à une résistance. Arrêter les ARV expose à un rebond viral et à une maladie avancée. La virémie de bas niveau correspond à 50 à 999 copies/ml."
-    },
-    {
-     "info": "Lors de l'entretien, elle explique qu'elle prend son comprimé de TLD le matin avec un comprimé de fer-acide folique et un antiacide (hydroxyde d'aluminium-magnésium) prescrits pour des brûlures d'estomac. Elle oublie environ une prise par semaine.",
-     "question": "Quel conseil donner pour ces médicaments associés ?",
-     "options": [
-      "Remplacer le TLD par la double dose de dolutégravir",
-      "Prendre le TLD en même temps que le fer pour ne pas oublier",
-      "Arrêter définitivement le fer, qui est contre-indiqué avec les ARV",
-      "Prendre le TLD 2 heures avant ou 6 heures après le fer, le calcium, le zinc ou les antiacides"
-     ],
-     "bonne": 3,
-     "explication": "Les cations polyvalents (fer, calcium, zinc, magnésium, aluminium des antiacides) chélatent le dolutégravir dans le tube digestif et réduisent fortement son absorption. Il faut prendre le dolutégravir 2 heures avant ou 6 heures après ces produits. La double dose de dolutégravir n'est indiquée qu'avec la rifampicine. Le fer n'est pas contre-indiqué."
-    },
-    {
-     "info": "Après 3 mois de soutien (horaire fixe avec alarme du téléphone, prise à distance du fer et de l'antiacide, soutien d'une pair éducatrice), la nouvelle charge virale est inférieure à 50 copies/ml.",
-     "question": "Quelle est la suite ?",
-     "options": [
-      "Arrêter le cotrimoxazole et le TLD puisque la charge virale est indétectable",
-      "Poursuivre le TLD, contrôler la charge virale dans 12 mois (suivi annuel), et proposer un modèle de soins différencié une fois la stabilité confirmée",
-      "Refaire une charge virale chaque mois pendant un an",
-      "Passer quand même à une 2e ligne par prudence"
+      "Quinine en dose de charge 20 mg/kg dans du glucosé 5 %, sans transfusion tant que l'enfant est consciente",
+      "Artésunate 30 mg IV (3 mg/kg) à H0, H12 et H24 puis une fois par jour, et transfusion de sang total 20 ml/kg (200 ml) ou de culot globulaire 10 ml/kg (100 ml) en 3 à 4 h",
+      "Artésunate 24 mg IV (2,4 mg/kg) et remplissage rapide par Ringer lactate 20 ml/kg pour corriger la respiration rapide",
+      "Artésunate-amodiaquine par voie orale pendant 3 jours et fer à forte dose"
      ],
      "bonne": 1,
-     "explication": "La charge virale est de nouveau supprimée : l'échec n'est pas confirmé, on poursuit le TLD. Le suivi reprend selon le calendrier habituel (charge virale annuelle chez l'adulte stable). Une fois la stabilité confirmée, on propose des modèles de soins différenciés : renouvellement des ARV pour 3 à 6 mois, groupes communautaires, visites espacées. Si la deuxième charge virale était restée ≥ 1 000 copies/ml, l'échec aurait été confirmé : sous dolutégravir, on poursuit le TLD avec un soutien renforcé et on ne change pour un inhibiteur de protéase boosté qu'en cas de résistance au dolutégravir prouvée par génotypage ou selon le protocole national."
+     "explication": "Paludisme grave (prostration, anémie sévère, détresse respiratoire par acidose). L'artésunate est le traitement de référence ; chez l'enfant de moins de 20 kg, la dose est de 3 mg/kg (et non 2,4 mg/kg), soit 30 mg à 10 kg, à H0, H12, H24 puis une fois par jour. Une hémoglobine inférieure à 4 g/dl impose une transfusion (de même qu'une Hb < 6 g/dl avec détresse respiratoire, choc ou forte parasitémie) : sang total 20 ml/kg ou culot 10 ml/kg. La respiration ample traduit l'acidose liée à l'anémie, pas une déshydratation : le remplissage rapide est dangereux. La quinine n'est plus qu'un dernier recours."
+    },
+    {
+     "info": "La transfusion est en cours. Une infirmière propose d'ajouter une perfusion de sérum physiologique 20 ml/kg « pour soutenir le cœur ».",
+     "question": "Comment conduire les liquides et la surveillance ?",
+     "options": [
+      "Accepter : un bolus de 20 ml/kg améliore la perfusion des organes dans le paludisme grave",
+      "Donner du furosémide systématiquement avant toute transfusion, puis un bolus de sérum physiologique",
+      "Perfuser du glucosé 5 % à 150 ml/kg par jour pour prévenir l'hypoglycémie",
+      "Refuser le bolus : pas de remplissage rapide en dehors d'un choc ; après la transfusion, liquides d'entretien seulement (environ 3 à 4 ml/kg/h, alimentation dès que possible), surveillance de la FR, de la FC, des crépitants et du foie toutes les 15 minutes pendant la transfusion, glycémie toutes les 4 h"
+     ],
+     "bonne": 3,
+     "explication": "Dans le paludisme grave de l'enfant, le remplissage rapide augmente la mortalité (œdème pulmonaire, insuffisance cardiaque), sauf choc avéré. Les apports se limitent aux besoins d'entretien. Pendant la transfusion, on recherche les signes de surcharge (FR et FC qui montent, crépitants, foie qui grossit) : ralentir et donner alors du furosémide 1 mg/kg IV. Le furosémide n'est pas systématique. La glycémie est surveillée toutes les 4 h car l'hypoglycémie est fréquente."
+    },
+    {
+     "info": "Après 24 heures et 3 doses d'artésunate, l'enfant est consciente, s'assoit, mange et boit. Hb 7,6 g/dl.",
+     "question": "Que prescrire maintenant ?",
+     "options": [
+      "Relais par une CTA complète de 3 jours : artéméther-luméfantrine 20/120 mg, 1 comprimé par prise (5 à 14 kg), 6 prises (H0, H8, puis matin et soir les jours 2 et 3), avec du lait ou un aliment gras",
+      "Arrêter tout antipaludique : 3 doses d'artésunate suffisent",
+      "Artésunate par voie orale seul pendant 7 jours",
+      "Sulfadoxine-pyriméthamine en dose unique"
+     ],
+     "bonne": 0,
+     "explication": "Après au moins 24 h d'artésunate parentéral, dès que la voie orale est possible, le relais par une CTA complète de 3 jours est obligatoire pour éliminer les parasites et éviter la recrudescence. L'artésunate seul (monothérapie) favorise les résistances. À 10 kg : artéméther-luméfantrine 1 comprimé par prise, 6 prises au total. La sulfadoxine-pyriméthamine n'est pas un traitement curatif du paludisme en RDC."
+    },
+    {
+     "info": "La fillette sort à J4. Hb 7,9 g/dl, pas de fièvre.",
+     "question": "Quel suivi organiser ?",
+     "options": [
+      "Transfuser de nouveau avant la sortie pour atteindre 10 g/dl",
+      "Aucun contrôle nécessaire si l'enfant est apyrétique",
+      "Contrôler l'hémoglobine à J7, J14 et J28 (hémolyse retardée possible après artésunate), consulter en urgence en cas de pâleur, d'urines foncées ou de fièvre, dormir sous moustiquaire imprégnée ; supplémentation en fer et acide folique et déparasitage selon le protocole national une fois l'épisode traité",
+      "Fer injectable immédiatement pour accélérer la correction de l'anémie"
+     ],
+     "bonne": 2,
+     "explication": "Une hémolyse retardée peut survenir 1 à 4 semaines après l'artésunate injectable : l'hémoglobine est contrôlée à J7, J14 et J28. Une nouvelle transfusion n'est pas indiquée chez un enfant stable avec Hb à 7,9 g/dl. L'anémie post-palustre se corrige avec une supplémentation orale et la prévention des réinfections (moustiquaire, chimioprévention selon le programme national). Le fer injectable n'a pas sa place ici."
     }
    ],
-   "conclusion": "Devant une charge virale ≥ 1 000 copies/ml sous TLD : rechercher les causes (oublis, interactions avec le fer, le calcium ou les antiacides), soutien renforcé à l'observance pendant 3 mois, puis nouvelle charge virale avant toute décision de changement. Prendre le dolutégravir 2 h avant ou 6 h après les cations polyvalents.",
-   "pathologie": 177,
-   "source": "OMS, Lignes directrices consolidées sur le VIH (2021, mises à jour 2023-2025) ; PNLS RDC ; MSF, Guide clinique et thérapeutique"
+   "conclusion": "L'anémie sévère est une forme fréquente et mortelle de paludisme grave chez le jeune enfant en RDC. Artésunate 3 mg/kg chez l'enfant de moins de 20 kg, transfusion si Hb < 4 g/dl (ou < 6 g/dl avec signes de gravité), pas de remplissage rapide, relais par une CTA complète et contrôle de l'hémoglobine jusqu'à J28.",
+   "pathologie": 2,
+   "source": "OMS, Lignes directrices sur le paludisme (2025) ; OMS, Prise en charge du paludisme grave, manuel pratique ; Soins hospitaliers pédiatriques, OMS (Pocket book) ; PNLP RDC"
   },
   {
-   "id": "2026-11-29-cholera-enfant-plan-c-kinshasa",
-   "titre": "Diarrhée aqueuse profuse et léthargie chez un enfant de 2 ans à Kinshasa",
+   "id": "2026-12-06-mpox-enfant-kasai-contacts",
+   "titre": "Éruption pustuleuse et ganglions chez un enfant de 6 ans au Kasaï",
    "theme": "epidemies",
    "niveau": "Niveau 1",
-   "presentation": "Fille de 2 ans, 11 kg (poids récent noté sur sa fiche de vaccination), amenée à l'unité de traitement du choléra d'une zone de santé de Kinshasa où des cas confirmés ont été notifiés. Diarrhée aqueuse « eau de riz » très abondante et vomissements depuis 10 heures. Elle est léthargique, les yeux très enfoncés, ne peut pas boire, le pli cutané s'efface très lentement (plus de 2 secondes), le pouls radial est à peine perceptible. Pas d'œdème, périmètre brachial 13,8 cm.",
+   "presentation": "Garçon de 6 ans, 18 kg, amené au centre de santé de Tshikapa (Kasaï) pour une fièvre depuis 5 jours suivie d'une éruption. Il a des ganglions cervicaux et inguinaux douloureux. Environ 60 lésions vésiculo-pustuleuses ombiliquées, toutes au même stade, sur le visage, le tronc, les paumes et les plantes, et quelques ulcérations dans la bouche. Température 38,3 °C, FR 24/min, il boit mais mange peu à cause de la douleur buccale. Yeux normaux. Son grand frère a eu une éruption semblable il y a 2 semaines.",
    "etapes": [
     {
      "info": "",
-     "question": "Comment classer et réhydrater cette enfant ?",
+     "question": "Quelle est l'hypothèse principale et la conduite immédiate ?",
      "options": [
-      "Déshydratation sévère (plan C) : Ringer lactate IV 100 ml/kg, soit 330 ml (30 ml/kg) en 30 minutes puis 770 ml (70 ml/kg) en 2 h 30, par 2 voies veineuses ou voie intra-osseuse si besoin",
-      "Glucosé 5 % 20 ml/kg en 1 h puis SRO",
-      "Déshydratation sévère : Ringer lactate 30 ml/kg en 1 h puis 70 ml/kg en 5 h",
-      "Déshydratation modérée (plan B) : SRO 75 ml/kg en 4 h"
+      "Varicelle : retour à domicile avec de l'aciclovir, sans autre mesure",
+      "Gale surinfectée : benzoate de benzyle et amoxicilline",
+      "Rougeole : vitamine A et vaccination des contacts",
+      "Cas suspect de mpox : isoler l'enfant, couvrir les lésions, notifier le cas, prélever 2 à 3 lésions pour PCR mpox, proposer un test VIH"
      ],
-     "bonne": 0,
-     "explication": "Léthargie, incapacité à boire, yeux enfoncés, pli cutané très lent et pouls faible : déshydratation sévère avec choc, plan C. Chez l'enfant d'un an et plus, Ringer lactate 100 ml/kg : 30 ml/kg en 30 minutes puis 70 ml/kg en 2 h 30, soit pour 11 kg 330 ml puis 770 ml. Le schéma 30 ml/kg en 1 h puis 70 ml/kg en 5 h s'applique au nourrisson de moins de 12 mois. Le glucosé 5 % ne contient pas d'électrolytes et ne convient pas à la réhydratation. On donne des SRO dès que l'enfant peut boire (environ 5 ml/kg/h)."
+     "bonne": 3,
+     "explication": "Fièvre et adénopathies précédant une éruption vésiculo-pustuleuse au même stade, atteignant les paumes et les plantes, avec un contact intrafamilial : c'est la définition d'un cas suspect de mpox, endémique au Kasaï (clade I). Dans la varicelle, les lésions sont à des stades différents, plus centrales, avec peu de ganglions. Tout cas suspect est isolé, notifié et prélevé (écouvillon du liquide, du toit de la vésicule ou de la croûte) pour PCR. Le dépistage du VIH fait partie du bilan."
     },
     {
-     "info": "Pendant la perfusion, l'enfant convulse brièvement. La glycémie capillaire est à 2,2 mmol/l (40 mg/dl).",
-     "question": "Que faire en priorité ?",
+     "info": "La PCR confirme un mpox de clade I. L'enfant boit, n'a pas de signe de déshydratation ni d'atteinte oculaire, son périmètre brachial est à 15 cm. La famille peut lui réserver une pièce.",
+     "question": "Quel traitement proposer ?",
      "options": [
-      "Glucose 10 % 5 ml/kg IV (55 ml), puis contrôle de la glycémie 15 à 30 minutes après, en poursuivant le plan C",
-      "Glucose 50 % 50 ml IV directe",
-      "Phénobarbital 20 mg/kg IV d'emblée",
-      "Arrêter la réhydratation, qui est responsable de la convulsion"
+      "Técovirimat pendant 14 jours pour raccourcir la maladie",
+      "Isolement à domicile jusqu'à la chute de toutes les croûtes ; paracétamol 15 mg/kg (250 mg) toutes les 6 h, bains de bouche à l'eau salée, aliments mous, SRO, lésions lavées à l'eau et au savon et gardées sèches sans les percer ; retour immédiat si l'enfant ne boit plus, si les lésions s'étendent ou s'infectent, ou si un œil devient rouge ou douloureux",
+      "Amoxicilline systématique pendant 7 jours pour prévenir la surinfection",
+      "Prednisolone 1 mg/kg par jour pour diminuer l'inflammation des lésions"
      ],
-     "bonne": 0,
-     "explication": "L'hypoglycémie est une complication fréquente et grave du choléra de l'enfant (jeûne, épuisement des réserves). Chez l'enfant : glucose 10 % 5 ml/kg IV, soit 55 ml pour 11 kg, puis contrôle 15 à 30 minutes après ; l'alimentation et les SRO dès que possible préviennent la récidive. Le glucose 50 % n'est pas utilisé pur chez l'enfant (veinotoxique). La réhydratation doit être poursuivie. Si la convulsion se prolonge au-delà de 5 minutes après correction, une benzodiazépine (diazépam 0,5 mg/kg intrarectal) est indiquée."
+     "bonne": 1,
+     "explication": "Le traitement du mpox repose sur les soins de support. Les essais PALM007 (en RDC) et STOMP n'ont pas montré de bénéfice du técovirimat sur la guérison des lésions : il n'est pas utilisé en routine. Les antibiotiques sont réservés aux surinfections avérées (cloxacilline ou amoxicilline-acide clavulanique), les corticoïdes sont à éviter. Un enfant qui boit, sans plus de 100 lésions, sans atteinte oculaire ni malnutrition, peut être isolé à domicile si une pièce séparée est possible, avec des signes de retour clairs. Il faut hospitaliser en cas de forme grave, d'enfant de moins de 5 ans fragile, de malnutrition ou d'isolement impossible."
     },
     {
-     "info": "Après 3 heures, l'enfant est éveillée, boit avidement, le pouls est bien frappé, le pli cutané s'efface lentement (moins de 2 secondes). Elle a encore des selles liquides abondantes.",
-     "question": "Quelle est la suite du traitement ?",
+     "info": "La mère, enceinte de 24 semaines, et une petite sœur de 8 mois vivent dans la même maison. Elles n'ont aucune lésion.",
+     "question": "Quelle conduite pour ces contacts ?",
      "options": [
-      "Signes de déshydratation modérée : plan B, SRO 75 ml/kg en 4 h (environ 825 ml), compensation des pertes continues par des SRO, poursuite de l'allaitement et de l'alimentation, antibiotique en dose unique et zinc 20 mg par jour pendant 10 jours",
-      "Répéter un plan C complet",
-      "Lopéramide pour diminuer les selles",
-      "Arrêter toute réhydratation et la renvoyer à domicile"
+      "Mettre toute la famille en quarantaine stricte pendant 40 jours",
+      "Donner du técovirimat préventif à la mère et au nourrisson",
+      "Les enregistrer comme contacts et les surveiller pendant 21 jours (température, apparition de lésions), limiter les contacts rapprochés avec le malade (un seul adulte soignant, lavage des mains, linge séparé), proposer la vaccination post-exposition selon la disponibilité et le protocole national, idéalement dans les 4 jours suivant le contact, et adresser la mère à un suivi prénatal rapproché",
+      "Attendre l'apparition de lésions avant toute mesure, la vaccination étant inutile après un contact"
      ],
-     "bonne": 0,
-     "explication": "Après le plan C, on réévalue : s'il persiste des signes de déshydratation modérée, on passe au plan B (SRO 75 ml/kg en 4 h), puis on compense les pertes continues par des SRO (lit à choléra avec seau gradué). Antibiotique en dose unique pour un patient hospitalisé avec déshydratation sévère : azithromycine 20 mg/kg (220 mg) ou doxycycline 2 à 4 mg/kg selon le protocole et la sensibilité locale. Zinc chez l'enfant de moins de 5 ans : 20 mg par jour pendant 10 jours. Les antidiarrhéiques (lopéramide) sont contre-indiqués chez l'enfant."
-    },
-    {
-     "info": "La mère demande comment éviter que ses deux autres enfants tombent malades.",
-     "question": "Quelle mesure est la plus utile autour de ce cas ?",
-     "options": [
-      "Lavage des mains à l'eau et au savon (ou solution chlorée à 0,05 %) après les selles et avant de manger ou de préparer les repas, eau de boisson traitée (chlore) ou bouillie, désinfection du domicile, notification et intervention ciblée autour du cas avec vaccination orale si elle est organisée",
-      "Fermer l'unité de traitement du choléra aux accompagnants",
-      "Donner à toute la famille une cure de 3 jours de ciprofloxacine",
-      "Interdire l'allaitement pendant l'épidémie"
-     ],
-     "bonne": 0,
-     "explication": "La prévention repose sur l'eau, l'assainissement et l'hygiène : lavage des mains, traitement de l'eau de boisson, désinfection du domicile et des excréta. L'intervention ciblée autour des cas (CATI) associe ces mesures, la distribution de chlore et de SRO, et la vaccination anticholérique orale lorsqu'elle est organisée. La chimioprophylaxie de masse n'est pas recommandée (résistances). L'allaitement protège l'enfant et doit être poursuivi."
+     "bonne": 2,
+     "explication": "L'incubation du mpox peut aller jusqu'à 21 jours : les contacts sont suivis pendant cette période. La vaccination post-exposition (MVA-BN, utilisable chez la femme enceinte et, en situation d'épidémie, chez l'enfant selon l'OMS ; LC16m8 dès 1 an hors immunodépression) est plus efficace dans les 4 jours suivant le contact, mais reste utile jusqu'à 14 jours. La femme enceinte et le nourrisson sont à risque de forme grave et la grossesse expose à des pertes fœtales : il faut les éloigner autant que possible des soins au malade et assurer un suivi obstétrical. Il n'existe pas de quarantaine de 40 jours ni de traitement préventif par técovirimat."
     }
    ],
-   "conclusion": "Choléra avec déshydratation sévère chez un enfant de 2 ans : plan C (Ringer lactate 100 ml/kg, 30 ml/kg en 30 minutes puis 70 ml/kg en 2 h 30 à partir d'un an), recherche et correction de l'hypoglycémie (glucose 10 % 5 ml/kg), réévaluation puis plan B, antibiotique en dose unique, zinc 10 jours, et mesures d'hygiène autour du cas.",
-   "pathologie": 19,
-   "source": "OMS/GTFCC, prise en charge des patients atteints de choléra ; MSF, Prise en charge d'une épidémie de choléra ; PCIME ; Programme national d'élimination du choléra (RDC)"
+   "conclusion": "Au Kasaï, toute fièvre avec adénopathies et éruption vésiculo-pustuleuse au même stade doit faire suspecter un mpox : isolement, notification, PCR et test VIH. Le traitement est symptomatique (sans técovirimat en routine), les contacts sont suivis 21 jours et vaccinés selon la disponibilité, avec une attention particulière à la femme enceinte et au jeune enfant.",
+   "pathologie": 64,
+   "source": "OMS, Prise en charge clinique et prévention et contrôle des infections pour le mpox (2025) ; OMS, position sur les vaccins contre le mpox (2024) ; essai PALM007 (NEJM, 2025) ; Programme national de lutte contre le mpox, RDC"
   },
   {
-   "id": "2026-11-29-geu-rompue-choc",
-   "titre": "Douleur pelvienne brutale et malaise chez une jeune femme en aménorrhée",
-   "theme": "obstetrique",
+   "id": "2026-12-06-vih-avance-tb-lam-iris",
+   "titre": "Toux, amaigrissement et VIH découvert chez un homme de 34 ans",
+   "theme": "vihtb",
    "niveau": "Niveau 2",
-   "presentation": "Femme de 24 ans, 52 kg, amenée aux urgences de l'hôpital général de référence pour une douleur abdominale basse brutale, à droite, apparue il y a 3 heures, suivie d'un malaise et d'une douleur de l'épaule droite. Dernières règles il y a 7 semaines ; petites pertes de sang noirâtre depuis 4 jours. Antécédent d'infection génitale haute traitée il y a 2 ans. PA 80/50 mmHg, pouls 128/min, FR 26/min, pâleur conjonctivale marquée, extrémités froides. Abdomen sensible avec défense diffuse ; douleur vive au toucher vaginal dans le cul-de-sac de Douglas.",
+   "presentation": "Homme de 34 ans, 48 kg (60 kg il y a 3 mois), chauffeur à Kisangani, hospitalisé pour une toux depuis 6 semaines, des sueurs nocturnes et un amaigrissement. Le test VIH réalisé à l'admission est positif. Il marche seul. Température 38,2 °C, FR 24/min, FC 104/min, SpO₂ 95 %, PA 110/70. Muguet buccal, pas de céphalées ni de raideur de nuque. Il n'a jamais pris d'ARV.",
    "etapes": [
     {
-     "info": "",
-     "question": "Quel diagnostic évoquer en premier et quelle est la première conduite ?",
+     "info": "Le taux de CD4 est de 85/mm³.",
+     "question": "Quels examens demander en priorité ?",
      "options": [
-      "Grossesse extra-utérine rompue avec choc hémorragique : 2 voies veineuses de gros calibre, remplissage par Ringer lactate, prélèvement pour hémoglobine, groupe sanguin et Rhésus, commande de sang, test de grossesse urinaire, appel immédiat du chirurgien",
-      "Appendicite : antalgiques et observation pendant 6 heures",
-      "Infection génitale haute : ceftriaxone, doxycycline et métronidazole",
-      "Fausse couche : misoprostol par voie orale"
+      "TB-LAM urinaire et Xpert MTB/RIF Ultra sur crachat, antigène cryptococcique sérique (CD4 < 200)",
+      "Microscopie des crachats seule, et attendre le résultat avant tout autre bilan",
+      "Radiographie du thorax seule : elle suffit à poser le diagnostic de tuberculose",
+      "Culture des crachats et attendre 6 semaines le résultat avant de traiter"
      ],
      "bonne": 0,
-     "explication": "Femme en âge de procréer, aménorrhée, métrorragies, douleur pelvienne brutale, douleur scapulaire (irritation diaphragmatique par l'hémopéritoine) et choc : c'est une grossesse extra-utérine rompue jusqu'à preuve du contraire. L'antécédent d'infection génitale haute est un facteur de risque. La réanimation (2 voies veineuses, remplissage, groupe et sang) et l'alerte chirurgicale se font simultanément."
+     "explication": "Avec moins de 200 CD4, le patient a une maladie à VIH avancée. L'OMS recommande le TB-LAM urinaire (performant justement chez les patients très immunodéprimés) associé à un test moléculaire rapide (Xpert MTB/RIF Ultra) qui détecte aussi la résistance à la rifampicine. L'antigène cryptococcique sérique est systématique si CD4 < 200 : un résultat positif sans méningite impose un traitement préventif par fluconazole, et un résultat positif avec céphalées impose une ponction lombaire. La microscopie seule manque beaucoup de tuberculoses chez les patients VIH+."
     },
     {
-     "info": "Le test de grossesse urinaire est positif. L'échographie au lit montre un utérus vide et un épanchement abondant dans le cul-de-sac de Douglas et l'espace de Morison. Après 1 litre de Ringer lactate, la PA est à 85/55 mmHg.",
-     "question": "Quelle décision prendre ?",
+     "info": "TB-LAM positif ; Xpert : M. tuberculosis détecté, résistance à la rifampicine non détectée. Antigène cryptococcique négatif.",
+     "question": "Quel traitement antituberculeux prescrire ?",
      "options": [
-      "Poursuivre le remplissage jusqu'à normalisation de la PA avant d'aller au bloc",
-      "Laparotomie en urgence sans attendre une stabilisation complète, salpingectomie, avec transfusion pendant l'intervention",
-      "Méthotrexate 50 mg/m² IM et surveillance de la β-hCG",
-      "Doser la β-hCG quantitative et décider dans 48 heures"
-     ],
-     "bonne": 1,
-     "explication": "GEU rompue chez une patiente instable : la seule façon d'arrêter l'hémorragie est chirurgicale. La laparotomie ne doit pas être retardée par une tentative de stabilisation complète ; le remplissage massif sans hémostase aggrave le saignement (dilution, hypothermie). Le méthotrexate est réservé à la GEU non rompue chez une patiente stable (β-hCG < 5 000 UI/l, masse < 3,5 cm sans activité cardiaque, suivi possible)."
-    },
-    {
-     "info": "La banque de sang n'a qu'une poche compatible disponible. À l'ouverture, on trouve un hémopéritoine important, sans signe d'infection ni de contamination digestive.",
-     "question": "Quelle mesure permet de compenser la perte sanguine ?",
-     "options": [
-      "Autotransfusion : recueillir le sang de l'hémopéritoine, le filtrer sur compresses stériles avec un anticoagulant et le retransfuser, selon le protocole de la structure, en complément de la poche disponible",
-      "Donner de l'acide tranexamique seul sans transfusion",
-      "Différer la chirurgie jusqu'à l'arrivée de donneurs",
-      "Perfuser uniquement des cristalloïdes jusqu'à 6 litres"
-     ],
-     "bonne": 0,
-     "explication": "En l'absence de sang suffisant, l'autotransfusion du sang de l'hémopéritoine d'une GEU rompue récente, non infecté, est une technique simple et salvatrice, décrite dans les protocoles MSF et OMS : le sang est recueilli, filtré (compresses ou filtre de transfusion) et additionné d'anticoagulant (citrate) avant d'être retransfusé. Les cristalloïdes en grande quantité ne transportent pas d'oxygène et diluent les facteurs de coagulation."
-    },
-    {
-     "info": "L'intervention se passe bien. Le groupe sanguin revient O Rhésus négatif.",
-     "question": "Que faut-il prévoir avant la sortie ?",
-     "options": [
-      "Méthotrexate complémentaire systématique",
-      "Immunoglobuline anti-D dans les 72 heures, fer, conseil en planification familiale, et échographie précoce (avant 7 semaines) lors de la prochaine grossesse en raison du risque de récidive",
-      "Contre-indication définitive à toute grossesse",
-      "Rien de particulier : la patiente est guérie"
-     ],
-     "bonne": 1,
-     "explication": "Une femme Rhésus négatif doit recevoir une immunoglobuline anti-D après une GEU pour prévenir l'allo-immunisation. Une supplémentation en fer corrige l'anémie. Le risque de récidive de GEU est augmenté (autre trompe souvent altérée) : contraception si elle le souhaite, et échographie précoce lors d'une prochaine grossesse. Une grossesse intra-utérine reste possible avec la trompe restante."
-    }
-   ],
-   "conclusion": "Douleur pelvienne et choc chez une femme en aménorrhée : penser GEU rompue. Réanimation et laparotomie sans attendre la stabilisation complète ; autotransfusion si le sang manque ; anti-D si Rhésus négatif et échographie précoce à la grossesse suivante.",
-   "pathologie": 85,
-   "source": "OMS, Prise en charge des complications de la grossesse et de l'accouchement (MCPC) ; MSF, Soins obstétricaux et néonatals essentiels ; MSF, Guide clinique et thérapeutique"
-  },
-  {
-   "id": "2026-11-29-convulsion-febrile-neuropalu",
-   "titre": "Convulsions prolongées avec fièvre chez un enfant de 2 ans",
-   "theme": "pediatrie",
-   "niveau": "Niveau 1",
-   "presentation": "Garçon de 2 ans, 12 kg, amené en courant au centre de santé par son père : fièvre depuis 2 jours, il convulse depuis environ 10 minutes (mouvements cloniques des 4 membres, yeux révulsés). Température 39,8 °C, FR 40/min, SpO₂ non disponible. Pas de voie veineuse posée. Pas d'antécédent d'épilepsie. Vaccination à jour selon la carte.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quelle est la conduite immédiate ?",
-     "options": [
-      "Bain d'eau froide pour faire baisser la fièvre",
-      "Mettre une cuillère entre les dents pour éviter la morsure de la langue, puis attendre la fin de la crise",
-      "Position latérale de sécurité, libérer les voies aériennes, oxygène si disponible, glycémie capillaire, et diazépam 0,5 mg/kg par voie intrarectale, soit 6 mg (1,2 ml de la solution à 5 mg/ml)",
-      "Diazépam 10 mg par voie intrarectale"
+      "RHZE 4 comprimés par jour pendant 2 mois puis RH 4 comprimés pendant 4 mois",
+      "Streptomycine injectable associée à RHZE pendant 2 mois",
+      "RHZE 3 comprimés par jour à jeun pendant 2 mois, puis RH 3 comprimés pendant 4 mois, avec pyridoxine 10 à 25 mg par jour",
+      "RHZE pendant 2 mois puis RH pendant 10 mois"
      ],
      "bonne": 2,
-     "explication": "Une crise qui dure plus de 5 minutes doit être arrêtée. On protège l'enfant (rien dans la bouche), on le met en position latérale de sécurité, on aspire et on donne de l'oxygène. Sans voie veineuse : diazépam 0,5 mg/kg intrarectal (maximum 10 mg), soit 6 mg pour 12 kg (ou midazolam 0,3 mg/kg en buccal). 10 mg dépasserait la dose chez cet enfant et exposerait à une dépression respiratoire. La glycémie doit être mesurée immédiatement."
+     "explication": "Tuberculose pulmonaire sensible : 2 mois de RHZE puis 4 mois de RH, en comprimés à doses fixes selon le poids. De 40 à 54 kg : 3 comprimés par jour. La pyridoxine prévient la neuropathie liée à l'isoniazide chez le patient VIH+ et dénutri. La streptomycine n'a plus sa place dans le schéma de première ligne et la phase de continuation de 10 mois est réservée aux tuberculoses méningées et ostéo-articulaires."
     },
     {
-     "info": "La glycémie capillaire est à 2,2 mmol/l (40 mg/dl). Dix minutes après le diazépam, l'enfant convulse toujours. Une voie veineuse a pu être posée.",
-     "question": "Que faire maintenant ?",
+     "info": "Le traitement antituberculeux est bien toléré depuis 5 jours.",
+     "question": "Quand et comment débuter les antirétroviraux ?",
      "options": [
-      "Trois nouvelles doses de diazépam à 5 minutes d'intervalle",
-      "Attendre 30 minutes que le premier diazépam agisse",
-      "Glucose 50 % 1 ml/kg en IV directe",
-      "Glucose 10 % 5 ml/kg IV (60 ml) et une seconde et dernière dose de diazépam (0,2 à 0,3 mg/kg IV lente, soit environ 3 mg), en surveillant la respiration avec le ballon à portée de main"
+      "Attendre la fin des 6 mois de traitement antituberculeux pour éviter les interactions",
+      "Attendre 8 semaines comme pour une méningite tuberculeuse",
+      "Débuter le TLD seul, 1 comprimé par jour, le même jour que les antituberculeux",
+      "Dans les 2 semaines suivant le début du traitement antituberculeux : TLD 1 comprimé par jour + dolutégravir 50 mg 12 h plus tard (dolutégravir 2 fois par jour) pendant toute la durée de la rifampicine et 2 semaines après, avec cotrimoxazole 800/160 mg une fois par jour"
      ],
      "bonne": 3,
-     "explication": "Une glycémie < 2,5 mmol/l (45 mg/dl) chez un enfant gravement malade (< 3 mmol/l chez l'enfant malnutri) doit être corrigée : glucose 10 % 5 ml/kg IV, soit 60 ml, puis contrôle à 15-30 minutes. La benzodiazépine ne peut être renouvelée qu'une seule fois, après 5 à 10 minutes. Si la crise persiste après 2 doses (état de mal établi), le traitement de 2e ligne (phénobarbital 20 mg/kg IV en 20 minutes) se fait à l'hôpital, où l'enfant doit être transféré. Le glucose 50 % non dilué est veinotoxique chez l'enfant."
+     "explication": "En cas de tuberculose, l'OMS recommande de débuter les ARV dans les 2 semaines suivant le début du traitement antituberculeux, quel que soit le taux de CD4 (sauf méningite tuberculeuse : différer de 4 à 8 semaines). La rifampicine, inducteur enzymatique, diminue les concentrations de dolutégravir : on ajoute une dose de 50 mg de dolutégravir 12 h après le TLD, jusqu'à 2 semaines après l'arrêt de la rifampicine. Le cotrimoxazole prophylactique fait partie du paquet de soins de la maladie à VIH avancée."
     },
     {
-     "info": "La crise cède. Une heure plus tard, l'enfant ne se réveille pas : il ne localise pas la douleur et ne fixe pas le regard. Le TDR paludisme est positif.",
-     "question": "Quel est le diagnostic et le traitement avant le transfert ?",
+     "info": "Trois semaines après le début des ARV, alors qu'il allait mieux, il présente une nouvelle fièvre, des ganglions cervicaux augmentés de volume et une toux plus importante. Il prend tous ses médicaments.",
+     "question": "Quelle est la conduite à tenir ?",
      "options": [
-      "Paludisme grave (neuropaludisme, convulsions répétées, hypoglycémie) : artésunate 3 mg/kg (36 mg) IV ou IM, ceftriaxone 100 mg/kg si une méningite ne peut être exclue, glucosé 10 % en entretien, transfert à l'hôpital",
-      "Convulsion fébrile simple : paracétamol et retour à domicile",
-      "Paludisme simple : artéméther-luméfantrine par voie orale",
-      "Méningite : ponction lombaire au centre de santé avant tout traitement"
-     ],
-     "bonne": 0,
-     "explication": "Ce n'est pas une convulsion fébrile simple : la crise a duré plus de 15 minutes et le coma persiste après la crise. Avec un TDR positif, il s'agit d'un paludisme grave (troubles de conscience, convulsions, hypoglycémie). Artésunate 3 mg/kg chez l'enfant de moins de 20 kg, soit 36 mg, IV ou IM. Une méningite associée ne peut pas être exclue chez un enfant comateux : ceftriaxone avant le transfert. On maintient une perfusion de glucosé 10 % (besoins d'entretien, sans remplissage rapide) et on surveille la glycémie."
-    },
-    {
-     "info": "",
-     "question": "Quels éléments distinguent une convulsion fébrile simple d'une convulsion fébrile compliquée ?",
-     "options": [
-      "La convulsion fébrile simple est généralisée, dure moins de 15 minutes, ne se répète pas dans les 24 heures, survient entre 6 mois et 5 ans, avec un retour rapide à un état de conscience normal",
-      "La convulsion fébrile simple survient seulement après 5 ans",
-      "La convulsion fébrile simple impose un traitement antiépileptique de fond",
-      "Toute convulsion avec fièvre est une convulsion fébrile simple"
-     ],
-     "bonne": 0,
-     "explication": "Convulsion fébrile simple : enfant de 6 mois à 5 ans, crise généralisée brève (moins de 15 minutes), unique sur 24 heures, réveil rapide et examen neurologique normal ; pas de traitement de fond, les antipyrétiques ne préviennent pas les récidives. En RDC, toute convulsion fébrile impose un TDR paludisme, la recherche de signes de méningite et une glycémie : un neuropaludisme ou une méningite se présentent souvent ainsi."
-    }
-   ],
-   "conclusion": "Convulsion de plus de 5 minutes chez l'enfant : PLS, glycémie, diazépam 0,5 mg/kg intrarectal (maximum 10 mg), une seule répétition, correction de l'hypoglycémie par glucose 10 % 5 ml/kg. Une convulsion fébrile prolongée suivie d'un coma avec TDR positif est un paludisme grave : artésunate, antibiotique si doute de méningite, transfert.",
-   "pathologie": 38,
-   "source": "OMS, Soins hospitaliers pédiatriques (Pocket Book, 2e éd.) ; OMS, Lignes directrices sur le paludisme (2025) ; PCIME ; MSF, Guide clinique et thérapeutique"
-  },
-  {
-   "id": "2026-11-29-cystite-puis-pyelonephrite",
-   "titre": "Brûlures mictionnelles chez une femme de 28 ans, puis fièvre et douleur lombaire",
-   "theme": "antibiotiques",
-   "niveau": "Niveau 1",
-   "presentation": "Femme de 28 ans, 60 kg, consulte au centre de santé pour des brûlures en urinant et des envies fréquentes d'uriner depuis 2 jours. Température 37,2 °C, pas de douleur lombaire, pas de pertes vaginales anormales, pas de vomissements. Bandelette urinaire : leucocytes +++, nitrites positifs.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Que faut-il vérifier avant de choisir l'antibiotique ?",
-     "options": [
-      "Une radiographie de l'abdomen sans préparation",
-      "Rien : prescrire directement de la ciprofloxacine",
-      "Une possible grossesse (date des dernières règles, test), des signes de pyélonéphrite (fièvre, douleur lombaire, frissons, vomissements) et des signes d'IST (pertes, douleurs pelviennes)",
-      "La vitesse de sédimentation"
-     ],
-     "bonne": 2,
-     "explication": "Le traitement d'une infection urinaire dépend de la présence d'une grossesse (choix des molécules, durée, contrôle de la culture), de signes d'atteinte haute (pyélonéphrite) et d'un diagnostic différentiel d'IST (cervicite, infection génitale haute) qui se présente aussi avec des brûlures mictionnelles."
-    },
-    {
-     "info": "Le test de grossesse est négatif. Il n'y a ni fièvre ni douleur lombaire, ni pertes anormales.",
-     "question": "Quel traitement prescrire pour cette cystite simple ?",
-     "options": [
-      "Ceftriaxone 1 g IM pendant 5 jours",
-      "Amoxicilline 1 g 3 fois par jour pendant 10 jours",
-      "Fosfomycine 3 g en dose unique, ou nitrofurantoïne 100 mg 2 fois par jour pendant 5 jours au cours des repas",
-      "Ciprofloxacine 500 mg 2 fois par jour pendant 7 jours"
-     ],
-     "bonne": 2,
-     "explication": "Cystite simple de la femme : nitrofurantoïne 100 mg 2 fois par jour pendant 5 jours ou fosfomycine 3 g en dose unique (à jeun, de préférence le soir). Le cotrimoxazole 960 mg 2 fois par jour pendant 3 jours n'est utilisable que si la résistance locale est faible. Les fluoroquinolones sont à réserver aux infections hautes pour limiter les résistances et les effets indésirables (tendinopathies). L'amoxicilline seule est souvent inefficace (résistance fréquente d'E. coli) et l'antibiothérapie injectable est inutile."
-    },
-    {
-     "info": "Quatre mois plus tard, elle revient avec une fièvre à 39,2 °C, des frissons, une douleur lombaire droite et des brûlures mictionnelles. Elle n'est pas enceinte, ne vomit pas, PA 115/70 mmHg, pouls 100/min, conscience normale.",
-     "question": "Quel est le traitement adapté ?",
-     "options": [
-      "Nitrofurantoïne 100 mg 2 fois par jour pendant 10 jours",
-      "Amoxicilline 500 mg 3 fois par jour pendant 3 jours",
-      "Fosfomycine 3 g en dose unique, comme la dernière fois",
-      "Pyélonéphrite simple : ECBU si disponible, ceftriaxone 1 g IV ou IM par jour, puis relais oral par ciprofloxacine 500 mg 2 fois par jour, pour 7 jours au total, paracétamol et boissons abondantes"
-     ],
-     "bonne": 3,
-     "explication": "Fièvre, frissons et douleur lombaire : pyélonéphrite. Sans signe de gravité, ni grossesse, ni vomissements, elle peut être traitée en ambulatoire avec surveillance : ceftriaxone 1 g par jour (ou gentamicine 5 mg/kg par jour) puis relais oral selon l'antibiogramme (ciprofloxacine 500 mg 2 fois par jour, céfixime ou amoxicilline-acide clavulanique), 7 jours au total avec une fluoroquinolone (10 à 14 jours avec une bêtalactamine orale). Créatinine si possible ; échographie si pas d'amélioration à 72 heures (obstacle, abcès)."
-    },
-    {
-     "info": "",
-     "question": "Pourquoi la fosfomycine et la nitrofurantoïne ne conviennent-elles pas à la pyélonéphrite ?",
-     "options": [
-      "Elles sont contre-indiquées chez la femme",
-      "Elles se concentrent dans les urines mais n'atteignent pas des concentrations suffisantes dans le parenchyme rénal et le sang",
-      "Elles sont trop chères",
-      "Elles provoquent toujours une insuffisance rénale"
+      "Arrêter les ARV jusqu'à la fin du traitement antituberculeux",
+      "Penser à un syndrome inflammatoire de restauration immunitaire (IRIS) paradoxal : poursuivre ARV et antituberculeux, rechercher une autre cause (tuberculose résistante, autre infection, mauvaise observance) et, si les symptômes sont modérés à sévères, prednisolone 1,5 mg/kg par jour pendant 2 semaines puis 0,75 mg/kg par jour pendant 2 semaines",
+      "Conclure à un échec du traitement antituberculeux et ajouter deux nouveaux antituberculeux",
+      "Passer immédiatement à un traitement antirétroviral de deuxième ligne"
      ],
      "bonne": 1,
-     "explication": "La nitrofurantoïne et la fosfomycine orale sont des antibiotiques à élimination urinaire : très efficaces dans la vessie, elles n'atteignent pas des concentrations tissulaires et sanguines suffisantes pour traiter une pyélonéphrite ou une bactériémie. Elles sont réservées à la cystite."
+     "explication": "L'IRIS tuberculeux paradoxal survient typiquement 1 à 4 semaines après le début des ARV chez un patient très immunodéprimé dont la tuberculose s'améliorait. Il ne faut arrêter ni les ARV ni les antituberculeux (sauf menace vitale). Le diagnostic est un diagnostic d'élimination : on vérifie la sensibilité de la tuberculose et on recherche une autre infection. La prednisolone (1,5 mg/kg/jour puis 0,75 mg/kg/jour, 2 semaines chacun) réduit les symptômes et les hospitalisations. Un échec virologique ne se juge qu'après au moins 6 mois d'ARV."
     }
    ],
-   "conclusion": "Avant de traiter une infection urinaire : grossesse, signes de pyélonéphrite, IST. Cystite simple : nitrofurantoïne 5 jours ou fosfomycine 3 g en dose unique, sans fluoroquinolone. Pyélonéphrite simple : ceftriaxone puis relais oral (ciprofloxacine), 7 jours au total.",
-   "pathologie": 25,
-   "source": "OMS, The WHO AWaRe Antibiotic Book (2022) ; MSF, Guide clinique et thérapeutique ; Liste modèle OMS des médicaments essentiels (2025)"
+   "conclusion": "Chez un patient VIH+ avec moins de 200 CD4, on recherche systématiquement la tuberculose (TB-LAM + test moléculaire) et la cryptococcose (CrAg). La tuberculose est traitée sans délai, les ARV débutés dans les 2 semaines avec un double dosage du dolutégravir sous rifampicine, et un IRIS paradoxal se traite sans interrompre les traitements.",
+   "pathologie": 178,
+   "source": "OMS, Lignes directrices consolidées sur le VIH (2021, mises à jour 2024) ; OMS, Lignes directrices consolidées sur la tuberculose, modules 3 et 4 (2024-2025) ; MSF, Guide clinique et thérapeutique ; PNLS et PNLT RDC"
   },
   {
-   "id": "2026-11-29-hyperkaliemie-iec-cotrimoxazole",
-   "titre": "Faiblesse et bradycardie chez un hypertendu sous énalapril, spironolactone et cotrimoxazole",
-   "theme": "pharmaco",
+   "id": "2026-12-06-envenimation-vipere-garrot",
+   "titre": "Pied enflé et gencives qui saignent après une morsure de serpent au champ",
+   "theme": "urgences",
    "niveau": "Niveau 2",
-   "presentation": "Homme de 68 ans, 70 kg, suivi pour hypertension artérielle et insuffisance cardiaque, traité par énalapril 10 mg 2 fois par jour, spironolactone 25 mg par jour et furosémide 40 mg par jour. Il y a 6 jours, on lui a prescrit du cotrimoxazole 960 mg 2 fois par jour pour une infection urinaire et de l'ibuprofène 400 mg 3 fois par jour pour des douleurs du genou. Il consulte pour une grande faiblesse des jambes et des urines moins abondantes. Pouls 44/min, PA 105/60 mmHg, conscient. Kaliémie 7,3 mmol/l (prélèvement non hémolysé), créatinine 280 µmol/l (habituellement 110). ECG : ondes T amples et pointues, QRS élargis à 0,14 s, ondes P aplaties.",
+   "presentation": "Cultivateur de 28 ans, 60 kg, amené à l'hôpital de référence 3 heures après une morsure au pied droit par un serpent brun et trapu dans un champ de manioc. Un garrot a été posé à la cuisse et des scarifications ont été faites autour de la morsure par un tradipraticien. Œdème du pied jusqu'au genou, saignement continu des scarifications, gencives qui saignent. PA 110/70, FC 108/min, FR 20/min, conscient, pas de ptosis ni de trouble de la déglutition.",
    "etapes": [
     {
      "info": "",
-     "question": "Quel est le premier médicament à administrer ?",
+     "question": "Quelles sont les premières mesures ?",
      "options": [
-      "Résine échangeuse d'ions par voie orale",
-      "Gluconate de calcium 10 % 30 ml IV en 5 à 10 minutes, sous monitorage, à répéter après 5 à 10 minutes si l'ECG reste anormal",
-      "Furosémide 80 mg IV",
-      "Atropine 1 mg IV pour la bradycardie, sans autre traitement"
+      "Inciser davantage la plaie et aspirer le venin, puis appliquer de la glace",
+      "Serrer le garrot plus fort pour limiter la diffusion du venin jusqu'à l'arrivée du sérum",
+      "Poser une voie veineuse, retirer le garrot progressivement sous surveillance (sérum antivenimeux et adrénaline à portée de main), immobiliser le membre, réaliser un test de coagulation sur tube sec à 20 minutes (TCST20), marquer la limite de l'œdème, aucune injection IM",
+      "Injecter du diclofénac IM contre la douleur et attendre l'évolution"
      ],
-     "bonne": 1,
-     "explication": "Hyperkaliémie sévère (≥ 6,5 mmol/l) avec signes ECG : le risque immédiat est l'arrêt cardiaque. Le calcium stabilise la membrane myocardique en quelques minutes (sans baisser la kaliémie) ; son effet dure 30 à 60 minutes. La bradycardie est ici due à l'hyperkaliémie : l'atropine seule est peu efficace. Le furosémide et les résines agissent trop lentement pour être le premier geste."
+     "bonne": 2,
+     "explication": "Garrot, incision, succion et glace sont inutiles et dangereux (ischémie, infection, saignement). Le garrot posé depuis longtemps est retiré, de préférence après avoir posé une voie veineuse et préparé le sérum, car sa levée peut libérer brutalement du venin. Le membre est immobilisé. Le TCST20 (2 ml de sang dans un tube en verre sec, lu à 20 minutes) est l'examen clé de l'envenimation vipérine. Les AINS, l'aspirine et les injections IM sont proscrits en cas de trouble de la coagulation."
     },
     {
-     "info": "Après le calcium, les QRS s'affinent. La kaliémie est toujours à 7,1 mmol/l.",
-     "question": "Comment faire baisser rapidement la kaliémie ?",
-     "options": [
-      "Bicarbonate de sodium 8,4 % 250 ml systématiquement",
-      "Insuline rapide 10 UI dans 50 ml de glucose 50 % (ou 250 ml de glucose 10 %) IV en 15 à 30 minutes, associée au salbutamol 10 à 20 mg en nébulisation, avec glycémie toutes les heures pendant 6 heures",
-      "Perfusion de chlorure de potassium pour corriger la faiblesse",
-      "Insuline rapide 10 UI IV seule, sans glucose"
-     ],
-     "bonne": 1,
-     "explication": "L'insuline fait entrer le potassium dans les cellules (baisse d'environ 0,6 à 1 mmol/l en 30 à 60 minutes) ; le glucose prévient l'hypoglycémie, qui peut survenir plusieurs heures après, d'où la surveillance horaire de la glycémie pendant 6 heures. Le salbutamol nébulisé a un effet additif. Le bicarbonate n'est utile qu'en cas d'acidose métabolique sévère. Le potassium est évidemment contre-indiqué."
-    },
-    {
-     "info": "",
-     "question": "Quels médicaments de son traitement ont favorisé l'hyperkaliémie ?",
-     "options": [
-      "Seulement l'ibuprofène",
-      "Seulement le furosémide",
-      "Aucun : l'hyperkaliémie est due à l'âge",
-      "Énalapril (IEC), spironolactone (antialdostérone), triméthoprime du cotrimoxazole (effet comparable à l'amiloride sur le rein) et ibuprofène (AINS, qui a aussi aggravé la fonction rénale)"
-     ],
-     "bonne": 3,
-     "explication": "Le triméthoprime bloque les canaux sodiques du tube collecteur, comme l'amiloride, et réduit l'excrétion du potassium : associé à un IEC et à la spironolactone, il peut provoquer une hyperkaliémie grave en quelques jours, surtout chez le sujet âgé. Les AINS diminuent la filtration glomérulaire et la sécrétion de rénine-aldostérone, et favorisent l'insuffisance rénale aiguë (association « triple whammy » IEC + diurétique + AINS). Le furosémide, au contraire, fait baisser la kaliémie."
-    },
-    {
-     "info": "Il urine 40 ml/h. Le contrôle à 2 heures montre une kaliémie à 5,9 mmol/l et un ECG normalisé.",
-     "question": "Quelle est la suite de la prise en charge ?",
-     "options": [
-      "Reprendre tous les traitements dès la normalisation de la kaliémie",
-      "Arrêter l'énalapril, la spironolactone, l'ibuprofène et le cotrimoxazole (antibiotique de remplacement selon l'antibiogramme, par exemple céfixime), furosémide IV puisqu'il urine, kaliémie à 4 et 6 heures puis quotidienne, créatinine ; dialyse si anurie ou échec ; IEC repris plus tard à dose prudente avec surveillance",
-      "Dialyse immédiate pour tout patient ayant eu une kaliémie supérieure à 7",
-      "Ajouter des suppléments de potassium pour prévenir l'hypokaliémie liée au furosémide"
-     ],
-     "bonne": 1,
-     "explication": "Les traitements de transfert (insuline, salbutamol) sont transitoires : il faut éliminer le potassium (furosémide si diurèse conservée, dialyse si anurie ou échec) et supprimer les causes. On arrête les médicaments hyperkaliémiants et l'AINS, on remplace le cotrimoxazole, on surveille la kaliémie à 1, 2, 4 et 6 heures puis chaque jour, et on suit la fonction rénale. L'IEC, utile dans l'insuffisance cardiaque, pourra être réintroduit à dose réduite une fois la fonction rénale récupérée, avec contrôle de la kaliémie et en évitant les AINS."
-    }
-   ],
-   "conclusion": "Hyperkaliémie avec signes ECG : calcium IV d'abord, puis insuline-glucose et salbutamol, puis élimination du potassium. Rechercher les associations à risque : IEC ou ARA2 + spironolactone + triméthoprime (cotrimoxazole) + AINS, surtout chez le sujet âgé.",
-   "pathologie": 245,
-   "source": "UK Kidney Association, Clinical Practice Guideline : Treatment of Acute Hyperkalaemia in Adults (2023) ; ERC, Guidelines 2021 (circonstances particulières) ; MSF, Guide clinique et thérapeutique"
-  },
-  {
-   "id": "2026-11-29-apgar-minute-dor",
-   "titre": "Nouveau-né qui ne crie pas à la naissance : minute d'or et score d'Apgar",
-   "theme": "scores",
-   "niveau": "Niveau 1",
-   "presentation": "Accouchement par voie basse au centre de santé d'une primipare de 19 ans, à terme, après un travail de 14 heures avec une phase d'expulsion prolongée. Liquide amniotique clair. Le nouveau-né, de sexe féminin, estimé à 3 kg, naît flasque, ne crie pas et ne respire pas. L'accoucheuse dispose d'une table chaude, de linges secs, d'une poire d'aspiration et d'un ballon autogonflable avec masques taille 0 et 1.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quel est le premier geste ?",
-     "options": [
-      "Aspirer systématiquement la trachée",
-      "Attendre le score d'Apgar à 1 minute pour décider",
-      "Suspendre le bébé par les pieds et lui taper les fesses",
-      "Sécher immédiatement et vigoureusement en frottant le dos, retirer le linge mouillé, couvrir et garder au chaud, en observant la respiration"
-     ],
-     "bonne": 3,
-     "explication": "Le séchage vigoureux réchauffe et stimule la respiration ; la plupart des nouveau-nés qui ne crient pas respirent après cette stimulation. Le score d'Apgar documente l'adaptation mais ne guide pas les gestes : on n'attend pas 1 minute pour agir. Suspendre ou frapper le bébé est dangereux. L'aspiration n'est indiquée que si des sécrétions obstruent les voies aériennes."
-    },
-    {
-     "info": "Après le séchage, le bébé ne respire toujours pas. Il s'est écoulé environ 30 secondes depuis la naissance.",
+     "info": "À 20 minutes, le sang du tube est toujours liquide.",
      "question": "Que faire ?",
      "options": [
-      "Donner de l'adrénaline par la veine ombilicale",
-      "Continuer à frotter le dos pendant 2 minutes",
-      "Commencer immédiatement les compressions thoraciques",
-      "Couper le cordon, positionner la tête en légère extension, aspirer bouche puis nez seulement s'il y a des sécrétions, et ventiler au ballon et au masque avant la fin de la 1re minute, à 40 à 60 insufflations par minute, en air ambiant"
+      "Administrer le sérum antivenimeux polyvalent adapté à l'Afrique à la dose initiale recommandée par le fabricant (la même chez l'enfant et l'adulte), en perfusion IV lente de 30 à 60 minutes, sous surveillance rapprochée, adrénaline 0,5 mg prête",
+      "Attendre l'apparition d'une nécrose avant de donner le sérum",
+      "Donner de la vitamine K et de l'acide tranexamique, sans sérum antivenimeux",
+      "Transfuser du plasma frais congelé seul pour corriger les troubles de la coagulation"
      ],
-     "bonne": 3,
-     "explication": "Un nouveau-né qui ne respire pas après le séchage doit être ventilé avant la fin de la 1re minute (« minute d'or », Helping Babies Breathe). Chez le nouveau-né à terme, on ventile en air ambiant, à 40 à 60 insufflations par minute, en vérifiant que la poitrine se soulève (sinon : réajuster le masque, repositionner la tête, aspirer, ouvrir la bouche, augmenter la pression). Les compressions ne sont indiquées que si la fréquence cardiaque reste < 60/min après 30 secondes de ventilation efficace, et l'adrénaline seulement si elle reste < 60/min malgré ventilation et compressions."
+     "bonne": 0,
+     "explication": "Un sang incoagulable au TCST20 et des saignements spontanés sont des indications formelles du sérum antivenimeux, seul traitement efficace de la coagulopathie vipérine. La dose dépend du produit et non du poids : l'enfant reçoit la même dose que l'adulte. Vitamine K, acide tranexamique et plasma seul ne neutralisent pas le venin ; le plasma ou le sang ne sont indiqués que pour une hémorragie grave persistante après le sérum."
     },
     {
-     "info": "À 1 minute de vie, sous ventilation : fréquence cardiaque 80/min, quelques mouvements respiratoires irréguliers, légère flexion des membres, grimace à l'aspiration, corps rose avec extrémités bleues.",
-     "question": "Quel est le score d'Apgar à 1 minute ?",
+     "info": "Vingt minutes après le début de la perfusion apparaissent une urticaire généralisée, des sifflements et une PA à 85/50.",
+     "question": "Quelle conduite adopter ?",
      "options": [
-      "9",
-      "3",
-      "7",
-      "5"
+      "Arrêter définitivement le sérum antivenimeux et ne plus jamais le reprendre",
+      "Arrêter la perfusion, injecter de l'adrénaline 0,5 mg IM dans la face antérolatérale de la cuisse, remplir par sérum physiologique, oxygène ; une fois l'état stabilisé, reprendre le sérum plus lentement sous surveillance",
+      "Donner de l'hydrocortisone IV seule et poursuivre la perfusion au même débit",
+      "Poursuivre la perfusion et ajouter de la prométhazine IM"
      ],
-     "bonne": 3,
-     "explication": "Fréquence cardiaque < 100/min : 1 ; respiration lente et irrégulière : 1 ; tonus en légère flexion : 1 ; réactivité, grimace : 1 ; coloration, corps rose et extrémités bleues : 1. Total : 5, soit une dépression modérée. La conduite est dictée par la respiration et la fréquence cardiaque : FC < 100/min, on poursuit et améliore la ventilation, on appelle de l'aide et on contrôle la fréquence cardiaque toutes les 30 secondes à 1 minute."
+     "bonne": 1,
+     "explication": "Les réactions précoces au sérum (urticaire, bronchospasme, hypotension) sont fréquentes. Elles se traitent comme une anaphylaxie : arrêt de la perfusion, adrénaline IM 0,5 mg chez l'adulte (0,01 mg/kg chez l'enfant), remplissage et oxygène. L'adrénaline IM peut être donnée malgré la coagulopathie car elle est vitale. Les corticoïdes et les antihistaminiques ne sont que des traitements d'appoint et ne remplacent pas l'adrénaline. Le sérum reste indispensable : il est repris lentement après stabilisation."
     },
     {
-     "info": "Après 2 minutes de ventilation efficace, la fréquence cardiaque est à 140/min. À 5 minutes, le bébé crie vigoureusement, bouge activement, crie à la stimulation ; les extrémités restent bleues.",
-     "question": "Quel est le score à 5 minutes et quelle est la suite ?",
+     "info": "La dose initiale a été terminée. Six heures après la fin de la perfusion, le TCST20 montre encore un sang liquide et les gencives saignent toujours.",
+     "question": "Quelle est la suite ?",
      "options": [
-      "6 : poursuivre la ventilation 20 minutes",
-      "10 : sortie immédiate avec la mère",
-      "9 : arrêter la ventilation, peau à peau avec la mère, mise au sein dans l'heure, surveillance rapprochée (respiration, fréquence cardiaque, température, glycémie) pendant au moins 6 heures, soins essentiels (vitamine K1, tétracycline ophtalmique, chlorhexidine sur le cordon, vaccins)",
-      "9 : séparer le bébé de la mère et le mettre en couveuse 24 heures"
+      "Transfuser du plasma et ne plus donner de sérum",
+      "Débuter de l'héparine pour éviter une coagulation intravasculaire",
+      "Réaliser une aponévrotomie de la jambe en urgence",
+      "Répéter la dose initiale de sérum antivenimeux, refaire le TCST20 6 h plus tard et ainsi de suite jusqu'à normalisation, surveiller l'œdème, la diurèse et la fonction rénale, et faire la prévention du tétanos une fois la coagulation corrigée"
      ],
-     "bonne": 2,
-     "explication": "FC ≥ 100/min : 2 ; cri vigoureux : 2 ; mouvements actifs : 2 ; cri à la stimulation : 2 ; extrémités bleues : 1. Total : 9, adaptation normale. La ventilation est arrêtée quand le bébé respire seul avec une fréquence cardiaque normale. Un nouveau-né réanimé reste à risque (encéphalopathie, hypoglycémie, hypothermie) : surveillance rapprochée pendant au moins 6 heures, peau à peau et allaitement précoce, et transfert si convulsions, hypotonie ou troubles de la succion apparaissent. Tous les gestes et leurs heures doivent être notés."
+     "bonne": 3,
+     "explication": "Si le sang reste incoagulable 6 h après la dose ou si les saignements persistent, on répète la dose de sérum. Le TCST20 est refait toutes les 6 h pendant au moins 24 h. L'héparine est contre-indiquée. L'aponévrotomie n'est indiquée qu'en cas de syndrome des loges prouvé, et seulement après correction de la coagulopathie. L'insuffisance rénale est une complication fréquente : surveiller la diurèse et la créatinine. La prévention du tétanos est indispensable, mais l'injection IM attend la correction des troubles de la coagulation."
     }
    ],
-   "conclusion": "Le score d'Apgar (fréquence cardiaque, respiration, tonus, réactivité, coloration, coté de 0 à 10 à 1 et 5 minutes) documente l'adaptation du nouveau-né mais ne guide pas la réanimation : sécher, stimuler et ventiler au ballon avant la fin de la 1re minute si le bébé ne respire pas.",
-   "pathologie": 78,
-   "source": "OMS, Lignes directrices sur la réanimation de base du nouveau-né (2012) ; Helping Babies Breathe, 2e éd. (AAP) ; ILCOR/ERC 2021 ; Apgar, 1953"
+   "conclusion": "Devant une morsure de serpent, pas de garrot, d'incision ni de remède traditionnel ; immobilisation et TCST20. Un sang incoagulable impose le sérum antivenimeux polyvalent IV (même dose chez l'enfant et l'adulte), avec de l'adrénaline prête, et une nouvelle dose si le TCST20 reste anormal 6 h après.",
+   "pathologie": 40,
+   "source": "OMS, Guidelines for the prevention and clinical management of snakebite in Africa (Bureau régional de l'Afrique) ; OMS, Stratégie de lutte contre les envenimations par morsure de serpent ; MSF, Guide clinique et thérapeutique"
+  },
+  {
+   "id": "2026-12-06-pre-eclampsie-severe-eclampsie-mgso4",
+   "titre": "Céphalées et troubles visuels chez une primigeste de 19 ans à 36 semaines",
+   "theme": "obstetrique",
+   "niveau": "Niveau 2",
+   "presentation": "Primigeste de 19 ans, 62 kg, enceinte de 36 semaines, adressée par le centre de santé pour des céphalées intenses depuis la veille et une vision trouble. PA 168/114 mmHg contrôlée à 15 minutes d'intervalle, protéinurie +++ à la bandelette, œdèmes des membres inférieurs et du visage, réflexes ostéotendineux vifs. Bruits du cœur fœtal à 140/min, pas de contractions. Elle est consciente et orientée.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quelle est la priorité thérapeutique ?",
+     "options": [
+      "Diazépam 10 mg IV pour prévenir les convulsions et furosémide pour les œdèmes",
+      "Sulfate de magnésium : dose de charge de 4 g IV en 20 minutes puis entretien (1 g/h en perfusion, ou 10 g IM répartis dans les deux fesses puis 5 g IM toutes les 4 h), et nifédipine orale à libération immédiate 10 mg, à répéter après 30 minutes si la PA reste ≥ 160/110",
+      "Nifédipine 10 mg en sublingual et retour à domicile avec du méthyldopa",
+      "Césarienne immédiate avant toute stabilisation"
+     ],
+     "bonne": 1,
+     "explication": "Pré-éclampsie sévère (PA ≥ 160/110, céphalées, troubles visuels) : le sulfate de magnésium prévient l'éclampsie, mieux que le diazépam. Protocole de Zuspan (4 g IV en 20 min puis 1 g/h) ou de Pritchard (4 g IV + 10 g IM, puis 5 g IM toutes les 4 h). La PA ≥ 160/110 doit être abaissée (nifédipine orale 10 mg, hydralazine IV ou labétalol IV) pour viser 140-150/90-100, sans baisse brutale. La voie sublinguale est proscrite (hypotension et souffrance fœtale). Le furosémide est contre-indiqué hors OAP. L'accouchement se fait après stabilisation."
+    },
+    {
+     "info": "Quarante minutes après la dose de charge, sous perfusion de 1 g/h, elle présente une crise convulsive tonico-clonique généralisée.",
+     "question": "Que faire ?",
+     "options": [
+      "Diazépam 10 mg IV puis phénobarbital en association avec le magnésium",
+      "Porter le débit de sulfate de magnésium à 4 g/h jusqu'à la fin de la crise",
+      "Césarienne en urgence pendant la crise",
+      "Position latérale gauche, protéger la patiente des chutes, libérer les voies aériennes, oxygène, et 2 g de sulfate de magnésium IV supplémentaires en 5 minutes ; ne jamais la laisser seule"
+     ],
+     "bonne": 3,
+     "explication": "Une convulsion sous sulfate de magnésium se traite par un bolus supplémentaire de 2 g IV en 5 minutes, sans augmenter le débit d'entretien. Les mesures de base (position latérale gauche, voies aériennes, oxygène, protection) sont essentielles. Associer diazépam et magnésium augmente le risque de dépression respiratoire ; le diazépam n'est utilisé que si le magnésium est indisponible. On ne réalise jamais une césarienne pendant une crise : la mère est d'abord stabilisée."
+    },
+    {
+     "info": "Quatre heures plus tard, la patiente est somnolente, sa FR est à 11/min, les réflexes rotuliens sont abolis et la diurèse est de 60 ml en 4 heures.",
+     "question": "Quelle est la conduite à tenir ?",
+     "options": [
+      "Poursuivre le magnésium : la somnolence est due à l'éclampsie",
+      "Injecter de la naloxone et poursuivre le magnésium",
+      "Arrêter le sulfate de magnésium, injecter du gluconate de calcium 10 %, 10 ml (1 g) IV lente en 10 minutes, oxygène et ventilation au ballon si besoin ; ne reprendre le magnésium qu'au retour des réflexes, à dose réduite si l'oligurie persiste",
+      "Furosémide 40 mg IV et poursuivre la perfusion au même débit"
+     ],
+     "bonne": 2,
+     "explication": "Réflexes abolis et FR < 16/min signent un surdosage en magnésium, favorisé ici par l'oligurie (diurèse < 30 ml/h, soit < 100 ml en 4 h), car le magnésium est éliminé par le rein. Avant chaque dose et toutes les heures, on contrôle réflexes rotuliens, FR et diurèse. L'antidote est le gluconate de calcium 1 g IV lent. La naloxone n'a aucun effet sur le magnésium."
+    },
+    {
+     "info": "Elle est stabilisée : PA 148/96, réflexes présents, FR 18/min. Le col est perméable à 2 cm, mi-long, mou. Le fœtus va bien.",
+     "question": "Comment organiser l'accouchement ?",
+     "options": [
+      "Accoucher dans les 12 heures suivant la crise : déclenchement (voie basse possible) avec une césarienne selon l'indication obstétricale, ocytocine pour la délivrance (pas d'ergométrine), sulfate de magnésium jusqu'à 24 h après l'accouchement, surveillance de la PA toutes les 4 h pendant au moins 72 h",
+      "Attendre le début spontané du travail pour éviter une césarienne",
+      "Césarienne systématique car l'éclampsie contre-indique la voie basse",
+      "Ergométrine pour la délivrance afin de prévenir l'hémorragie du post-partum"
+     ],
+     "bonne": 0,
+     "explication": "L'accouchement est le seul traitement curatif : après une éclampsie, il doit avoir lieu dans les 12 heures, une fois la mère stabilisée. La voie basse par déclenchement est possible si les conditions le permettent ; la césarienne suit les indications obstétricales habituelles. L'ergométrine est contre-indiquée (poussée hypertensive). Le magnésium est poursuivi 24 h après l'accouchement ou la dernière crise, car une éclampsie peut survenir dans le post-partum. Lors des grossesses suivantes : aspirine à faible dose dès 12 semaines et calcium si l'apport est faible."
+    }
+   ],
+   "conclusion": "Pré-éclampsie sévère : sulfate de magnésium (Zuspan ou Pritchard) et antihypertenseur si PA ≥ 160/110, jamais de nifédipine sublinguale. Une nouvelle crise appelle 2 g IV supplémentaires, un surdosage du gluconate de calcium. Après une éclampsie, l'accouchement doit avoir lieu dans les 12 heures, et la surveillance se poursuit au moins 72 heures après.",
+   "pathologie": 34,
+   "source": "OMS, Recommandations pour la prévention et le traitement de la pré-éclampsie et de l'éclampsie (2011, mises à jour 2018 et 2020) ; OMS, Prise en charge des complications de la grossesse et de l'accouchement (PCPNN) ; MSF, Soins obstétricaux et néonatals essentiels"
+  },
+  {
+   "id": "2026-12-06-drepanocytose-cvo-sta-enfant",
+   "titre": "Douleurs des membres chez un enfant drépanocytaire de 7 ans, puis toux et fièvre",
+   "theme": "pediatrie",
+   "niveau": "Niveau 1",
+   "presentation": "Garçon de 7 ans, 20 kg, drépanocytaire SS connu, amené pour des douleurs intenses des bras et des jambes depuis 12 heures, apparues après une baignade dans la rivière. Il pleure et cote sa douleur à 7/10. Température 37,8 °C, FR 22/min, SpO₂ 97 %, FC 110/min. Pâleur habituelle selon la mère, rate non palpable, pas de signe neurologique. Il ne prend pas d'hydroxyurée.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quel traitement débuter dans les 30 minutes ?",
+     "options": [
+      "Attendre le résultat de l'hémoglobine avant de donner un antalgique",
+      "Aspirine 500 mg et repos à domicile",
+      "Paracétamol à la demande seulement si l'enfant le réclame",
+      "Paracétamol 15 mg/kg (300 mg) toutes les 6 h et ibuprofène 10 mg/kg (200 mg) toutes les 8 h à heures fixes, hydratation orale abondante, réchauffement, puis réévaluation de la douleur après 30 à 60 minutes"
+     ],
+     "bonne": 3,
+     "explication": "La crise vaso-occlusive est une urgence antalgique : l'antalgie débute dans les 30 minutes, à heures fixes et par paliers. Paracétamol et ibuprofène s'associent en l'absence d'atteinte rénale, de déshydratation ou d'ulcère. L'hydratation (1 à 1,5 fois les besoins, sans surcharge) et le réchauffement limitent la falciformation (le froid de la rivière a été le déclencheur). L'aspirine est à éviter chez l'enfant. La douleur est réévaluée avec une échelle adaptée."
+    },
+    {
+     "info": "Une heure plus tard, la douleur reste à 8/10 malgré le paracétamol et l'ibuprofène.",
+     "question": "Quelle est l'étape suivante ?",
+     "options": [
+      "Morphine orale à libération immédiate 0,2 mg/kg (4 mg), à répéter toutes les 4 h et à augmenter jusqu'à 0,4 mg/kg selon la douleur, avec surveillance de la FR et de la sédation, un laxatif, et la naloxone disponible",
+      "Codéine 1 mg/kg toutes les 6 h",
+      "Morphine orale 1 mg/kg en une prise pour soulager rapidement",
+      "Injections IM répétées de péthidine"
+     ],
+     "bonne": 0,
+     "explication": "Une douleur non contrôlée par le palier 1 justifie la morphine : par voie orale 0,2 à 0,4 mg/kg toutes les 4 h chez l'enfant de plus d'un an, ou IV 0,1 mg/kg titrée. La codéine est contre-indiquée avant 12 ans (métabolisme imprévisible, décès par dépression respiratoire). La péthidine et les injections IM répétées sont déconseillées. Une dose de 1 mg/kg est une surdose. Surveiller la FR et la sédation et prescrire un laxatif."
+    },
+    {
+     "info": "Au 2e jour d'hospitalisation, il présente une toux, une douleur thoracique, une température à 38,9 °C, une FR à 36/min et une SpO₂ à 91 %, avec des crépitants à la base droite. La radiographie montre une opacité nouvelle. Hb 6,8 g/dl (8,2 à l'entrée).",
+     "question": "Quel est le diagnostic et la prise en charge ?",
+     "options": [
+      "Pneumonie simple : amoxicilline orale et retour à domicile",
+      "Œdème pulmonaire : furosémide et arrêt des liquides",
+      "Syndrome thoracique aigu : oxygène (objectif SpO₂ ≥ 95 %), ceftriaxone 50 à 75 mg/kg par jour (1 à 1,5 g) et azithromycine 10 mg/kg (200 mg) à J1 puis 5 mg/kg (100 mg) de J2 à J5, spirométrie incitative, antalgie, hydratation prudente, transfusion de culot globulaire en raison de la baisse de l'hémoglobine, surveillance rapprochée",
+      "Hydratation massive à 3 fois les besoins pour fluidifier le sang"
+     ],
+     "bonne": 2,
+     "explication": "Fièvre, signes respiratoires, hypoxie et opacité nouvelle chez un drépanocytaire : syndrome thoracique aigu, première cause de décès. Il complique souvent une crise vaso-occlusive des membres ou du thorax (hypoventilation par la douleur ou excès de morphine). Le traitement associe oxygène, antibiotiques couvrant le pneumocoque et les germes atypiques (ceftriaxone + macrolide), antalgie suffisante, spirométrie incitative et hydratation sans excès (risque d'œdème). Une transfusion simple est indiquée si l'Hb baisse ; un échange transfusionnel en cas de forme grave."
+    },
+    {
+     "info": "L'enfant guérit et sort au 8e jour.",
+     "question": "Quelle mesure de prévention à long terme est la plus importante ?",
+     "options": [
+      "Programme de transfusions mensuelles systématiques",
+      "Hydroxyurée 15 à 20 mg/kg par jour (300 à 400 mg), augmentée progressivement selon la tolérance avec une NFS tous les 1 à 3 mois, en plus de l'acide folique, des vaccinations à jour (pneumocoque), de la prévention du paludisme et de l'éducation de la famille",
+      "Splénectomie préventive",
+      "Interdire toute scolarisation pour éviter les infections"
+     ],
+     "bonne": 1,
+     "explication": "L'hydroxyurée est recommandée chez tous les enfants drépanocytaires dès 9 mois : elle réduit les crises douloureuses, les syndromes thoraciques, les transfusions et la mortalité. Dose initiale de 15 à 20 mg/kg/jour, augmentée de 5 mg/kg toutes les 8 semaines jusqu'à la dose maximale tolérée (maximum 35 mg/kg), avec une surveillance de la NFS (neutrophiles, plaquettes). La famille apprend à éviter le froid et la déshydratation et à consulter en urgence en cas de fièvre, de pâleur, de douleur thoracique ou de déficit."
+    }
+   ],
+   "conclusion": "La crise vaso-occlusive se traite vite et à heures fixes (paracétamol + ibuprofène, puis morphine orale ; jamais de codéine chez l'enfant), avec hydratation et réchauffement. Toute fièvre avec signes respiratoires fait rechercher un syndrome thoracique aigu. L'hydroxyurée est la prévention de fond pour tous les enfants dès 9 mois.",
+   "pathologie": 32,
+   "source": "OMS, Lignes directrices sur la prise en charge de la douleur persistante chez l'enfant (2020) ; Programme national de lutte contre la drépanocytose, RDC ; MSF, Guide clinique et thérapeutique ; essai REACH (hydroxyurée en Afrique subsaharienne, NEJM 2019)"
+  },
+  {
+   "id": "2026-12-06-pneumonie-tirage-amoxicilline-pcime",
+   "titre": "Toux et tirage chez un nourrisson de 14 mois : traiter à domicile ou hospitaliser ?",
+   "theme": "antibiotiques",
+   "niveau": "Niveau 1",
+   "presentation": "Fille de 14 mois, 9 kg, amenée au centre de santé pour une toux et une fièvre depuis 3 jours. Elle tète et boit bien, ne vomit pas, n'a pas convulsé et est éveillée. FR 54/min (comptée sur une minute, enfant calme), tirage sous-costal, pas de sifflement ni de stridor, SpO₂ 94 % à l'air. Température 38,6 °C. TDR paludisme négatif. Périmètre brachial 13,8 cm, pas d'œdèmes. Mère séronégative pour le VIH, vaccinations à jour.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Comment classer et traiter cette enfant selon la PCIME ?",
+     "options": [
+      "Pneumonie (respiration rapide et tirage, sans signe de danger) : amoxicilline orale 40 mg/kg 2 fois par jour (360 mg, soit 1 comprimé et demi dispersible de 250 mg) pendant 5 jours à domicile, paracétamol si fièvre, revoir dans 2 à 3 jours ou plus tôt si elle s'aggrave",
+      "Pneumonie sévère : hospitalisation et ampicilline + gentamicine injectables",
+      "Toux simple : sirop antitussif et pas d'antibiotique",
+      "Pneumonie : amoxicilline 40 mg/kg 2 fois par jour pendant 3 jours seulement"
+     ],
+     "bonne": 0,
+     "explication": "De 12 mois à 5 ans, une FR ≥ 40/min est rapide. Depuis la révision OMS de la PCIME, le tirage sous-costal sans signe général de danger et avec une SpO₂ ≥ 90 % est classé « pneumonie » et se traite à domicile par amoxicilline orale 40 mg/kg 2 fois par jour pendant 5 jours. La durée de 3 jours est réservée à la respiration rapide seule (sans tirage) chez l'enfant non infecté par le VIH. Les antitussifs sont inutiles et déconseillés chez le jeune enfant."
+    },
+    {
+     "info": "La mère revient au 2e jour : l'enfant ne peut plus téter, elle geint, sa FR est à 64/min et sa SpO₂ à 87 %.",
+     "question": "Quelle est la conduite à tenir ?",
+     "options": [
+      "Doubler la dose d'amoxicilline et la revoir le lendemain",
+      "Passer à la ciprofloxacine orale",
+      "Pneumonie sévère : oxygène par lunettes nasales 1 à 2 l/min (objectif SpO₂ ≥ 90 %), première dose d'ampicilline 50 mg/kg (450 mg) IM ou IV et de gentamicine 7,5 mg/kg (68 mg) IM, puis hospitalisation ou transfert en urgence",
+      "Injection de ceftriaxone et retour à domicile avec l'amoxicilline"
+     ],
+     "bonne": 2,
+     "explication": "L'incapacité de téter est un signe général de danger ; le geignement et la SpO₂ < 90 % signent une pneumonie sévère. Le traitement associe oxygène (lunettes nasales 1 à 2 l/min après 2 mois) et antibiotiques injectables : ampicilline 50 mg/kg toutes les 6 h (ou benzylpénicilline) + gentamicine 7,5 mg/kg une fois par jour. La première dose est donnée avant le transfert. La ceftriaxone est un traitement de 2e intention. La ciprofloxacine n'est pas indiquée."
+    },
+    {
+     "info": "Après 5 jours de traitement injectable à l'hôpital, l'enfant tète bien, est apyrétique, sa FR est à 38/min et sa SpO₂ reste à 95 % à l'air depuis plusieurs heures.",
+     "question": "Comment poursuivre ?",
+     "options": [
+      "Poursuivre l'oxygène jusqu'à obtenir une SpO₂ de 100 %",
+      "Arrêter l'oxygène, relais par amoxicilline orale 40 mg/kg 2 fois par jour pour compléter 7 à 10 jours de traitement au total, poursuivre l'allaitement et l'alimentation, et revoir l'enfant après la sortie",
+      "Ajouter systématiquement de la cloxacilline pour couvrir le staphylocoque",
+      "Arrêter tout antibiotique et faire une radiographie de contrôle obligatoire avant la sortie"
+     ],
+     "bonne": 1,
+     "explication": "L'oxygène est arrêté quand la SpO₂ reste ≥ 90 % à l'air pendant au moins 15 minutes. Une fois l'enfant amélioré, le relais par amoxicilline orale permet de compléter 7 à 10 jours de traitement. La cloxacilline n'est ajoutée qu'en cas de suspicion de staphylocoque (pustules, rougeole récente, pneumatocèles, épanchement). Une radiographie de contrôle n'est pas nécessaire si l'évolution est favorable."
+    }
+   ],
+   "conclusion": "Chez l'enfant de 2 mois à 5 ans, la pneumonie avec respiration rapide et/ou tirage, sans signe de danger et avec une SpO₂ ≥ 90 %, se traite à domicile par amoxicilline 40 mg/kg 2 fois par jour (5 jours en cas de tirage). Un signe de danger ou une SpO₂ < 90 % imposent oxygène, ampicilline + gentamicine et hospitalisation.",
+   "pathologie": 13,
+   "source": "OMS, Revised WHO classification and treatment of pneumonia in children at health facilities (2014) ; OMS, Lignes directrices sur la prise en charge de la pneumonie et de la diarrhée chez l'enfant (2024) ; PCIME (OMS/UNICEF) ; Soins hospitaliers pédiatriques, OMS (Pocket book)"
+  },
+  {
+   "id": "2026-12-06-glasgow-trauma-cranien-moto",
+   "titre": "Chute de moto-taxi sans casque : calculer et suivre le score de Glasgow",
+   "theme": "scores",
+   "niveau": "Niveau 2",
+   "presentation": "Homme de 24 ans, 70 kg, conducteur de moto-taxi à Kinshasa, amené aux urgences 1 heure après une chute sans casque. Il ouvre les yeux uniquement à la stimulation douloureuse, prononce des mots inappropriés sans faire de phrases, et retire le bras pour éviter la stimulation douloureuse. Plaie du cuir chevelu temporal droit. PA 132/80, FC 88/min, FR 18/min, SpO₂ 93 % à l'air, glycémie 6,1 mmol/l. Pupilles égales et réactives.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quel est son score de Glasgow ?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+     ],
+     "bonne": 2,
+     "explication": "Yeux : ouverture à la douleur = 2 (spontanée 4, à la voix 3, à la douleur 2, aucune 1). Verbal : mots inappropriés = 3 (orienté 5, confus 4, mots inappropriés 3, sons incompréhensibles 2, aucun 1). Moteur : retrait (évitement) à la douleur = 4 (obéit 6, localise 5, retrait 4, flexion anormale 3, extension 2, aucune 1). Total : 2 + 3 + 4 = 9. Il faut décrire les trois composantes (Y2 V3 M4) et pas seulement le total, et distinguer le retrait (M4) de la flexion anormale ou décortication (M3)."
+    },
+    {
+     "info": "Le traumatisme crânien est classé modéré (Glasgow 9 à 12). Le scanner le plus proche est dans un autre hôpital.",
+     "question": "Quelle prise en charge initiale ?",
+     "options": [
+      "Dexaméthasone IV pour prévenir l'œdème cérébral et glucosé 5 % en perfusion",
+      "Oxygène pour une SpO₂ ≥ 94 %, immobilisation du rachis cervical, tête surélevée à 30°, PA systolique ≥ 110 mmHg avec du sérum physiologique, acide tranexamique 1 g IV en 10 minutes puis 1 g en 8 heures (dans les 3 heures suivant le traumatisme), suture de la plaie et prévention du tétanos, Glasgow et pupilles toutes les 15 minutes, organisation du transfert pour un scanner",
+      "Diazépam IV pour le calmer, puis surveillance toutes les 4 heures",
+      "Radiographie du crâne puis retour à domicile si elle est normale"
+     ],
+     "bonne": 1,
+     "explication": "Il faut prévenir les agressions cérébrales secondaires : hypoxie, hypotension, hypoglycémie, hyperthermie. Le sérum physiologique est le soluté de choix ; le glucosé hypotonique aggrave l'œdème cérébral. Les corticoïdes augmentent la mortalité (essai CRASH). L'acide tranexamique réduit la mortalité dans le traumatisme crânien léger à modéré s'il est donné dans les 3 heures (CRASH-3). Les sédatifs masquent l'évolution neurologique. La radiographie du crâne a peu d'intérêt ; un Glasgow < 15 justifie un scanner."
+    },
+    {
+     "info": "Quarante-cinq minutes plus tard, il n'ouvre plus les yeux, émet des sons incompréhensibles et présente une flexion anormale des membres à la douleur. La pupille droite est dilatée et aréactive. PA 172/60, FC 52/min, respiration irrégulière.",
+     "question": "Comment interpréter et que faire ?",
+     "options": [
+      "Baisser la PA avec un antihypertenseur IV, puis refaire un Glasgow dans 4 heures",
+      "Réaliser une ponction lombaire pour rechercher une méningite",
+      "Glasgow à 9 inchangé : poursuivre la même surveillance",
+      "Glasgow à 6 (Y1 V2 M3) avec mydriase unilatérale et réflexe de Cushing (HTA, bradycardie, respiration irrégulière) : engagement cérébral ; protéger les voies aériennes (intubation, Glasgow ≤ 8), mannitol 20 % 0,5 à 1 g/kg (35 à 70 g, soit 175 à 350 ml) IV en 15 à 20 minutes ou sérum salé hypertonique à 3 % 250 ml, brève hyperventilation en attendant la chirurgie, et neurochirurgie en urgence (hématome extradural probable du côté de la pupille dilatée)"
+     ],
+     "bonne": 3,
+     "explication": "Une baisse de 2 points ou plus du Glasgow, une mydriase unilatérale et la triade de Cushing signent un engagement cérébral, le plus souvent par un hématome (extradural après un intervalle libre, sous-dural). Il faut protéger les voies aériennes (Glasgow ≤ 8), faire baisser la pression intracrânienne (mannitol ou sérum salé hypertonique, hyperventilation brève seulement en attendant la chirurgie) et organiser une évacuation chirurgicale urgente. L'HTA est un réflexe protecteur de la perfusion cérébrale : il ne faut pas la traiter. La ponction lombaire est contre-indiquée (risque d'engagement)."
+    }
+   ],
+   "conclusion": "Le score de Glasgow se décrit composante par composante (Y, V, M) et se répète toutes les 15 minutes. Dans le traumatisme crânien, on prévient l'hypoxie, l'hypotension et l'hypoglycémie, on donne l'acide tranexamique dans les 3 heures et jamais de corticoïdes. Une baisse du Glasgow avec mydriase unilatérale impose un traitement de l'hypertension intracrânienne et une chirurgie urgente.",
+   "pathologie": 97,
+   "source": "Teasdale et Jennett, Glasgow Coma Scale ; OMS, Soins chirurgicaux à l'hôpital de district et Basic Emergency Care (OMS/CICR, 2018) ; essais CRASH (Lancet 2004) et CRASH-3 (Lancet 2019) ; Brain Trauma Foundation (2016)"
   }
  ]
 }
