@@ -1,54 +1,55 @@
 {
- "dateActualites": "6 décembre 2026",
- "dateIsoActualites": "2026-12-06",
+ "dateActualites": "7 décembre 2026",
+ "dateIsoActualites": "2026-12-07",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · CLASSEMENT DU CIRC",
-   "titre": "Cannabis et cancer",
-   "lieu": "Monde · Lyon (CIRC-OMS)",
-   "chiffre": "Groupe 2A « probablement cancérogène » (CIRC, The Lancet Oncology, 04/12/2026)",
-   "texte": "Le Centre international de recherche sur le cancer (CIRC) de l'OMS a classé pour la première fois le cannabis fumé comme probablement cancérogène pour l'homme ; fumé avec du tabac, il doit être considéré comme cancérogène certain.",
+   "etiquette": "SUJET DU JOUR · VALIDATION OMS",
+   "titre": "Trachome : la Namibie",
+   "lieu": "Namibie · Afrique · RDC concernée",
+   "chiffre": "35e pays au monde et 12e de la Région africaine à éliminer le trachome (OMS, 02/12/2026)",
+   "texte": "L'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, sans campagne de traitement de masse, en intégrant le dépistage et la chirurgie dans les soins oculaires courants ; en RDC, la maladie reste un problème de santé publique dans de nombreuses zones de santé.",
    "details": [
-    "Un groupe de travail de 20 experts de 10 pays, réuni à Lyon du 3 au 10 novembre 2026, a classé le cannabis fumé (cigarettes, joints, pipes, pipes à eau) dans le groupe 2A, « probablement cancérogène pour l'homme » ; la synthèse a été publiée le 4 décembre dans The Lancet Oncology et la monographie complète (volume 143) paraîtra dans 12 à 16 mois",
-    "Le classement repose sur des indications limitées chez l'homme pour les tumeurs germinales du testicule et sur des données mécanistiques fortes ; les données chez l'animal sont insuffisantes ; les huiles, extraits, produits comestibles, le vapotage et les cannabinoïdes de synthèse n'ont pas été évalués",
-    "Le cannabis mélangé au tabac, pratique fréquente, relève du groupe 1 (cancérogène certain) comme toutes les formes de tabagisme ; le CIRC rappelle que son classement identifie un danger et ne mesure pas le niveau de risque individuel",
-    "En pratique en RDC : demander à chaque consultation, surtout chez l'adolescent et l'adulte jeune, l'usage de tabac, de cannabis (« bangi ») et d'alcool, et donner un conseil bref d'arrêt (méthode des 5 A) avec suivi, comme pour le tabac ; rechercher toux chronique, dyspnée et troubles psychiques associés",
-    "Chez l'homme de 15 à 40 ans, examiner les testicules et enseigner l'autopalpation : tout nodule dur indolore ou testicule augmenté de volume impose une échographie scrotale et le dosage de βhCG, alpha-fœtoprotéine et LDH, puis une orchidectomie par voie inguinale (jamais par le scrotum) ; ces tumeurs sont curables même au stade métastatique",
-    "Déconseiller tout usage de cannabis pendant la grossesse et l'allaitement, et orienter vers une prise en charge spécialisée en cas de dépendance ou de symptômes psychotiques"
+    "Le 2 décembre 2026, l'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, 35e pays au monde et 12e de la Région africaine à atteindre ce cap ; c'est la première maladie tropicale négligée éliminée dans ce pays, après l'Érythrée en novembre",
+    "La Namibie y est parvenue sans programme dédié de distribution de masse d'azithromycine, en intégrant la détection, l'orientation et le traitement dans les soins oculaires et la surveillance intégrée des maladies (SIMR) ; dans le monde, moins de 100 millions de personnes ont désormais besoin d'interventions contre le trachome (OMS, janvier 2026)",
+    "En RDC, les enquêtes de base menées de 2014 à 2020 dans 157 zones de santé endémiques ont trouvé une prévalence du trachome folliculaire supérieure au seuil OMS de 5 % dans 81 d'entre elles ; au Kwango (Popokabaka, Kasongolunda), une enquête de 2023 retrouvait 8,9 % de trachome folliculaire chez les enfants de 1 à 9 ans",
+    "Reconnaître : chez l'enfant, conjonctivite chronique avec follicules sur la conjonctive tarsienne supérieure (retourner la paupière) ; chez l'adulte, surtout la femme, cils qui frottent la cornée (trichiasis), douleur, larmoiement, opacité cornéenne",
+    "Traiter selon la fiche : trachome actif par azithromycine en dose unique ou pommade de tétracycline 1 % deux fois par jour pendant 6 semaines, en traitant aussi la famille ; tout trichiasis doit être orienté vers la chirurgie palpébrale pour éviter la cécité",
+    "Prévenir avec la stratégie CHANCE : chirurgie, antibiotiques, nettoyage du visage des enfants, accès à l'eau et aux latrines ; notifier les cas pour aider le programme national à atteindre à son tour l'élimination"
    ],
-   "couleur": "#37474F",
-   "icone": "🚭",
-   "pathologie": 197,
-   "source": "CIRC (OMS), Samet et al., « Carcinogenicity of cannabis smoking », The Lancet Oncology du 04/12/2026 ; communiqué de presse n° 390 du CIRC du 04/12/2026",
-   "pictogramme": "ruban"
+   "couleur": "#1B5E20",
+   "icone": "👁️",
+   "pathologie": 54,
+   "source": "OMS, Bureau régional de l'Afrique, communiqué « Namibia eliminates trachoma as a public health problem » du 02/12/2026 ; OMS, communiqué du 06/01/2026 ; Pan African Medical Journal, vol. 50, art. 45 (enquêtes de base en RDC) ; étude sur le Kwango (PMC12065566, 2025)",
+   "pictogramme": "oeil"
   },
   {
-   "etiquette": "NOUVELLE ÉTUDE",
-   "titre": "Diabète et dépression",
-   "lieu": "Bangladesh · Pakistan",
-   "chiffre": "603 patients diabétiques déprimés randomisés dans l'essai DiaDeM (The Lancet Global Health, 04/12/2026)",
-   "texte": "Six séances d'activation comportementale, délivrées par des soignants non spécialistes de la santé mentale au sein des consultations de diabète, réduisent fortement la dépression des personnes vivant avec un diabète de type 2.",
+   "etiquette": "LE 9 DÉCEMBRE · RAPPORT OMS",
+   "titre": "Rapport sur le paludisme",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "282 millions de cas et 610 000 décès en 2024 (Rapport mondial sur le paludisme 2025, OMS, 04/12/2025)",
+   "texte": "L'OMS publiera le 9 décembre son Rapport mondial sur le paludisme 2026 ; l'édition précédente alertait sur la résistance partielle aux dérivés de l'artémisinine en Afrique.",
    "details": [
-    "Essai multicentrique randomisé dans cinq consultations de diabète au Bangladesh et au Pakistan : 603 participants (80 % de femmes), 301 en activation comportementale et 302 en soins usuels optimisés",
-    "À 6 mois, le score de dépression PHQ-9 moyen ajusté était de 8,98 avec l'activation comportementale contre 15,12 avec les soins usuels, soit une différence de −6,14 points",
-    "L'activation comportementale aide le patient à reprendre progressivement des activités agréables et utiles ; elle peut être confiée à des agents formés, ce qui la rend adaptée aux structures de santé de la RDC",
-    "En pratique : rechercher une dépression chez tout diabétique (humeur triste, perte d'intérêt, fatigue, troubles du sommeil depuis au moins 2 semaines) et poser directement la question des idées suicidaires",
-    "La dépression altère l'observance (metformine, régime, activité physique) : intégrer le soutien psychologique au suivi du diabète et réserver l'antidépresseur aux formes modérées à sévères selon la fiche"
+    "La RDC fait partie des pays qui portent la plus lourde charge de paludisme au monde ; l'édition 2025 estimait que moustiquaires de nouvelle génération et vaccins avaient évité environ 170 millions de cas et un million de décès en 2024",
+    "Le rapport 2025 mettait en avant la résistance partielle à l'artémisinine confirmée ou suspectée dans plusieurs pays africains, qui menace l'efficacité des combinaisons thérapeutiques (CTA)",
+    "En pratique : confirmer toute fièvre par TDR ou goutte épaisse avant de traiter, traiter le paludisme simple par CTA à dose complète pendant 3 jours et vérifier l'observance",
+    "Rechercher les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, anémie sévère, incapacité de boire) : artésunate injectable sans délai puis relais oral",
+    "Signaler tout échec thérapeutique (fièvre ou parasitémie persistante après un traitement bien pris) et promouvoir moustiquaires imprégnées, TPI chez la femme enceinte, CPS et vaccination antipaludique de l'enfant"
    ],
-   "couleur": "#00695C",
-   "icone": "🧠",
-   "pathologie": 50,
-   "source": "Essai DiaDeM, « Behavioural activation versus optimised usual care for depression in people with type 2 diabetes », The Lancet Global Health, en ligne le 04/12/2026",
-   "pictogramme": "psy"
+   "couleur": "#4E342E",
+   "icone": "🦟",
+   "pathologie": 1,
+   "source": "OMS, page du Rapport mondial sur le paludisme 2026 (sortie annoncée le 09/12/2026) ; OMS, Rapport mondial sur le paludisme 2025 et communiqué du 04/12/2025",
+   "pictogramme": "moustique"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 12 550 cas",
+   "titre": "Ebola : riposte attaquée",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
    "chiffre": "12 550 cas confirmés et 6 209 décès (bilan officiel au 02/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, compte 937 cas confirmés et 531 décès de plus entre le 20 novembre et le 2 décembre selon l'OMS ; elle touche 8 provinces et 69 zones de santé, et l'essai du vaccin ChAdOx1 BDBV se poursuit à Bunia.",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, dépasse 12 500 cas confirmés et 6 200 décès ; le 6 décembre, l'OMS a annoncé la mort de deux transporteurs de matériel de riposte tués dans une attaque armée.",
    "details": [
     "Bilan au 2 décembre (OMS, bulletin du 04/12/2026 ; INSP) : 12 550 cas confirmés (+461 en 7 jours), 6 209 décès (létalité 49,5 %) et 3 512 guérisons dans 8 provinces et 69 zones de santé ; l'Ituri reste l'épicentre, suivi du Nord-Kivu ; suivi des contacts à 80,3 % ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Le 6 décembre, le directeur général de l'OMS a annoncé que deux hommes qui transportaient du matériel de riposte avaient été tués dans une attaque armée, et que les combats en Ituri, dans le Haut-Uele et au Nord-Kivu, où se concentrent la plupart des nouveaux cas, font dérailler la riposte ; la semaine précédente, l'OMS avait dû évacuer ou réaffecter 31 membres de son personnel coupés de sept zones de santé de l'Ituri ; l'INSP a encore notifié 51 nouveaux cas confirmés et 31 décès le 4 décembre",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
     "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -57,7 +58,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; INSP, rapport de situation du 02/12/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026 (Reuters)",
+   "source": "OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; INSP, rapports de situation du 02/12 et du 04/12/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026",
    "pictogramme": "virus"
   },
   {
@@ -96,25 +97,6 @@
    "pathologie": 12,
    "source": "OMS, communiqué « Historic low in measles deaths, but immunization gaps threaten progress » du 27/11/2026 ; MSF, données de janvier à juillet 2026 (août 2026)",
    "pictogramme": "seringue"
-  },
-  {
-   "etiquette": "SURVEILLANCE",
-   "titre": "Mpox au Kasaï",
-   "lieu": "RDC · Kasaï (Luebo, Tshikapa, Mweka, Ilebo, Dekese)",
-   "chiffre": "Environ 1 263 cas suspects · plus de 30 décès (fin octobre)",
-   "texte": "Après la fin de l'urgence nationale déclarée en avril, une nouvelle flambée de mpox touche le Kasaï : les cas suspects sont passés de 183 début septembre à environ 1 263 fin octobre.",
-   "details": [
-    "Territoires touchés : Luebo, Tshikapa, Mweka, Ilebo et Dekese, environ 3,25 millions d'habitants ; soutien limité dans plusieurs aires de santé",
-    "Suspecter devant une fièvre avec éruption vésiculo-pustuleuse (lésions au même stade), ganglions, contact avec un cas ou un animal sauvage",
-    "Prélever les lésions (PCR), isoler le patient, protéger les soignants ; rechercher le VIH chez l'adulte",
-    "Soins : hydratation, nutrition, antalgiques, soins des lésions et des yeux, traitement des surinfections ; surveillance rapprochée des enfants, femmes enceintes et personnes vivant avec le VIH",
-    "Vaccination des contacts et des groupes à risque selon la disponibilité"
-   ],
-   "couleur": "#6A1B9A",
-   "icone": "🔴",
-   "pathologie": 64,
-   "source": "ACT Alliance, alerte d'octobre 2026 (bilan fin octobre) ; ministère de la Santé de la RDC, déclaration de fin d'urgence du 02/04/2026",
-   "pictogramme": "virus"
   },
   {
    "etiquette": "NOUVELLE ANALYSE IPC",
