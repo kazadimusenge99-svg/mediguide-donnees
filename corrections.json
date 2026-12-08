@@ -14,5 +14,437 @@
   ],
   "source": "OMS, Consolidated guidelines on tuberculosis, Module 4: treatment and care (mise à jour 2025 ; 2e édition 2026), recommandations 1.2 (BDLLfxC) et 2.2-2.3 (schémas de 9 mois BLMZ, BLLfxCZ, BDLLfxZ) : https://tbksp.who.int/en/node/2976 ; https://tbksp.who.int/en/node/2977 ; https://www.who.int/publications/i/item/9789240125124",
   "motif": "Le schéma de 9 mois de la fiche ne correspondait à aucun schéma OMS (absence de pyrazinamide, cyclosérine/éthionamide relevant des schémas longs, pas d'exigence d'exclure la résistance aux fluoroquinolones) ; ajout du schéma de 6 mois BDLLfxC recommandé par l'OMS pour tous les âges, y compris enfant et femme enceinte."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 1,
+  "champ": "traitement",
+  "valeur": [
+   "CTA pendant 3 jours selon le PNLP : artéméther-luméfantrine (AL) ou artésunate-amodiaquine (ASAQ) ; alternatives OMS : dihydroartémisinine-pipéraquine, artésunate-pyronaridine",
+   "Artéméther-luméfantrine (20/120 mg), 6 prises : H0, H8, puis matin et soir les jours 2 et 3 ; 5 à 14 kg : 1 comprimé par prise, 15 à 24 kg : 2, 25 à 34 kg : 3, 35 kg et plus : 4 ; avec un aliment gras ou du lait",
+   "Artésunate-amodiaquine, 1 prise par jour pendant 3 jours : 4,5 à 8 kg : 25/67,5 mg ; 9 à 17 kg : 50/135 mg ; 18 à 35 kg : 100/270 mg ; 36 kg et plus : 2 × 100/270 mg",
+   "Nourrisson de moins de 5 kg : utiliser la nouvelle formulation pédiatrique d'artéméther-luméfantrine (rapport 1:12, comprimé dispersible 2,5/30 mg) là où elle est disponible ; à défaut, CTA à la même dose en mg/kg que pour un enfant de 5 kg ; sous surveillance",
+   "Femme enceinte : artéméther-luméfantrine à tous les trimestres, y compris le 1er (OMS 2022) ; autre CTA possible aux 2e et 3e trimestres",
+   "Donner la 1re dose devant le soignant ; vomissement dans les 30 min : redonner la dose entière ; entre 30 et 60 min : redonner une demi-dose ; vomissements répétés : traiter comme un paludisme grave",
+   "Fièvre : paracétamol 15 mg/kg toutes les 6 h (adulte 1 g) ; déshabiller l'enfant, faire boire ; pas d'aspirine chez l'enfant",
+   "Expliquer à la famille : terminer les 3 jours même si la fièvre disparaît, et revenir immédiatement en cas de signe de danger",
+   "Revoir à J3 si la fièvre persiste ; fièvre qui réapparaît dans les 28 jours : goutte épaisse ; échec confirmé : traiter avec une CTA différente",
+   "Co-infection fréquente chez l'enfant : traiter aussi une pneumonie, une diarrhée ou une malnutrition associées (PCIME)",
+   "Agents de santé communautaires : TDR et CTA à domicile, artésunate rectal avant transfert de l'enfant de moins de 6 ans qui ne peut pas avaler"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 : https://www.who.int/publications/i/item/guidelines-for-malaria",
+  "motif": "Recommandation OMS 2026 : formulation d'artéméther-luméfantrine destinée aux nourrissons de moins de 5 kg, approuvée en 2025."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 207,
+  "champ": "traitement",
+  "valeur": [
+   "Femme enceinte (TPIp) : sulfadoxine-pyriméthamine 3 comprimés (1 500/75 mg) en prise unique supervisée à chaque consultation prénatale dès 13 semaines, à au moins 1 mois d'intervalle, jusqu'à l'accouchement ; au moins 3 doses ; peut être prise à jeun",
+   "Pas de SP chez la femme sous cotrimoxazole (VIH) ni pendant le 1er trimestre ; la dihydroartémisinine-pipéraquine n'est pas recommandée comme TPIp chez la femme enceinte vivant avec le VIH (OMS 2026) ; donner l'acide folique à 0,4 mg par jour (les fortes doses de 5 mg diminuent l'efficacité de la SP)",
+   "Nourrisson (chimioprévention pérenne) : SP aux contacts du calendrier vaccinal (vers 10 et 14 semaines, 9 mois, puis au cours de la 2e année) selon le programme national",
+   "Après une hospitalisation pour anémie sévère (enfant de moins de 5 ans) : traitement complet par CTA (dihydroartémisinine-pipéraquine ou artéméther-luméfantrine) à 2, 6 et 10 semaines après la sortie",
+   "Chimioprévention saisonnière (Sahel) : SP + amodiaquine une fois par mois pendant 4 à 5 mois de la saison des pluies",
+   "Drépanocytose : chimioprévention selon le protocole national (SP mensuelle ou autre antipaludique), en plus de la pénicilline et de l'acide folique",
+   "Voyageur : doxycycline 100 mg par jour à débuter 1 à 2 jours avant le départ et à poursuivre 4 semaines après le retour (pas avant 8 ans ni pendant la grossesse) ; méfloquine 250 mg par semaine à débuter 2 à 3 semaines avant et à poursuivre 4 semaines après (pas en cas d'antécédent psychiatrique ou de convulsions) ; atovaquone-proguanil si disponible",
+   "Vaccin antipaludique (R21 ou RTS,S) : 4 doses à partir de 5 mois là où il est introduit, en plus de la chimioprévention",
+   "Noter chaque dose dans le carnet (CPN ou santé de l'enfant)"
+  ],
+  "source": "OMS, WHO guidelines for malaria, version du 10 septembre 2026 : https://www.who.int/publications/i/item/guidelines-for-malaria",
+  "motif": "Recommandation OMS 2026 (nouvelle) contre la DHA-pipéraquine en TPIp chez la femme enceinte vivant avec le VIH."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 5,
+  "champ": "diagnostic",
+  "valeur": [
+   "Test moléculaire rapide (GeneXpert MTB/RIF Ultra ou équivalent) en 1re intention sur les crachats : détecte le bacille et la résistance à la rifampicine en 2 h",
+   "Tests moléculaires près du point de soins (OMS 2026), utilisables en centre de santé : sur écouvillon d'expectoration, ou sur écouvillon lingual chez l'adulte et l'adolescent qui ne peut pas cracher ; un résultat positif impose un test de résistance à la rifampicine, un résultat négatif n'exclut pas la tuberculose ; mise en commun (pooling) des crachats possible selon le programme",
+   "Microscopie des crachats (BK) si le test moléculaire n'est pas disponible, et pour le suivi",
+   "Personne vivant avec le VIH : TB-LAM urinaire (si CD4 < 200, maladie avancée ou patient hospitalisé gravement malade) en plus du GeneXpert",
+   "Enfant : GeneXpert sur crachats, aspiration gastrique, aspiration nasopharyngée ou selles ; à défaut, décision de traitement par l'algorithme OMS (symptômes, contact, radiographie)",
+   "Radiographie du thorax : infiltrats des sommets, cavernes, miliaire, adénopathies médiastinales (enfant) ; utile au dépistage et quand les crachats sont négatifs",
+   "Test VIH systématique ; glycémie (diabète) ; poids et IMC ; transaminases si antécédent hépatique ou alcool",
+   "Résistance à la rifampicine détectée : voir la fiche Tuberculose pharmacorésistante"
+  ],
+  "source": "OMS, recommandations sur les tests moléculaires près du point de soins, l'écouvillon lingual et la mise en commun des crachats (24 mars 2026) : https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb ; https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/diagnosis-treatment/npoc-tongue-swabs-and-sputum-pooling-for-tb",
+  "motif": "Nouvelle classe de tests recommandée par l'OMS en mars 2026 (NPOC-NAAT, écouvillon lingual, pooling)."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 6,
+  "champ": "traitement",
+  "valeur": [
+   "Débuter les ARV le jour même ou dans les 7 jours, quel que soit le taux de CD4, après préparation et consentement (différer en cas de méningite à cryptocoque ou tuberculeuse)",
+   "Adulte, adolescent et enfant de 30 kg et plus, y compris la femme enceinte ou en âge de procréer : TLD (ténofovir 300 mg + lamivudine 300 mg + dolutégravir 50 mg), 1 comprimé par jour",
+   "Enfant à partir de 4 semaines et 3 kg : abacavir + lamivudine + dolutégravir pédiatrique 10 mg dispersible (doses selon le poids) ; dès 20 kg, dolutégravir 50 mg adulte possible ; nouveau-né de moins de 4 semaines : AZT + 3TC + névirapine ou raltégravir",
+   "Insuffisance rénale (clairance < 30 ml/min) : éviter le ténofovir (abacavir ou zidovudine)",
+   "Tuberculose sous rifampicine : dolutégravir 50 mg 2 fois par jour (dose supplémentaire de 50 mg le soir) pendant et 2 semaines après",
+   "Patient stable, charge virale indétectable et sans hépatite B active : simplification possible par bithérapie orale (dolutégravir + lamivudine) ; injection à longue durée d'action (cabotégravir + rilpivirine) pour l'adulte ou l'adolescent qui a du mal à prendre un traitement quotidien, selon la disponibilité",
+   "Dolutégravir : prendre 2 h avant ou 6 h après les antiacides, le fer, le calcium ou le zinc ; effets possibles : insomnie, céphalées, prise de poids",
+   "Cotrimoxazole 960 mg par jour (enfant selon le poids) : en RDC (paludisme et infections bactériennes fréquents), le donner à tous et le poursuivre, quel que soit le taux de CD4",
+   "Traitement préventif de la tuberculose si la tuberculose active est exclue : 3HP (isoniazide + rifapentine une fois par semaine pendant 3 mois) de préférence chez l'adulte et l'adolescent (OMS 2026) ; les autres schémas restent possibles",
+   "Fluconazole préventif si antigène cryptococcique positif sans méningite",
+   "Charge virale à 6 mois, à 12 mois, puis chaque année ; femme enceinte ou allaitante : à 34-36 semaines puis tous les 6 mois ; charge virale ≥ 1 000 copies/ml : voir la fiche Échec du traitement antirétroviral",
+   "Patient stable (charge virale supprimée) : renouvellement des ARV pour 3 à 6 mois, groupes communautaires, visites espacées",
+   "Soutien : éducation thérapeutique, annonce au partenaire, soutien des pairs, santé mentale, réduction de l'alcool ; planification familiale et dépistage du cancer du col (IVA)",
+   "Vaccins : hépatite B si AgHBs négatif, pneumocoque, PEV complet chez l'enfant (pas de BCG chez l'enfant infecté symptomatique)",
+   "Dépistage de la tuberculose à chaque visite"
+  ],
+  "source": "OMS, Updated recommendations on HIV clinical management (7 janvier 2026) : https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management ; https://www.who.int/publications/i/item/9789240119468",
+  "motif": "Mise à jour OMS 2026 : 3HP préféré chez les PVVIH ; bithérapie orale et injectables à longue durée d'action comme options de simplification."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 176,
+  "champ": "traitement",
+  "valeur": [
+   "Schémas recommandés (OMS) : 6H : isoniazide chaque jour pendant 6 mois (adulte 5 mg/kg, maximum 300 mg ; enfant 10 mg/kg, 7 à 15 mg/kg)",
+   "3HP : isoniazide + rifapentine une fois par semaine pendant 3 mois (12 doses), à partir de 2 ans ; adulte 900 mg + 900 mg ; schéma préféré chez l'adulte et l'adolescent vivant avec le VIH (OMS 2026) ; compatible avec le dolutégravir sans adaptation de dose",
+   "1HP : isoniazide + rifapentine chaque jour pendant 1 mois (28 doses), à partir de 13 ans",
+   "3HR : isoniazide + rifampicine chaque jour pendant 3 mois (comprimés pédiatriques RH chez l'enfant) ; 4R : rifampicine seule 4 mois ; avec un ARV contenant du dolutégravir, doubler la dose de dolutégravir",
+   "Contacts d'un cas de TB-MR : lévofloxacine pendant 6 mois (tous âges, doses selon le poids)",
+   "Pyridoxine 10 à 25 mg par jour avec l'isoniazide (VIH, grossesse, malnutrition, alcool, diabète)",
+   "Femme enceinte : 6H de préférence ; contraception hormonale moins efficace avec les rifamycines",
+   "Suivi mensuel : symptômes de tuberculose, signes d'hépatite (nausées, ictère), neuropathie, observance ; dispensation pour 1 à 3 mois",
+   "Traitement complet : au moins 80 % des doses prises dans un délai de 1,2 fois la durée prévue"
+  ],
+  "source": "OMS, Updated recommendations on HIV clinical management (7 janvier 2026) : https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management ; https://www.who.int/publications/i/item/9789240119468",
+  "motif": "Mise à jour OMS 2026 : 3HP schéma de TPT préféré chez l'adulte et l'adolescent vivant avec le VIH."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 177,
+  "champ": "traitement",
+  "valeur": [
+   "Échec sous TLD (ou autre schéma au dolutégravir) : poursuivre le dolutégravir avec un soutien renforcé à l'observance ; si une résistance au dolutégravir est prouvée (génotypage) ou selon le protocole national, passer à un schéma à base de darunavir/ritonavir, inhibiteur de protéase préféré (OMS 2026 ; atazanavir/ritonavir à défaut), avec ténofovir + lamivudine (le ténofovir et l'abacavir peuvent être réutilisés)",
+   "Échec d'une 1re ligne à base d'éfavirenz ou de névirapine : passer au TLD (efficace même en cas de résistance aux INTI) ou AZT/3TC + dolutégravir",
+   "Échec d'une 2e ligne à base d'inhibiteur de protéase : génotypage ; dolutégravir + INTI optimisés, ou 3e ligne : darunavir/ritonavir + dolutégravir 2 fois par jour ± INTI",
+   "Enfant : adapter les doses au poids à chaque visite, préférer le dolutégravir pédiatrique dispersible ; impliquer l'aidant",
+   "Virémie de bas niveau (50 à 999 copies/ml) : soutien à l'observance et contrôle de la charge virale 3 mois plus tard",
+   "Dolutégravir : à prendre 2 h avant ou 6 h après les antiacides, le fer, le calcium, le zinc ; 50 mg 2 fois par jour avec la rifampicine",
+   "Soutien : éducation, rappels (téléphone, alarme), soutien des pairs, visites à domicile, prise en charge de la dépression et de l'alcool, aide alimentaire, annonce au partenaire",
+   "Charge virale 3 mois après tout changement de traitement"
+  ],
+  "source": "OMS, Updated recommendations on HIV clinical management (7 janvier 2026) : https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management ; https://www.who.int/publications/i/item/9789240119468",
+  "motif": "OMS 2026 : darunavir/ritonavir devient l'inhibiteur de protéase préféré ; réutilisation possible du ténofovir et de l'abacavir dans les lignes suivantes."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 179,
+  "champ": "traitement",
+  "valeur": [
+   "Mère : TLD à vie dès le diagnostic, le jour même, quel que soit le stade ; soutien renforcé à l'observance ; charge virale ≥ 1 000 copies/ml : soutien et contrôle rapide (risque élevé pour l'enfant)",
+   "Accouchement : voie basse possible si la charge virale est contrôlée ; éviter la rupture artificielle prolongée des membranes, l'épisiotomie et les extractions instrumentales non nécessaires ; césarienne pour les indications obstétricales",
+   "Nouveau-né à faible risque : névirapine une fois par jour pendant 6 semaines (2 à 2,49 kg : 10 mg ; ≥ 2,5 kg : 15 mg)",
+   "Nouveau-né à risque élevé (mère sous ARV depuis moins de 4 semaines à l'accouchement, charge virale > 1 000 copies/ml dans les 4 semaines avant l'accouchement, infection maternelle récente pendant la grossesse ou l'allaitement, ou mère découverte après l'accouchement) : trithérapie renforcée pendant 6 semaines selon les formulations du programme (par exemple abacavir + lamivudine + dolutégravir, ou zidovudine + lamivudine + névirapine), puis, s'il est allaité, névirapine seule jusqu'à la suppression virale maternelle confirmée ou la fin de l'allaitement ; PCR à la naissance ou dès que possible",
+   "Débuter la prophylaxie le plus tôt possible après la naissance (dans les 6 à 12 h)",
+   "Cotrimoxazole dès 6 semaines jusqu'à l'exclusion de l'infection après l'arrêt de l'allaitement",
+   "Allaitement maternel exclusif pendant 6 mois sous ARV maternel, puis poursuivi avec des aliments de complément jusqu'à 12 à 24 mois ; pas d'allaitement mixte avant 6 mois",
+   "Nourrisson avec PCR positive : débuter les ARV immédiatement (dolutégravir pédiatrique dès 4 semaines et 3 kg ; sinon AZT + 3TC + névirapine ou raltégravir), confirmer par un 2e prélèvement",
+   "Suivi mensuel du couple mère-enfant : croissance, vaccinations (BCG sauf enfant infecté symptomatique), alimentation, observance de la mère, planification familiale",
+   "Syphilis : benzathine benzylpénicilline à la mère et au partenaire, traitement du nouveau-né si mère non ou mal traitée ; hépatite B : vaccin à la naissance dans les 24 h"
+  ],
+  "source": "OMS, Updated recommendations on HIV clinical management (7 janvier 2026) : https://www.who.int/news/item/07-01-2026-who-releases-updated-recommendations-on-hiv-clinical-management ; https://www.who.int/publications/i/item/9789240119468 ; recommandation sur la prophylaxie postnatale : https://bigg-rec.bvsalud.org/en/recommendations/db683b7f76e49c0c0384b14c137fd1e13c45ffed",
+  "motif": "OMS 2026 : prophylaxie renforcée à trois médicaments pendant 6 semaines chez le nourrisson à risque élevé, relayée par la névirapine seule jusqu'à la suppression virale maternelle ou la fin de l'allaitement ; définition élargie du risque élevé."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 13,
+  "champ": "traitement",
+  "valeur": [
+   "Pneumonie (respiration rapide et/ou tirage, sans signe de danger) : amoxicilline orale 40 mg/kg 2 fois par jour en ambulatoire ; respiration rapide seule : 3 ou 5 jours (3 jours là où la prévalence du VIH est faible) ; tirage : 5 jours, sans hospitalisation ni injection ; là où un programme d'agents de santé communautaires fonctionne, le tirage sans signe de danger peut être traité dans la communauté avec visites de suivi (OMS 2024)",
+   "Expliquer comment donner l'amoxicilline et revoir l'enfant après 2 à 3 jours (plus tôt s'il s'aggrave)",
+   "Pneumonie sévère : hospitaliser ; ampicilline 50 mg/kg (ou benzylpénicilline 50 000 UI/kg) IV ou IM toutes les 6 h + gentamicine 7,5 mg/kg une fois par jour, pendant au moins 5 jours ; relais oral par amoxicilline dès l'amélioration pour un total de 7 à 10 jours",
+   "Ceftriaxone 80 mg/kg par jour (maximum 2 g) en 2e intention ou en cas d'échec après 48 h ; suspicion de staphylocoque (pustules, rougeole récente, pneumatocèles, épanchement) : cloxacilline 50 mg/kg toutes les 6 h + gentamicine",
+   "Oxygène si SpO₂ < 90 % (ou cyanose, tirage sévère, incapacité de boire sans oxymètre) : lunettes nasales 0,5 à 1 l/min avant 2 mois, 1 à 2 l/min après ; objectif SpO₂ ≥ 90 % (≥ 94 % en cas de choc ou de convulsions) ; arrêter quand la SpO₂ reste ≥ 90 % à l'air pendant 15 min",
+   "Nourrisson exposé ou infecté par le VIH avec pneumonie sévère : ajouter cotrimoxazole à forte dose (pneumocystose), prednisolone si hypoxie ; débuter les ARV",
+   "Sifflements : salbutamol ; fièvre : paracétamol",
+   "Poursuite de l'allaitement et de l'alimentation (petites quantités fréquentes) ; sonde gastrique si l'enfant ne peut boire ; liquides d'entretien sans excès (risque d'œdème)",
+   "Épanchement pleural purulent : ponction, drainage thoracique, cloxacilline + gentamicine ; pneumothorax compressif : exsufflation à l'aiguille",
+   "Échec après 48 h : vérifier la prise, penser au staphylocoque, à la tuberculose, au VIH, à un corps étranger, à une cardiopathie ou au paludisme",
+   "Pneumonie chez l'enfant malnutri sévère : traiter comme une pneumonie sévère et prendre en charge la malnutrition"
+  ],
+  "source": "OMS, Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (31 décembre 2024) : https://www.who.int/publications/i/item/9789240103412 ; UNICEF Supply, Market update ORS and zinc : https://www.unicef.org/supply/oral-rehydration-salts-ors-and-zinc-market-note",
+  "motif": "OMS 2024 : amoxicilline orale 5 jours en ambulatoire pour le tirage sans signe de danger, et prise en charge communautaire possible."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 18,
+  "champ": "traitement",
+  "valeur": [
+   "Plan A (pas de déshydratation) : SRO après chaque selle liquide (moins de 2 ans 50 à 100 ml, 2 à 10 ans 100 à 200 ml, plus grands et adultes à volonté) ; préparer 1 sachet dans 1 litre d'eau propre, à utiliser dans les 24 h",
+   "Zinc pendant 10 à 14 jours chez l'enfant, aussi pour la diarrhée persistante : l'OMS (2024) suggère une dose réduite de 5 mg par jour, mieux tolérée (moins de vomissements), de préférence en gluconate de zinc ; tant que les comprimés de 5 mg ne sont pas disponibles, poursuivre les doses habituelles (moins de 6 mois 10 mg, 6 mois et plus 20 mg par jour)",
+   "Poursuivre l'allaitement et l'alimentation habituelle adaptée à l'âge, puis un repas supplémentaire par jour pendant 2 semaines",
+   "Plan B (déshydratation modérée) : SRO 75 ml/kg en 4 h sous surveillance au centre de santé, en petites gorgées ou à la cuillère, puis réévaluer ; vomissements : attendre 10 min et reprendre plus lentement",
+   "Plan C (déshydratation sévère) : Ringer lactate IV 100 ml/kg : nourrisson de moins de 12 mois 30 ml/kg en 1 h puis 70 ml/kg en 5 h ; enfant plus âgé et adulte 30 ml/kg en 30 min puis 70 ml/kg en 2 h 30 ; sans voie veineuse : SRO par sonde gastrique 20 ml/kg/h pendant 6 h ; donner des SRO dès que le patient peut boire ; réévaluer toutes les 1 à 2 h et passer au plan B puis A dès l'amélioration",
+   "Malnutrition aiguë sévère : ReSoMal 5 ml/kg toutes les 30 min pendant 2 h, puis 5 à 10 ml/kg/h ; pas de perfusion sauf choc (voir la fiche Malnutrition aiguë sévère)",
+   "Vomissements gênant la réhydratation orale chez l'enfant de plus de 6 mois : ondansétron 0,15 mg/kg en dose unique possible",
+   "Pas d'antidiarrhéique (lopéramide) ni de probiotique chez l'enfant, ni d'antibiotique pour une diarrhée aqueuse (OMS 2024) ; chez l'adulte sans sang ni fièvre, lopéramide possible",
+   "Antibiotique seulement si : sang dans les selles (voir Dysenterie), choléra avec déshydratation sévère, giardiase ou amibiase confirmées",
+   "Diarrhée persistante de l'enfant : réduire le lait animal (yaourt, bouillies), aliments riches en énergie, vitamine A, zinc, micronutriments ; rechercher VIH et malnutrition ; référer si déshydratation",
+   "Expliquer les signes de retour immédiat : ne peut pas boire, vomit tout, sang dans les selles, plus malade, fièvre"
+  ],
+  "source": "OMS, Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (31 décembre 2024) : https://www.who.int/publications/i/item/9789240103412 ; UNICEF Supply, Market update ORS and zinc : https://www.unicef.org/supply/oral-rehydration-salts-ors-and-zinc-market-note",
+  "motif": "OMS 2024 : zinc à dose réduite (5 mg) suggéré, gluconate préféré ; probiotiques et antibiotiques déconseillés dans la diarrhée aqueuse aiguë."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 30,
+  "champ": "traitement",
+  "valeur": [
+   "Sans complication, appétit conservé : traitement ambulatoire (y compris par des agents de santé communautaires formés et supervisés) ; ATPE 150 à 185 kcal/kg par jour tant que l'enfant est sévèrement émacié ou œdémateux, puis 100 à 130 kcal/kg par jour jusqu'à la guérison (OMS 2023), selon la table du protocole national ; amoxicilline 7 jours ; suivi hebdomadaire (poids, PB, œdèmes, appétit) ; albendazole à la 2e visite ; vaccination contre la rougeole ; vitamine A seulement si signes oculaires ou rougeole (l'ATPE en contient)",
+   "Hospitalisation : complication médicale, signe de danger PCIME, œdèmes sévères, échec du test de l'appétit ; nourrisson de moins de 6 mois avec signe de danger, problème médical aigu, œdèmes ou perte de poids récente",
+   "Hypoglycémie (< 54 mg/dl ou suspicion) : glucose 10 % 5 ml/kg IV ou 50 ml de glucose 10 % (ou d'eau sucrée) par la bouche ou la sonde, puis repas de F-75 toutes les 2 h jour et nuit",
+   "Hypothermie : peau à peau avec la mère (kangourou), couvertures, bonnet, pièce chaude ; repas fréquents",
+   "Déshydratation sans choc : ReSoMal 5 ml/kg toutes les 30 min pendant 2 h, puis 5 à 10 ml/kg/h pendant 4 à 10 h, réévalué chaque heure (arrêter si le foie grossit, la FR ou le pouls augmentent) ; pas de perfusion",
+   "Choc : Ringer lactate glucosé 15 ml/kg en 1 h, réévaluer ; si amélioration, répéter puis relais par ReSoMal ; sinon transfusion 10 ml/kg de culot en 3 h",
+   "Antibiotiques systématiques : ampicilline 50 mg/kg toutes les 6 h + gentamicine 7,5 mg/kg par jour pendant 7 jours (ceftriaxone si pas d'amélioration en 48 h ou méningite) ; antipaludique si TDR positif",
+   "Phase de stabilisation : F-75 130 ml/kg par jour en 8 à 12 repas (100 ml/kg par jour si œdèmes sévères), à la tasse ou par sonde ; pas de fer à cette phase",
+   "Phase de transition puis de réhabilitation dès le retour de l'appétit et la fonte des œdèmes : ATPE ou F-100, progressivement à volonté ; fer (sauf ATPE qui en contient)",
+   "Anémie sévère (Hb < 4 g/dl ou < 6 g/dl avec détresse) : culot globulaire 10 ml/kg en 3 h (furosémide si surcharge)",
+   "Lésions cutanées : soins locaux, bains de permanganate",
+   "Stimulation affective et jeux, soutien et éducation nutritionnelle de la mère, poursuite de l'allaitement",
+   "Nourrisson de moins de 6 mois à risque (croissance insuffisante) sans critère d'hospitalisation : prise en charge ambulatoire du couple mère-enfant (soutien et rétablissement de l'allaitement, santé physique et mentale de la mère) ; hospitalisé : allaitement chaque fois que possible, supplémentation par succion avec F-100 dilué ou F-75",
+   "Critères de sortie : poids pour la taille ≥ −2 z-scores ou périmètre brachial ≥ 125 mm, sans œdèmes depuis au moins 2 semaines ; relais par un programme de supplémentation et suivi"
+  ],
+  "source": "OMS, WHO guideline on the prevention and management of wasting and nutritional oedema (acute malnutrition) in infants and children under 5 years (2023) : https://www.who.int/publications/i/item/9789240082830 ; guide de mise en œuvre (2025) : https://www.who.int/publications/i/item/9789240122840",
+  "motif": "Ligne directrice OMS 2023 : réduction de la ration d'ATPE après la phase sévère, prise en charge communautaire, critères d'hospitalisation et approche ambulatoire du nourrisson de moins de 6 mois."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 32,
+  "champ": "traitement",
+  "valeur": [
+   "Crise douloureuse : antalgie dans les 30 min, par paliers et à heures fixes : paracétamol + ibuprofène (sauf atteinte rénale, déshydratation ou ulcère), puis morphine orale 0,2 à 0,4 mg/kg ou IV 0,1 mg/kg titrée toutes les 2 à 4 h ; hydratation orale ou IV (1 à 1,5 fois les besoins, sans surcharge) ; réchauffement ; spirométrie incitative ; oxygène si SpO₂ < 95 %",
+   "Fièvre : hémocultures, ceftriaxone 50 à 75 mg/kg (adulte 2 g) dès la suspicion, traitement d'un paludisme ; ostéomyélite : ceftriaxone ou ciprofloxacine (salmonelle) + cloxacilline, durée prolongée",
+   "Syndrome thoracique aigu : oxygène, ceftriaxone + macrolide (azithromycine), antalgiques, hydratation prudente, spirométrie incitative, transfusion (simple si Hb basse, échange si grave)",
+   "Séquestration splénique : transfusion urgente prudente 5 à 10 ml/kg de culot (la rate relargue le sang) ; splénectomie après récidive",
+   "Crise aplasique : transfusion",
+   "AVC : transfusion d'échange (ou simple pour Hb ≤ 10 g/dl) en urgence, puis programme transfusionnel ou hydroxyurée",
+   "Priapisme > 4 h : hydratation, antalgiques, uriner, ponction-lavage des corps caverneux (urologue)",
+   "Transfusion : objectif Hb ≤ 10 g/dl (pas plus : hyperviscosité) ; surcharge en fer : déférasirox",
+   "Suivi au long cours : acide folique 1 à 5 mg par jour ; pénicilline V jusqu'à au moins 5 ans (125 mg 2 fois par jour avant 3 ans, 250 mg 2 fois par jour de 3 à 5 ans) ; vaccins (pneumococcique conjugué puis polysaccharidique à 2 ans, Hib, méningocoque, typhoïde, grippe) ; prévention du paludisme (moustiquaire, chimioprévention selon le protocole national)",
+   "Hydroxyurée pour tous les enfants dès 9 mois et les adultes symptomatiques : 15 à 20 mg/kg par jour, augmentée de 5 mg/kg toutes les 8 semaines jusqu'à la dose maximale tolérée (maximum 35 mg/kg), NFS tous les 1 à 3 mois (neutrophiles > 1 000 à 1 500/mm³, plaquettes > 80 000) ; contraception (tératogène)",
+   "Éducation : boire beaucoup, éviter le froid, la déshydratation, les efforts intenses ; palper la rate ; consulter en urgence si fièvre, pâleur, douleur thoracique ou déficit",
+   "Grossesse : suivi à haut risque (OMS 2025) ; acide folique jusqu'à 5 mg par jour, mais 0,4 mg seulement chez la femme qui reçoit la SP en TPIp (les fortes doses réduisent l'efficacité de la SP) ; aspirine à faible dose ; prévention du paludisme ; transfusion prophylactique à discuter au cas par cas (crises sévères répétées ou bénéfice antérieur des transfusions) ; surveillance renforcée de la mère et du fœtus",
+   "Albuminurie : IEC ; ulcères de jambe : soins locaux, compression",
+   "Conseil génétique, soutien scolaire et psychologique"
+  ],
+  "source": "OMS, WHO recommendations on the management of sickle-cell disease during pregnancy, childbirth and the interpregnancy period (19 juin 2025) : https://www.who.int/publications/i/item/9789240109124",
+  "motif": "Première ligne directrice OMS sur la drépanocytose pendant la grossesse : dose d'acide folique selon la TPIp et place de la transfusion prophylactique."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 42,
+  "champ": "traitement",
+  "valeur": [
+   "Mesures hygiéno-diététiques pour tous : moins de 5 g de sel par jour (pas de cube de bouillon, moins de poisson salé et de conserves), plus de fruits et légumes, activité physique 30 min par jour 5 jours par semaine, poids normal, arrêt du tabac, réduction de l'alcool",
+   "Débuter un médicament si PA ≥ 140/90 confirmée (ou ≥ 130/80 en cas de maladie cardiovasculaire, de diabète ou de maladie rénale) ; d'emblée si PA ≥ 160/100",
+   "Protocole simple (HEARTS) : 1) amlodipine 5 mg par jour ; 2) amlodipine 10 mg ou association amlodipine + IEC/sartan (ou + diurétique thiazidique) ; 3) trithérapie amlodipine + IEC/sartan + hydrochlorothiazide ; 4) HTA résistante : ajouter spironolactone 25 mg (surveiller le potassium) ; préférer les associations fixes en 1 comprimé",
+   "Chez les patients d'ascendance africaine, l'amlodipine ou le thiazidique sont plus efficaces en 1re intention qu'un IEC seul",
+   "IEC (énalapril 5 à 20 mg par jour) ou sartan (losartan 50 à 100 mg) en priorité si diabète, protéinurie, maladie rénale ou insuffisance cardiaque ; contrôle de la créatinine et du potassium 2 semaines après",
+   "Hydrochlorothiazide 12,5 à 25 mg par jour ; bisoprolol si angor, insuffisance cardiaque ou après un infarctus",
+   "Objectif OMS : < 140/90, et systolique < 130 chez les patients à haut risque (maladie cardiovasculaire, diabète, maladie rénale) ; les sociétés savantes (ESC 2024, AHA/ACC 2025) visent < 130/80 pour la plupart des patients si le traitement est bien toléré, le plus souvent avec une association fixe ; prudence chez le sujet âgé fragile (hypotension orthostatique, chutes)",
+   "Statine (simvastatine 20 à 40 mg) si maladie cardiovasculaire, diabète après 40 ans ou risque élevé ; aspirine seulement en prévention secondaire (après AVC ischémique ou infarctus)",
+   "Suivi : tous les mois jusqu'au contrôle, puis tous les 3 mois ; renouvellement pour 3 mois chez le patient stable ; vérifier l'observance avant d'augmenter le traitement",
+   "Pas d'IEC ni de sartan chez la femme enceinte ou qui souhaite une grossesse (nifédipine LP, méthyldopa, labétalol)",
+   "Éviter les AINS et les corticoïdes au long cours qui élèvent la PA"
+  ],
+  "source": "OMS, Guideline for the pharmacological treatment of hypertension in adults (2021) : https://www.who.int/publications/i/item/9789240033986 ; AHA/ACC 2025 High Blood Pressure Guideline (14 août 2025) : https://www.acc.org/About-ACC/Press-Releases/2025/08/13/20/03/New-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk ; ESC 2024 (comparaison) : https://www.acc.org/latest-in-cardiology/articles/2025/06/30/10/27/is-it-time-for-a-new-blood-pressure-treatment-goal",
+  "motif": "Mention des cibles plus basses des recommandations ESC 2024 et AHA/ACC 2025, en gardant la référence OMS."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 4,
+  "champ": "traitement",
+  "valeur": [
+   "Ceftriaxone IV (ou IM) dès la suspicion : enfant 100 mg/kg par jour (maximum 4 g) en 1 ou 2 injections, adulte 2 g toutes les 12 h",
+   "Durée selon le germe : méningocoque 5 à 7 jours ; Haemophilus 7 à 10 jours ; pneumocoque 10 à 14 jours ; sans germe identifié (hors épidémie) : arrêter après 7 jours si le patient est guéri (OMS 2025)",
+   "Risque de Listeria (plus de 60 ans, immunodépression, femme enceinte) : ajouter ampicilline (ou amoxicilline) 2 g toutes les 4 h (21 jours si Listeria) ; là où les pneumocoques résistants aux céphalosporines sont fréquents : ajouter vancomycine ; chloramphénicol + ampicilline seulement si aucune céphalosporine n'est disponible",
+   "Nouveau-né : ampicilline + gentamicine, ou céfotaxime + ampicilline (voir la fiche Sepsis néonatal) ; au moins 14 jours (21 jours si bacille Gram négatif)",
+   "Épidémie à méningocoque : ceftriaxone pendant 5 jours (OMS 2025 ; le traitement en dose unique n'est plus recommandé) : enfant de 2 mois et plus 100 mg/kg une fois par jour, adulte 2 g toutes les 12 h ; épidémie à pneumocoque : ceftriaxone pendant 10 jours",
+   "Dexaméthasone 0,15 mg/kg (adulte 10 mg) toutes les 6 h pendant 4 jours, débutée avec (ou juste avant) la 1re dose d'antibiotique, éventuellement avant la ponction lombaire si la méningite bactérienne est très probable ; hors épidémie et en épidémie à pneumocoque ; pas pendant une épidémie à méningocoque ; pas chez le nouveau-né",
+   "Convulsions : diazépam ou midazolam, puis phénobarbital ; corriger une hypoglycémie",
+   "Liquides : besoins d'entretien normaux (pas de restriction systématique) ; choc : remplissage 10 à 20 ml/kg ; surveiller la natrémie si possible",
+   "Fièvre et douleur : paracétamol ; tête surélevée à 30°, position latérale si troubles de conscience, sonde gastrique, nutrition précoce",
+   "Surveillance toutes les 3 h au début : conscience, pupilles, convulsions, pouls, PA, FR ; périmètre crânien chez le nourrisson",
+   "Avant la sortie et 4 semaines après : rechercher les séquelles neurologiques et faire un test d'audition (surdité dans 10 à 30 % des cas après pneumocoque) ; rééducation et appareillage auditif précoces ; suivi du développement de l'enfant",
+   "Prophylaxie des contacts proches d'un méningocoque (foyer, contact rapproché dans les 7 jours), en situation sporadique comme épidémique : ciprofloxacine en dose unique (adulte 500 mg, enfant 20 mg/kg, maximum 500 mg) ou ceftriaxone IM dose unique (adulte 250 mg, enfant de moins de 15 ans 125 mg) ; rifampicine seulement si ces deux médicaments manquent",
+   "Déclaration immédiate de tout cas suspect (surveillance des épidémies, seuils d'alerte)",
+   "Pas de glycérol ni de restriction hydrique systématique ; anticonvulsivant pour les crises aiguës, à arrêter dans les 3 mois"
+  ],
+  "source": "OMS, WHO guidelines on meningitis diagnosis, treatment and care (10 avril 2025) : https://www.who.int/publications/i/item/9789240108042 ; https://www.ncbi.nlm.nih.gov/books/NBK614846/",
+  "motif": "Première ligne directrice OMS sur la méningite (2025) : ceftriaxone 5 jours en épidémie à méningocoque au lieu de la dose unique, arrêt à 7 jours sans germe, corticoïdes selon le contexte épidémique, prophylaxie, suivi des séquelles."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 186,
+  "champ": "diagnostic",
+  "valeur": [
+   "Rechercher le foyer : poumon, urines, abdomen, appareil génital, peau et tissus mous, os, méninges, cathéter, endocarde",
+   "Hémocultures (2 paires) et prélèvements du foyer avant l'antibiotique, sans le retarder de plus d'une heure",
+   "Lactates, NFS, créatinine, bilirubine, glycémie, plaquettes",
+   "TDR paludisme, test VIH (et TB-LAM, CrAg si VIH avancé)",
+   "Radiographie du thorax, bandelette urinaire, échographie abdominale selon l'orientation",
+   "Dépistage : utiliser le NEWS2 (ou les critères SIRS) plutôt que le qSOFA seul (SSC 2026) ; ces scores sont dans l'onglet Outils"
+  ],
+  "source": "Surviving Sepsis Campaign (SCCM/ESICM), International Guidelines for Management of Sepsis and Septic Shock 2026, Crit Care Med, 23 mars 2026 : https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026 ; synthèse : https://epocrates.com/online/article/sepsis-care-gets-sharper-and-more-selective-in-major-2026-guideline-update",
+  "motif": "SSC 2026 : NEWS/NEWS2, MEWS ou SIRS recommandés plutôt que le qSOFA seul pour le dépistage."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 186,
+  "champ": "traitement",
+  "valeur": [
+   "Choc septique : antibiotique IV immédiatement, idéalement dans l'heure ; sepsis probable sans choc : dès que possible, idéalement dans l'heure, après les prélèvements ; probabiliste selon le foyer et l'écologie locale : sans foyer évident, ceftriaxone 2 g par jour (+ gentamicine 5 mg/kg si choc)",
+   "Pneumonie : ceftriaxone 2 g + azithromycine 500 mg (ou doxycycline)",
+   "Infection urinaire : ceftriaxone ± gentamicine",
+   "Abdomen ou appareil génital : ceftriaxone + métronidazole 500 mg toutes les 8 h",
+   "Peau et tissus mous : cloxacilline 2 g toutes les 6 h ; infection nécrosante : pipéracilline-tazobactam (ou ceftriaxone + métronidazole) + clindamycine et chirurgie en urgence",
+   "Méningite : ceftriaxone 2 g toutes les 12 h",
+   "Neutropénie fébrile : pipéracilline-tazobactam ou ceftazidime",
+   "Infection acquise à l'hôpital ou germe BLSE probable : méropénem ou selon l'écologie (voir la fiche Infections associées aux soins)",
+   "Pas de couverture anti-anaérobie probabiliste chez le patient à faible risque (la plupart des pneumonies et des infections urinaires) : la réserver aux perforations digestives, infections abdominales ou gynécologiques et nécrosantes ; pas d'antifongique probabiliste en routine (SSC 2026)",
+   "Antipaludique si TDR positif ; VIH avancé : penser à la tuberculose, au cryptocoque, à la pneumocystose",
+   "Remplissage par cristalloïde balancé (Ringer lactate) plutôt que sérum physiologique : 500 à 1 000 ml en 15 à 30 min si hypotension ou lactates ≥ 4 mmol/l, puis réévaluation après chaque bolus ; noradrénaline si l'hypotension persiste ; arrêter devant une hypoxie, des crépitants ou une turgescence jugulaire ; une fois stabilisé, éliminer activement l'excès de liquide (SSC 2026)",
+   "Noradrénaline 0,05 à 0,5 µg/kg/min si l'hypotension persiste, possible au début sur une bonne voie périphérique ; objectif initial de PA moyenne autour de 65 mmHg (60 à 65 mmHg après 65 ans) ; adrénaline si indisponible",
+   "Hydrocortisone 50 mg IV toutes les 6 h si la noradrénaline reste nécessaire à dose élevée",
+   "Oxygène pour une SpO₂ de 94 à 98 %",
+   "Contrôle du foyer dans les 6 à 12 h : drainage d'abcès, chirurgie (péritonite, fasciite), retrait d'un cathéter infecté, évacuation utérine",
+   "Soins associés : glycémie (cible 140 à 180 mg/dl), prévention des thromboses (énoxaparine) et de l'ulcère de stress, nutrition précoce",
+   "Réévaluer à 48-72 h : adapter selon l'évolution et les cultures (désescalade), passer à la voie orale dès que possible ; durée habituelle 5 à 7 jours (plus longue si foyer non drainé, endocardite, ostéite)"
+  ],
+  "source": "Surviving Sepsis Campaign (SCCM/ESICM), International Guidelines for Management of Sepsis and Septic Shock 2026, Crit Care Med, 23 mars 2026 : https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026 ; synthèse : https://epocrates.com/online/article/sepsis-care-gets-sharper-and-more-selective-in-major-2026-guideline-update",
+  "motif": "SSC 2026 : délai selon la présence d'un choc, cristalloïdes balancés et désaturation hydrique, cible de PAM par tranche d'âge, restriction des anti-anaérobies et antifongiques probabilistes."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 36,
+  "champ": "traitement",
+  "valeur": [
+   "Position allongée, jambes surélevées (sauf détresse respiratoire), oxygène, 2 voies veineuses de gros calibre ou voie intra-osseuse ; garder au chaud",
+   "Enfant sans malnutrition sévère : Ringer lactate ou sérum physiologique 10 à 20 ml/kg en 30 à 60 min, puis réévaluer ; répéter une fois si le choc persiste, en surveillant les signes de surcharge",
+   "Enfant malnutri sévère : 15 ml/kg en 1 h (Ringer lactate glucosé ou soluté pour malnutris), réévaluer ; transfusion si pas d'amélioration",
+   "Anémie sévère : transfusion plutôt que remplissage par cristalloïdes",
+   "Adulte : 500 à 1 000 ml en 15 à 30 min, à répéter selon la réponse (jusqu'à 30 ml/kg dans le choc septique), arrêter si hypoxie ou crépitants",
+   "Choc hémorragique : arrêter le saignement (compression, garrot, chirurgie), acide tranexamique 1 g dans les 3 h, transfusion précoce, remplissage limité avec PA systolique cible 80 à 90 mmHg jusqu'à l'hémostase (sauf traumatisme crânien : ≥ 110)",
+   "Choc septique : antibiotiques dans l'heure (ceftriaxone ± selon le foyer, voir la fiche Sepsis de l'adulte), contrôle du foyer ; noradrénaline 0,05 à 0,5 µg/kg/min si l'hypotension persiste malgré le remplissage (possible sur une bonne voie périphérique au début) ; adrénaline en alternative (en 1re intention dans le choc « froid » de l'enfant) ; hydrocortisone 50 mg IV toutes les 6 h si les amines restent nécessaires à dose élevée",
+   "Choc anaphylactique : adrénaline IM (voir la fiche Anaphylaxie)",
+   "Choc cardiogénique : pas de remplissage massif (voir la fiche Insuffisance cardiaque aiguë décompensée)",
+   "Pneumothorax compressif : exsufflation à l'aiguille puis drain ; tamponnade : ponction péricardique",
+   "Hypoglycémie : glucose 10 %",
+   "Surveillance toutes les 15 min : pouls, PA, TRC, conscience, FR, SpO₂ ; diurèse horaire (sonde) ; signes de surcharge (crépitants, gros foie, œdème des paupières) ; objectif de PA moyenne autour de 65 mmHg chez l'adulte (60 à 65 mmHg après 65 ans, SSC 2026)"
+  ],
+  "source": "Surviving Sepsis Campaign (SCCM/ESICM), International Guidelines for Management of Sepsis and Septic Shock 2026, Crit Care Med, 23 mars 2026 : https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026 ; synthèse : https://epocrates.com/online/article/sepsis-care-gets-sharper-and-more-selective-in-major-2026-guideline-update",
+  "motif": "SSC 2026 : cible initiale de PAM gérée en tranche, plus basse après 65 ans."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 35,
+  "champ": "diagnostic",
+  "valeur": [
+   "Mesurer objectivement les pertes avec un champ de recueil gradué (sac sous la fesse) dès la naissance ; l'estimation visuelle sous-estime. Diagnostic d'HPP (OMS-FIGO-ICM 2025) : perte ≥ 500 ml, OU perte ≥ 300 ml avec au moins un signe vital anormal (pouls rapide, PA basse, etc.) ; agir dès que ce critère est atteint",
+   "Palper l'utérus (mou ou ferme), examiner le placenta (complet ?)",
+   "Examiner au spéculum le col, le vagin et le périnée sous bon éclairage",
+   "Pouls, PA, conscience, diurèse toutes les 15 min",
+   "Hémoglobine, groupe sanguin et compatibilité, test de coagulation au lit (tube sec : caillot en moins de 7 min, sinon coagulopathie)"
+  ],
+  "source": "OMS, FIGO et ICM, Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (5 octobre 2025) : https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage ; https://www.figo.org/press-releases/global-health-agencies-issue-new-recommendations-help-end-deaths-postpartum-haemorrhage",
+  "motif": "Nouveaux critères diagnostiques OMS-FIGO-ICM 2025 : seuil de 300 ml avec signe vital anormal, mesure objective par champ gradué."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 35,
+  "champ": "traitement",
+  "valeur": [
+   "Dès le diagnostic, appeler de l'aide et appliquer immédiatement et en même temps l'ensemble « MOTIVE » (OMS-FIGO-ICM 2025) : Massage utérin, Ocytociques, acide Tranexamique, perfusion IntraVeineuse, examen Vaginal et de l'appareil génital, Escalade des soins si le saignement persiste",
+   "Massage utérin continu, vidange de la vessie (sonde)",
+   "Ocytocine 10 UI IV lente (ou IM), puis perfusion de 20 à 40 UI dans 1 litre de Ringer lactate ou de sérum physiologique à 60 gouttes par minute",
+   "Acide tranexamique 1 g IV en 10 min, le plus tôt possible et dans les 3 h suivant la naissance ; 2e dose de 1 g si le saignement continue après 30 min ou reprend dans les 24 h",
+   "2 voies veineuses de gros calibre, cristalloïdes (Ringer lactate ou sérum physiologique) chauds, oxygène, jambes surélevées, garder au chaud",
+   "Atonie persistante : ergométrine 0,2 mg IM (pas en cas d'HTA ou de pré-éclampsie), ou misoprostol 800 µg sublingual ; carbétocine 100 µg IV si disponible",
+   "Compression bimanuelle de l'utérus, compression de l'aorte abdominale ; tamponnement intra-utérin par ballonnet (sonde et préservatif rempli de 300 à 500 ml de sérum) ; vêtement antichoc non pneumatique pour le transfert",
+   "Placenta non délivré 30 min après l'ocytocine ou rétention de cotylédons : délivrance artificielle ou révision utérine sous analgésie, avec antibiotique en dose unique (ampicilline 2 g ou céfazoline 2 g IV)",
+   "Déchirures : suture sous anesthésie locale ou générale ; inversion utérine : réduction immédiate ; rupture utérine : laparotomie",
+   "Transfusion de sang total ou de culot sans attendre si choc ou saignement important ; coagulopathie : plasma frais congelé, cryoprécipité, plaquettes",
+   "Échec du traitement médical : laparotomie (sutures de compression B-Lynch, ligatures des artères utérines, hystérectomie), en anticipant tôt le transfert vers une structure chirurgicale",
+   "Après l'hémorragie : surveillance rapprochée pendant 24 h, hémoglobine ; fer intraveineux si une correction rapide est nécessaire (anémie après HPP) ou si le fer oral échoue, sinon fer oral ; transfusion si besoin ; allaitement, information de la patiente, revue du cas (audit des décès et des quasi-décès)"
+  ],
+  "source": "OMS, FIGO et ICM, Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (5 octobre 2025) : https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage ; https://www.figo.org/press-releases/global-health-agencies-issue-new-recommendations-help-end-deaths-postpartum-haemorrhage",
+  "motif": "Ensemble MOTIVE immédiat dès le diagnostic et fer intraveineux après l'hémorragie (OMS-FIGO-ICM 2025)."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 35,
+  "champ": "prevention",
+  "valeur": [
+   "Gestion active de la 3e phase pour toutes les femmes : ocytocine 10 UI IM ou IV dans la minute suivant la naissance (ou carbétocine thermostable 100 µg ; misoprostol 400 à 600 µg oral si rien d'autre), traction contrôlée du cordon par un personnel qualifié",
+   "Mesure des pertes au sac gradué, surveillance rapprochée pendant les 2 h suivant l'accouchement (pouls, PA, utérus, saignement toutes les 15 min)",
+   "Dépister et traiter l'anémie pendant la grossesse : fer et acide folique oraux chaque jour ; fer intraveineux si une correction rapide est nécessaire ou si le fer oral échoue (OMS-FIGO-ICM 2025)",
+   "Repérer les femmes à risque et les faire accoucher dans une structure qui peut transfuser et opérer",
+   "Disponibilité de sang (banques de sang, donneurs familiaux)"
+  ],
+  "source": "OMS, FIGO et ICM, Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (5 octobre 2025) : https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage ; https://www.figo.org/press-releases/global-health-agencies-issue-new-recommendations-help-end-deaths-postpartum-haemorrhage",
+  "motif": "Prise en charge de l'anémie maternelle selon les lignes directrices HPP 2025."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 46,
+  "champ": "traitement",
+  "valeur": [
+   "Voies aériennes libres, position tête à 30° ou latérale si troubles de conscience, oxygène si SpO₂ < 94 % ; corriger l'hypoglycémie, la fièvre (paracétamol) et la déshydratation (sérum physiologique, pas de glucosé)",
+   "Rien par la bouche avant un test de déglutition (gorgées d'eau) ; sonde gastrique si trouble de la déglutition (prévention de la pneumonie d'inhalation)",
+   "PA : ischémie sans thrombolyse : ne traiter que si > 220/120 (baisse de 15 % en 24 h) ; avant thrombolyse : < 185/110 ; hémorragie : PA systolique cible 140 à 160 mmHg ; reprendre les antihypertenseurs habituels après 24 à 72 h",
+   "Ischémie de moins de 4 h 30 avec déficit invalidant, dans un centre équipé d'un scanner, sans contre-indication : thrombolyse par ténectéplase 0,25 mg/kg en bolus IV unique (maximum 25 mg) ou altéplase 0,9 mg/kg (maximum 90 mg, 10 % en bolus, le reste en 1 h), les deux étant recommandés (AHA/ASA 2026) ; déficit non invalidant (par exemple sensitif isolé) : pas de thrombolyse, double antiagrégation ; après thrombolyse, ne pas abaisser la systolique sous 140 mmHg (cible < 180/105)",
+   "Ischémie confirmée : aspirine 160 à 300 mg dans les 24 à 48 h (après la thrombolyse : attendre 24 h), puis 75 à 100 mg par jour ; AVC mineur ou accident transitoire : aspirine + clopidogrel pendant 21 jours puis un seul antiagrégant ; sans scanner : l'aspirine expose à un risque si l'AVC est hémorragique, décision selon le protocole local et la clinique",
+   "Hémorragie : pas d'antiagrégant ni d'anticoagulant ; sous warfarine : vitamine K1 + plasma frais congelé ; avis neurochirurgical (hématome cérébelleux compressif, hydrocéphalie)",
+   "Soins : glycémie 140 à 180 mg/dl, retournement toutes les 2 h et matelas (escarres), soins de la bouche, sonde urinaire seulement si nécessaire, mobilisation précoce progressive et kinésithérapie dès le 2e jour, prévention des thromboses (énoxaparine après 24 à 48 h si ischémie et alitement), orthophonie",
+   "Prévention secondaire : PA < 130/80, statine (simvastatine 40 mg), antiagrégant au long cours (ischémie), anticoagulation si fibrillation auriculaire (4 à 14 jours après l'AVC selon la taille ; warfarine si valvulopathie rhumatismale), arrêt du tabac, équilibre du diabète",
+   "Enfant drépanocytaire : transfusion d'échange (ou simple) en urgence, puis programme transfusionnel ou hydroxyurée",
+   "Rééducation, aides techniques, dépistage de la dépression, soutien des aidants"
+  ],
+  "source": "AHA/ASA, 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (26 janvier 2026) : https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know ; https://pubmed.ncbi.nlm.nih.gov/41582814/",
+  "motif": "AHA/ASA 2026 : ténectéplase recommandée au même titre que l'altéplase ; pas de thrombolyse pour les déficits non invalidants ; pas de baisse intensive de la PA après thrombolyse."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 14,
+  "champ": "traitement",
+  "valeur": [
+   "Forme simple (ambulatoire, CRB-65 à 0) : amoxicilline 1 g 3 fois par jour ; 3 jours au minimum si le patient est stable et amélioré au 3e jour, habituellement 5 jours (ATS 2025) ; allergie à la pénicilline ou germe atypique suspecté : doxycycline 100 mg 2 fois par jour (200 mg le 1er jour) ou azithromycine 500 mg par jour pendant 3 jours",
+   "Comorbidités (diabète, BPCO, alcool, insuffisance cardiaque) : amoxicilline + acide clavulanique 1 g 3 fois par jour ± doxycycline ou azithromycine",
+   "Forme sévère : hospitaliser, oxygène (SpO₂ cible 94 à 98 %, 88 à 92 % si BPCO), ceftriaxone 1 à 2 g IV une fois par jour (ou amoxicilline + acide clavulanique IV) + azithromycine 500 mg par jour (ou érythromycine), 5 à 7 jours au total avec relais oral dès que le patient est stable (apyrexie, FR et PA normales, voie orale possible)",
+   "Pneumonie sévère hospitalisée (hors grippe) : corticoïde systémique recommandé (ATS 2025), par exemple hydrocortisone 200 mg par jour pendant 4 jours (8 jours selon l'évolution) puis décroissance progressive (schéma de l'essai CAPE COD) ; pas de corticoïde dans la pneumonie non sévère",
+   "Pneumonie après la grippe ou avec cavités multiples : ajouter cloxacilline (staphylocoque)",
+   "Pneumonie d'inhalation (alcool, troubles de conscience, vomissements, troubles de la déglutition) : amoxicilline + acide clavulanique ; abcès du poumon : amoxicilline + acide clavulanique ou clindamycine pendant 4 à 6 semaines, drainage postural",
+   "Paracétamol, hydratation, mobilisation précoce ; prévention des thromboses (énoxaparine) chez le patient alité",
+   "Épanchement pleural : ponction ; liquide purulent ou trouble (empyème) : drain thoracique",
+   "Réévaluer à 48-72 h : en cas d'échec, penser tuberculose, pneumocystose (VIH), empyème, abcès, germe résistant, obstruction bronchique, autre diagnostic",
+   "Radiographie de contrôle à 6 semaines chez le fumeur de plus de 50 ans (cancer) ou si les symptômes persistent"
+  ],
+  "source": "ATS, Diagnosis and Management of Community-acquired Pneumonia, Clinical Practice Guideline (Am J Respir Crit Care Med, 18 juillet 2025) : https://academic.oup.com/ajrccm/article/212/1/24/8435770 ; ERS/ESICM/ESCMID/ALAT 2023 (pneumonie sévère)",
+  "motif": "ATS 2025 : corticoïdes dans la pneumonie sévère hospitalisée (hors grippe), durée raccourcie possible chez le patient stable ; pneumonie sévère : au moins 5 jours."
  }
 ]
