@@ -324,7 +324,7 @@ const OUTILS_RECH = [
   ["#/scores", "🧮", "Scores médicaux", "Outil", "scores echelles"],
   ["#/dispensaire", "🧭", "Que faire devant…", "Outil", "conduite pratique dispensaire"],
   ["#/examens", "🧪", "Examens paracliniques", "Outil", "examens biologie laboratoire imagerie"],
-  ["#/reperes", "🩺", "Repères cliniques", "Signes vitaux, couveuse, besoins hydriques", "signes vitaux normaux frequence tension temperature couveuse besoins hydriques nouveau-ne"],
+  ["#/reperes", "🩺", "Repères cliniques", "Signes vitaux, couveuse, besoins hydriques, surveillance des épidémies", "signes vitaux normaux frequence tension temperature couveuse besoins hydriques nouveau-ne surveillance epidemie notification declaration simr definition de cas seuil alerte"],
   ["#/semiologie", "🔎", "Sémiologie", "Examen clinique par appareil", "semiologie examen clinique signes syndromes inspection palpation percussion auscultation interrogatoire observation"],
   ["#/materiel", "💉", "Matériel et consommables", "Cathéters, sondes, fils, oxygène", "materiel catheter abbocath sonde fil suture aiguille seringue oxygene masque bavu"],
   ["#/quiz", "❓", "Quiz", "Formation", "quiz formation images ecg radio"],
@@ -532,6 +532,11 @@ function galerieClinique(imgs, titre) {
     }).join("")}</div>${imgs.length > 1 ? `<div class="petit">${imgs.length} images — faire défiler →</div>` : ""}
     <p class="petit">Photos à visée pédagogique : l'aspect varie selon la couleur de peau et le stade de la maladie.</p></div>`;
 }
+// Maladie à notification immédiate (SIMR) : renvoi vers la rubrique « Surveillance des épidémies »
+function bandeauSurveillance(p) {
+  const ch = (D.reperes || []).find((c) => (c.pathologies || []).includes(p.id));
+  return ch ? `<a class="bandeau-surv" href="#/rep/${encodeURIComponent(ch.id)}">📢 <b>Maladie à notification immédiate</b> : notifier tout cas suspect à la zone de santé dans les 24 h. <u>Définition de cas et seuil d'alerte</u></a>` : "";
+}
 const aspectClinique = (p) => galerieClinique(p.imagesCliniques, "Aspect clinique typique");
 function fichePatho(p) {
   noterRecent("p:" + p.id);
@@ -541,6 +546,7 @@ function fichePatho(p) {
       <div><h1>${esc(p.nom)}</h1><div class="sous" style="margin:0">${esc(c?.nom || "")}${p.synonymes ? " · " + esc(p.synonymes) : ""}</div></div></div>
     <nav class="sommaire">${[["s-diag", "Diagnostic"], ["s-ttt", "Traitement"], (p.paraclinique || []).length ? ["s-para", "Examens"] : null, ["s-grav", "Gravité"]]
       .filter(Boolean).map(([id, n]) => `<button data-cible="${id}">${n}</button>`).join("")}</nav>
+    ${bandeauSurveillance(p)}
     <p>${esc(p.resume)}</p>
     ${p.physiopathologie ? `<div class="section"><h3>🔬 Physiopathologie</h3><div>${esc(p.physiopathologie)}</div></div>` : ""}
     ${liste("Signes cliniques", p.signes, "🧑")}
@@ -602,7 +608,7 @@ const SECTIONS_CHAP = {
     sous: "Conduites pratiques au centre de santé, devant un signe ou une situation. Saisissez le poids en haut de la page pour voir les doses calculées.",
     pied: "Repères OMS/PCIME et MSF. En cas de différence, l'ordinogramme national et la notice du produit font foi." },
   reperes: { cle: "reperes", chap: "rep", titre: "Repères cliniques",
-    sous: "Signes vitaux normaux selon l'âge ; couveuse et besoins hydriques du nouveau-né.",
+    sous: "Signes vitaux normaux selon l'âge ; couveuse et besoins hydriques du nouveau-né ; surveillance des épidémies (notification, définitions de cas, seuils d'alerte).",
     pied: "Valeurs de référence OMS, PCIME et sociétés savantes. Voir aussi « Patient en cours » pour les valeurs de l'âge du patient." },
   semiologie: { cle: "semiologie", chap: "sem", titre: "Sémiologie",
     sous: "L'examen clinique pas à pas : interrogatoire, examen par appareil, signes à rechercher, syndromes et check-lists.",
@@ -630,7 +636,8 @@ function sectionChapitres(sec, id) {
     <div class="tete"><span class="ico" style="background:${esc(ch.couleur)}22">${picto(ch.pictogramme)}</span><h1>${esc(ch.titre)}</h1></div>
     <div class="section" style="background:${esc(ch.couleur)}1a"><b>${esc(ch.intro)}</b></div>
     ${avecKg ? `<div class="alerte-poids">${p == null ? "Saisissez le poids de l'enfant en haut de la page pour voir les doses calculées." : p <= 35 ? `Doses calculées pour <b>${fmt(p)} kg</b> (en couleur). Vérifiez toujours la dose maximale.` : `Poids de ${fmt(p)} kg : utilisez les doses adultes (pas de calcul par kilo au-delà de 35 kg).`}</div>` : ""}
-    ${ch.blocs.map((b) => blocDisp(b, ch.couleur)).join("")}</div>`;
+    ${ch.blocs.map((b) => blocDisp(b, ch.couleur)).join("")}
+    ${(ch.pathologies || []).length ? blocDisp({ type: "liens", titre: "Fiches des maladies concernées", liens: ch.pathologies.map((id) => ({ type: "patho", id })) }, ch.couleur) : ""}</div>`;
 }
 const dispensaire = (route, id) => sectionChapitres(SECTIONS_CHAP.dispensaire, route === "disp" ? id : null);
 const reperes = (route, id) => sectionChapitres(SECTIONS_CHAP.reperes, route === "rep" ? id : null);

@@ -1,5 +1,5 @@
 {
- "version": 107,
+ "version": 108,
  "dateMiseAJour": "2026-12-08",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
@@ -48529,6 +48529,306 @@
     }
    ],
    "groupe": "Nouveau-né"
+  },
+  {
+   "id": "surv-notifier",
+   "groupe": "Surveillance des épidémies",
+   "titre": "Notifier un cas : qui, quand, comment",
+   "pictogramme": "alerte",
+   "couleur": "#E65100",
+   "intro": "Tout agent de santé qui voit un cas suspect d'une maladie à potentiel épidémique doit le notifier sans attendre la confirmation : c'est la détection précoce qui permet d'arrêter une épidémie. En RDC, la Surveillance intégrée de la maladie et riposte (SIMR) organise ce circuit de l'aire de santé jusqu'au niveau national.",
+   "pathologies": [],
+   "blocs": [
+    {
+     "type": "liste",
+     "titre": "Les 5 réflexes devant un cas suspect",
+     "elements": [
+      "1. Reconnaître : appliquer la définition de cas suspect (chapitre « Définitions de cas et seuils ») ; en cas de doute, notifier",
+      "2. Protéger : isoler le patient, appliquer les précautions (gants, masque, lavage des mains ; équipement complet pour une fièvre hémorragique), ne pas laisser circuler la famille",
+      "3. Notifier dans les 24 h : appeler ou envoyer un SMS à l'infirmier titulaire et à l'équipe cadre de la zone de santé (BCZ), puis remplir la fiche de notification individuelle",
+      "4. Prélever : selon la maladie, avant tout traitement si possible, avec la fiche d'investigation, et acheminer vers le laboratoire désigné (triple emballage)",
+      "5. Traiter et chercher les autres cas : soigner le patient, lister les contacts, signaler tout autre cas ou décès dans le village ou le quartier"
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Rythmes de notification",
+     "colonnes": [
+      "Quand",
+      "Quoi"
+     ],
+     "lignes": [
+      [
+       "Immédiatement (dans les 24 h), cas par cas",
+       "Maladies à potentiel épidémique, à éradiquer ou à éliminer et événements du RSI : choléra, rougeole, PFA (polio), fièvre jaune, Ebola et autres fièvres hémorragiques, mpox, peste, méningite (en zone d'épidémie), tétanos néonatal, charbon, rage humaine, diphtérie, dengue et chikungunya, grippe d'un nouveau sous-type, tout décès maternel, groupe de décès ou de malades inexpliqués (humains ou animaux)"
+      ],
+      [
+       "Chaque semaine (rapport hebdomadaire des maladies à potentiel épidémique)",
+       "Nombre de cas et de décès de toutes les maladies sous surveillance, y compris le paludisme, la fièvre typhoïde, la diarrhée sanglante, les infections respiratoires aiguës, la méningite et la coqueluche ; envoyer aussi un rapport « zéro cas » si aucun cas"
+      ],
+      [
+       "Chaque mois",
+       "Données du système d'information sanitaire (DHIS2) : VIH, tuberculose, malnutrition, maladies non transmissibles, etc."
+      ]
+     ],
+     "note": "Les délais exacts et le jour d'envoi du rapport hebdomadaire sont fixés par la zone de santé : se conformer aux consignes locales."
+    },
+    {
+     "type": "liste",
+     "titre": "Ce que la fiche de notification doit contenir",
+     "elements": [
+      "Identité, âge, sexe, adresse précise (village, avenue, quartier) et numéro de téléphone",
+      "Date de début des signes, signes présents, statut vaccinal (rougeole, fièvre jaune, polio, tétanos)",
+      "Lieu de contamination probable, voyages, contacts avec des malades ou des animaux malades ou morts",
+      "Prélèvement fait (date, type) et traitement donné ; issue (vivant, décédé)"
+     ]
+    },
+    {
+     "type": "liste",
+     "titre": "Signaler aussi les événements inhabituels",
+     "elements": [
+      "Plusieurs décès inexpliqués dans un même lieu en peu de temps",
+      "Plusieurs personnes avec les mêmes signes (diarrhée, éruption, ictère, paralysie, saignements)",
+      "Animaux morts en grand nombre (bétail, volailles, singes, rongeurs)",
+      "Maladie qui touche un groupe inhabituel (adultes pour la rougeole, par exemple) ou qui résiste au traitement habituel",
+      "Les relais communautaires (RECO) signalent ces événements à l'infirmier titulaire : les écouter et transmettre"
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Source",
+     "texte": "Guide technique de la Surveillance intégrée de la maladie et riposte (SIMR), 3e édition (OMS-AFRO, adapté par le Ministère de la Santé de la RDC) ; Règlement sanitaire international (2005). En cas de différence, les consignes de la zone de santé et du programme national font foi."
+    }
+   ]
+  },
+  {
+   "id": "surv-definitions",
+   "groupe": "Surveillance des épidémies",
+   "titre": "Définitions de cas et seuils d'alerte",
+   "pictogramme": "globe",
+   "couleur": "#E65100",
+   "intro": "Définitions de cas suspect simplifiées, inspirées du guide SIMR, pour les maladies à notification immédiate. Un seul cas suspect suffit à déclencher la notification et l'investigation pour la plupart d'entre elles.",
+   "pathologies": [
+    19,
+    12,
+    150,
+    70,
+    63,
+    152,
+    64,
+    65,
+    4,
+    7,
+    137,
+    8,
+    124,
+    89,
+    90,
+    91,
+    20
+   ],
+   "blocs": [
+    {
+     "type": "tableau",
+     "titre": "Maladies à notification immédiate",
+     "colonnes": [
+      "Maladie",
+      "Cas suspect",
+      "Seuil : quand agir",
+      "Prélèvement"
+     ],
+     "lignes": [
+      [
+       "Choléra",
+       "Zone sans épidémie : personne de 2 ans ou plus avec diarrhée aqueuse aiguë et déshydratation sévère, ou décédée de diarrhée aqueuse aiguë. Zone en épidémie : toute personne avec diarrhée aqueuse aiguë",
+       "1 cas suspect = alerte et investigation ; 1 cas confirmé = épidémie",
+       "Selles ou écouvillon rectal en milieu de transport Cary-Blair avant antibiotique ; TDR pour le tri"
+      ],
+      [
+       "Rougeole",
+       "Fièvre + éruption maculo-papuleuse généralisée + toux, rhume ou conjonctivite ; ou tout cas suspecté par un clinicien",
+       "1 cas suspect = notification et prélèvement ; 3 cas confirmés en 1 mois dans une zone de santé = épidémie",
+       "Sang (sérum) pour les IgM, dans les 28 jours après le début de l'éruption"
+      ],
+      [
+       "Paralysie flasque aiguë (polio)",
+       "Enfant de moins de 15 ans avec paralysie flasque d'apparition brutale, ou toute personne chez qui on suspecte la polio",
+       "1 cas = notification immédiate et investigation dans les 48 h",
+       "2 échantillons de selles à 24 h d'intervalle, dans les 14 jours après le début de la paralysie, conservés au froid"
+      ],
+      [
+       "Fièvre jaune",
+       "Fièvre brutale suivie d'un ictère dans les 14 jours",
+       "1 cas suspect = alerte ; 1 cas confirmé = épidémie",
+       "Sang (sérum) pour les IgM"
+      ],
+      [
+       "Ebola, Marburg et autres fièvres hémorragiques",
+       "Fièvre avec saignements inexpliqués, ou fièvre + au moins 3 signes (céphalées, vomissements, diarrhée, douleurs, fatigue intense, hoquet…), ou décès inexpliqué ; contact avec un cas ou un animal malade",
+       "1 cas suspect = urgence : isolement, alerte immédiate, pas de prélèvement sans équipement ni formation",
+       "Sang sur tube EDTA par une équipe formée, triple emballage ; écouvillon buccal chez un défunt"
+      ],
+      [
+       "Mpox",
+       "Éruption aiguë inexpliquée (vésicules, pustules, croûtes), souvent avec fièvre, adénopathies, céphalées ou douleurs",
+       "1 cas suspect = notification et prélèvement",
+       "Écouvillon sec du toit ou du liquide d'une lésion, ou croûte (PCR)"
+      ],
+      [
+       "Peste",
+       "Zone d'endémie (Ituri) : fièvre brutale, frissons, malaise + ganglion très douloureux (bubon), ou toux avec crachats sanglants et douleur thoracique",
+       "1 cas suspect = alerte ; peste pulmonaire = urgence (transmission interhumaine)",
+       "Aspiration du bubon, crachats ou sang ; TDR antigène F1"
+      ],
+      [
+       "Méningite",
+       "Fièvre brutale + raideur de la nuque ou autre signe méningé ; nourrisson : fontanelle bombée",
+       "Zones à risque : 3 cas pour 100 000 habitants par semaine = alerte ; 10 pour 100 000 = épidémie (petites populations : 2 cas en 1 semaine = alerte)",
+       "Liquide céphalo-rachidien avant antibiotique (milieu Trans-Isolate, test au latex ou TDR)"
+      ],
+      [
+       "Tétanos néonatal",
+       "Nouveau-né qui tétait et pleurait normalement les 2 premiers jours, puis entre le 3e et le 28e jour ne peut plus téter, devient raide ou a des spasmes",
+       "1 cas = notification et investigation (maladie à éliminer)",
+       "Aucun (diagnostic clinique)"
+      ],
+      [
+       "Charbon (anthrax)",
+       "Lésion cutanée (papule puis vésicule puis escarre noire avec œdème) après contact avec un animal malade ou mort ou ses produits ; formes digestives ou pulmonaires",
+       "1 cas suspect = alerte, enquête vétérinaire",
+       "Écouvillon de la lésion (sérosité) ; sang"
+      ],
+      [
+       "Rage humaine",
+       "Agitation, hydrophobie, aérophobie, paralysie, après une morsure ou une griffure animale",
+       "1 cas = notification ; toute morsure par un animal suspect se déclare aussi",
+       "Selon le laboratoire de référence (après décès surtout)"
+      ],
+      [
+       "Diphtérie",
+       "Angine avec fausses membranes grisâtres adhérentes, cou gonflé (cou de taureau), parfois stridor",
+       "1 cas suspect = alerte, recherche des contacts",
+       "Écouvillon de gorge et de la fausse membrane avant antibiotique"
+      ],
+      [
+       "Dengue, chikungunya",
+       "Fièvre brutale + au moins 2 signes : céphalées, douleurs derrière les yeux, douleurs articulaires ou musculaires, éruption, saignements",
+       "Groupe de cas ou cas grave = notification",
+       "Sang (PCR dans les 5 premiers jours, puis sérologie)"
+      ],
+      [
+       "Grippe d'un nouveau sous-type, COVID-19, IRA sévères groupées",
+       "Infection respiratoire aiguë sévère (fièvre, toux, hospitalisation) en grappe, chez des soignants, ou après contact avec des volailles malades",
+       "1 cas = notification (RSI)",
+       "Écouvillon nasopharyngé (PCR)"
+      ]
+     ],
+     "note": "Définitions simplifiées pour le terrain. Les fiches d'investigation de la zone de santé et les définitions des programmes (PEV, choléra, mpox) font foi. Les seuils de méningite ont été révisés par l'OMS : vérifier la version utilisée par la province."
+    },
+    {
+     "type": "tableau",
+     "titre": "Seuils pour les maladies suivies chaque semaine",
+     "colonnes": [
+      "Maladie",
+      "Signal à surveiller"
+     ],
+     "lignes": [
+      [
+       "Paludisme",
+       "Hausse anormale du nombre de cas par rapport aux semaines précédentes et aux mêmes semaines des années passées"
+      ],
+      [
+       "Diarrhée sanglante (shigellose)",
+       "Doublement des cas d'une semaine à l'autre, cas groupés, décès"
+      ],
+      [
+       "Fièvre typhoïde",
+       "Cas groupés, hausse inhabituelle (souvent liée à l'eau) ; cas confirmés par hémoculture"
+      ],
+      [
+       "Coqueluche",
+       "Hausse anormale, cas groupés chez des enfants non vaccinés"
+      ],
+      [
+       "Règle générale",
+       "Doublement des cas pendant 2 semaines de suite = alerte ; pendant 3 semaines = seuil épidémique à signaler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "surv-riposte",
+   "groupe": "Surveillance des épidémies",
+   "titre": "Premières mesures de riposte au centre de santé",
+   "pictogramme": "bouclier",
+   "couleur": "#E65100",
+   "intro": "En attendant l'équipe d'investigation de la zone de santé, le centre de santé peut déjà limiter la propagation. Ces mesures s'appliquent dès le premier cas suspect.",
+   "pathologies": [],
+   "blocs": [
+    {
+     "type": "tableau",
+     "titre": "Mesures immédiates par maladie",
+     "colonnes": [
+      "Maladie",
+      "Mesures"
+     ],
+     "lignes": [
+      [
+       "Choléra",
+       "Unité d'isolement, SRO en libre accès, chloration de l'eau et des excréta (solutions 0,05 % et 2 %), lavage des mains, sensibilisation, recherche des sources d'eau ; vaccination orale décidée par le programme"
+      ],
+      [
+       "Rougeole",
+       "Isolement (salle séparée, pas d'attente avec les autres enfants), vitamine A, vérification du statut vaccinal de tous les enfants, rattrapage, préparation de la riposte vaccinale"
+      ],
+      [
+       "PFA",
+       "Prélèvement des selles dans les délais, recherche d'autres cas, vérification de la vaccination polio des enfants du village"
+      ],
+      [
+       "Fièvre hémorragique (Ebola…)",
+       "Isolement strict, accès limité, équipement de protection complet, pas d'injection inutile, déchets et linge traités, enterrement digne et sécurisé par une équipe formée, liste des contacts (suivi 21 jours)"
+      ],
+      [
+       "Méningite",
+       "Traitement précoce (ceftriaxone), notification hebdomadaire et calcul des taux ; vaccination réactive décidée par le programme"
+      ],
+      [
+       "Mpox",
+       "Isolement, couvrir les lésions, masque, linge séparé, recherche des contacts (21 jours), vaccination selon la stratégie nationale"
+      ],
+      [
+       "Peste",
+       "Isolement, masque pour la forme pulmonaire, traitement et prophylaxie des contacts (doxycycline ou cotrimoxazole), lutte contre les puces avant les rats"
+      ],
+      [
+       "Tétanos néonatal",
+       "Rattraper la vaccination antitétanique des femmes en âge de procréer, promouvoir l'accouchement propre et les soins secs du cordon"
+      ]
+     ]
+    },
+    {
+     "type": "liste",
+     "titre": "Prélever et expédier correctement",
+     "elements": [
+      "Étiqueter chaque tube (nom, date, type d'échantillon) et joindre la fiche d'investigation",
+      "Triple emballage : récipient étanche, emballage secondaire étanche avec absorbant, carton rigide",
+      "Respecter la chaîne du froid (sauf Cary-Blair et Trans-Isolate : température ambiante) et expédier sans délai",
+      "Noter la date d'envoi et suivre le résultat avec la zone de santé ; informer le patient"
+     ]
+    },
+    {
+     "type": "liste",
+     "titre": "Après la notification",
+     "elements": [
+      "Tenir une liste linéaire des cas (nom, âge, sexe, adresse, date de début, issue) mise à jour chaque jour",
+      "Tracer une courbe épidémique simple (cas par jour ou par semaine) et une carte des cas par village ou quartier",
+      "Communiquer avec la communauté : messages simples sur les signes, la prévention et le lieu de soins ; lutter contre les rumeurs",
+      "Continuer le rapport hebdomadaire, y compris les semaines sans cas"
+     ]
+    }
+   ]
   }
  ],
  "materiel": [
@@ -71604,6 +71904,1028 @@
    ],
    "autresCategories": [
     "urgences"
+   ]
+  },
+  {
+   "id": 264,
+   "nom": "Accouchement normal et surveillance du travail (partogramme)",
+   "categorie": "grossesse",
+   "synonymes": "accouchement, travail, partogramme, guide de soins du travail, LCG, salle de naissance, GATPA, délivrance",
+   "resume": "Conduite d'un accouchement par voie basse chez une femme sans complication, selon les recommandations de l'OMS pour une expérience positive de l'accouchement : surveillance écrite du travail (partogramme ou guide de soins du travail), gestion active de la 3e phase et soins immédiats du nouveau-né. La plupart des complications graves (dystocie, hémorragie, asphyxie) se repèrent tôt quand la surveillance est régulière et notée.",
+   "signes": [
+    "Début du travail : contractions régulières et douloureuses qui modifient le col ; perte du bouchon muqueux ; rupture de la poche des eaux possible",
+    "Phase de latence : col de 0 à 5 cm, peut durer plus de 12 h chez la primipare sans être anormale",
+    "Phase active : à partir de 5 cm de dilatation",
+    "2e phase : dilatation complète, envie de pousser, descente de la tête",
+    "Signes d'alerte : saignement abondant, liquide méconial épais, bruits du cœur fœtal anormaux, fièvre ≥ 38 °C, PA ≥ 140/90, convulsions, travail qui stagne, présentation anormale, cordon visible"
+   ],
+   "diagnostic": [
+    "À l'admission : histoire (parité, cicatrice utérine, terme), carnet de CPN (VIH, syphilis, Hb, groupe Rhésus), PA, pouls, température, hauteur utérine, présentation, bruits du cœur fœtal (110 à 160/min), toucher vaginal (dilatation, présentation, poche des eaux)",
+    "Ouvrir le partogramme ou le guide de soins du travail de l'OMS (LCG) dès la phase active (5 cm)",
+    "Phase active : bruits du cœur fœtal toutes les 30 min (après une contraction), contractions (nombre en 10 min et durée) toutes les 30 min, pouls toutes les 30 min, PA et température toutes les 4 h, toucher vaginal toutes les 4 h, urines",
+    "Durées d'alerte du guide de soins du travail : la dilatation ne progresse pas de 5 à 6 cm en 6 h, de 6 à 7 cm en 5 h, de 7 à 8 cm en 3 h, de 8 à 9 cm en 2 h 30, de 9 à 10 cm en 2 h : rechercher la cause et agir",
+    "2e phase : bruits du cœur fœtal toutes les 5 min ; durée maximale environ 3 h chez la primipare, 2 h chez la multipare",
+    "Test VIH et syphilis si non faits ; Hb ; glycémie si besoin"
+   ],
+   "traitement": [
+    "Soutien continu par un accompagnant choisi par la femme, intimité, liberté de bouger et de choisir sa position, boire et manger légèrement pendant le travail",
+    "Pas de gestes systématiques inutiles : pas de rasage, de lavement, de rupture artificielle des membranes ni d'ocytocine pour accélérer un travail qui progresse normalement",
+    "Douleur : présence, massage, techniques de respiration, changement de position ; analgésie si disponible",
+    "Travail qui stagne : vider la vessie, hydrater, changer de position ; rechercher une disproportion (bassin, grosse tête, présentation anormale) ; ocytocine seulement sans obstacle ni cicatrice et sous surveillance ; obstacle : césarienne ou transfert sans délai",
+    "Expulsion : laisser pousser quand la femme en ressent l'envie ; pas d'expression abdominale (pression sur le ventre) ; pas d'épisiotomie systématique ; protéger le périnée",
+    "Gestion active de la 3e phase (GATPA) : ocytocine 10 UI IM ou IV dans la minute qui suit la naissance (ou carbétocine 100 µg ; misoprostol 400 à 600 µg oral si rien d'autre), clampage du cordon après 1 à 3 min, traction contrôlée du cordon, vérifier que le placenta est complet, massage de l'utérus",
+    "Mesurer les pertes avec un champ gradué ; surveiller l'utérus, les pertes, le pouls et la PA toutes les 15 min pendant 2 h (voir la fiche Hémorragie du post-partum)",
+    "Nouveau-né : sécher immédiatement, peau à peau, bonnet ; s'il ne respire pas : réanimation (voir la fiche Réanimation du nouveau-né) ; mise au sein dans l'heure",
+    "Soins du nouveau-né : vitamine K1 1 mg IM, pommade de tétracycline dans les yeux, soins secs du cordon (chlorhexidine 7,1 % selon le protocole national), pesée, examen complet, BCG, polio et hépatite B à la naissance",
+    "Rhésus négatif avec bébé Rhésus positif : immunoglobuline anti-D dans les 72 h ; mère VIH+ : prophylaxie du nouveau-né (voir la fiche PTME)",
+    "Rester au moins 24 h dans la structure après un accouchement par voie basse ; remplir le partogramme et le registre"
+   ],
+   "gravite": [
+    "Travail qui stagne malgré de bonnes contractions (obstacle) : risque de rupture utérine et de fistule",
+    "Bruits du cœur fœtal < 110 ou > 160/min ou ralentissements après les contractions, liquide méconial épais",
+    "Fièvre, rupture des membranes depuis plus de 18 h, saignement anormal, PA élevée, convulsions",
+    "Utérus cicatriciel, présentation du siège, grossesse gémellaire, prématurité : accoucher dans une structure qui peut opérer"
+   ],
+   "prevention": [
+    "Plan d'accouchement pendant la CPN (lieu, transport, argent, donneur de sang)",
+    "Accouchement assisté par un personnel qualifié dans une structure de santé",
+    "Partogramme ou guide de soins du travail rempli pour chaque femme en phase active",
+    "Référence précoce des grossesses à risque vers un hôpital disposant d'un bloc opératoire"
+   ],
+   "medicaments": [
+    "Ocytocine",
+    "Carbétocine (thermostable)",
+    "Misoprostol",
+    "Vitamine K1 (phytoménadione)",
+    "Chlorhexidine",
+    "Acide tranexamique",
+    "Paracétamol"
+   ],
+   "frequence": 3,
+   "physiopathologie": "Le travail comprend une phase de latence (contractions irrégulières, col jusqu'à 5 cm) de durée variable, une phase active (à partir de 5 cm) pendant laquelle le col se dilate jusqu'à 10 cm, une 2e phase (expulsion) puis la 3e phase (délivrance du placenta). La progression est plus lente qu'on ne le pensait autrefois : l'OMS ne retient plus la règle d'1 cm par heure mais des durées maximales par centimètre. Un obstacle (bassin étroit, mauvaise présentation) donne un travail qui stagne malgré de bonnes contractions : non reconnu, il mène à la rupture utérine, à la fistule et à l'asphyxie du bébé.",
+   "paraclinique": [
+    {
+     "examen": "Test VIH, syphilis, Hb, groupe et Rhésus",
+     "resultat": "À faire à l'admission si absents du carnet"
+    },
+    {
+     "examen": "Bandelette urinaire",
+     "resultat": "Protéinurie si PA élevée (pré-éclampsie)"
+    }
+   ],
+   "autresCategories": [
+    "enfant"
+   ]
+  },
+  {
+   "id": 265,
+   "nom": "Suivi du post-partum (mère)",
+   "categorie": "grossesse",
+   "synonymes": "post-partum, suites de couches, consultation postnatale, CPoN, accouchée, soins après l'accouchement",
+   "resume": "La plupart des décès maternels et néonatals surviennent dans les jours qui suivent l'accouchement. L'OMS (2022) recommande au moins 4 contacts postnataux : dans les 24 h (avant la sortie), entre le 2e et le 3e jour, entre le 7e et le 14e jour, et à 6 semaines. Chaque contact examine la mère et le bébé ensemble.",
+   "signes": [
+    "Normal : utérus ferme qui diminue chaque jour, lochies rouges puis brunes puis claires, légère fièvre possible à la montée de lait",
+    "Signes de danger à expliquer à la femme : saignement abondant (plus d'une garniture par heure) ou caillots, fièvre, pertes malodorantes, douleur abdominale, maux de tête ou troubles de la vue, convulsions, essoufflement, mollet douloureux et gonflé, sein rouge et douloureux, tristesse intense ou idées noires",
+    "Baby blues (pleurs, irritabilité) fréquent les 10 premiers jours ; au-delà de 2 semaines : penser à une dépression"
+   ],
+   "diagnostic": [
+    "À chaque contact : PA, pouls, température, utérus (hauteur, sensibilité), lochies (quantité, odeur), périnée ou cicatrice, seins et allaitement, mictions et selles, mollets",
+    "Hb si saignement important ou pâleur",
+    "PA ≥ 140/90 : rechercher une protéinurie et des signes de pré-éclampsie",
+    "Dépistage de la dépression (2 questions : tristesse et perte d'intérêt depuis 2 semaines ; score PHQ-9 dans l'onglet Outils)",
+    "Vérifier : statut VIH (retester la femme séronégative qui allaite selon le protocole), vaccination antitétanique, prise du fer, choix de contraception"
+   ],
+   "traitement": [
+    "Fer + acide folique pendant 3 mois après l'accouchement (traiter l'anémie si Hb < 11 g/dl)",
+    "Allaitement exclusif à la demande : aide à la position et à la prise du sein ; engorgement : tétées fréquentes, compresses ; mastite : poursuivre l'allaitement, cloxacilline (voir la fiche Infection puerpérale)",
+    "Périnée : toilette à l'eau propre, garniture propre changée souvent, paracétamol ou ibuprofène ; signes d'infection : antibiotique",
+    "Contraception : proposer avant la sortie (implant, DIU dans les 48 h ou après 4 semaines, progestatif, MAMA si allaitement exclusif ; pas d'œstroprogestatif avant 6 mois si allaitement)",
+    "HTA du post-partum : traitement (nifédipine, énalapril compatibles avec l'allaitement) ; pré-éclampsie sévère ou éclampsie : sulfate de magnésium (voir la fiche dédiée)",
+    "Dépression : écoute, soutien de la famille, interventions psychologiques ; fluoxétine si nécessaire (compatible avec l'allaitement) ; idées suicidaires : évaluation urgente",
+    "Incontinence urinaire ou fuite d'urine continue après un travail long : rechercher une fistule (voir la fiche dédiée)",
+    "Alimentation : un repas de plus par jour pendant l'allaitement, boire suffisamment ; repos ; reprise des rapports quand la femme le souhaite"
+   ],
+   "gravite": [
+    "Saignement abondant, choc : voir Hémorragie du post-partum",
+    "Fièvre avec douleur pelvienne ou lochies fétides : infection puerpérale (sepsis)",
+    "PA élevée, céphalées, troubles visuels, convulsions : pré-éclampsie ou éclampsie du post-partum",
+    "Essoufflement brutal, douleur thoracique, mollet gonflé : embolie pulmonaire, thrombose",
+    "Idées suicidaires ou de faire du mal au bébé, confusion : psychose puerpérale, urgence"
+   ],
+   "prevention": [
+    "4 contacts postnataux au minimum (OMS 2022), visites à domicile par les agents de santé communautaires",
+    "Rester 24 h dans la structure après l'accouchement",
+    "Expliquer les signes de danger à la mère et à la famille avant la sortie"
+   ],
+   "medicaments": [
+    "Fer + acide folique",
+    "Paracétamol",
+    "Ibuprofène",
+    "Cloxacilline",
+    "Nifédipine",
+    "Énalapril",
+    "Fluoxétine",
+    "Sulfate de magnésium"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Après la délivrance, l'utérus se rétracte (involution) et saigne de moins en moins (lochies) pendant 4 à 6 semaines. Les principaux dangers sont l'hémorragie (atonie, rétention), l'infection (endométrite, plaie, sein), la pré-éclampsie qui peut apparaître ou s'aggraver jusqu'à 6 semaines après, la thrombose veineuse et la dépression. La fertilité peut revenir dès la 4e semaine si la femme n'allaite pas exclusivement.",
+   "paraclinique": [
+    {
+     "examen": "Hémoglobine",
+     "resultat": "< 11 g/dl : anémie à traiter ; < 7 g/dl : avis, transfusion si mal tolérée"
+    },
+    {
+     "examen": "Bandelette urinaire",
+     "resultat": "Protéinurie si PA élevée"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "nom": "Fistule obstétricale",
+   "categorie": "grossesse",
+   "synonymes": "fistule vésico-vaginale, fistule recto-vaginale, FVV, FRV, incontinence après accouchement, fuite d'urine",
+   "resume": "Communication anormale entre le vagin et la vessie (fuite permanente d'urine) ou le rectum (fuite de selles), le plus souvent après un travail prolongé et bloqué sans césarienne à temps ; parfois après une césarienne ou une hystérectomie difficile (fistule iatrogène), ou des violences sexuelles. Fréquente en RDC. Elle se répare chirurgicalement dans des centres spécialisés, et une sonde vésicale posée tôt peut faire fermer une petite fistule récente.",
+   "signes": [
+    "Fuite d'urine permanente par le vagin, jour et nuit, apparue quelques jours après un accouchement long (ou après une chirurgie)",
+    "Fuite de selles ou de gaz par le vagin (fistule recto-vaginale)",
+    "Irritation et plaies de la vulve et des cuisses (dermite ammoniacale), odeur",
+    "Pied tombant (difficulté à relever le pied), cicatrices vaginales, rétrécissement du vagin",
+    "Isolement, honte, dépression, abandon par le mari"
+   ],
+   "diagnostic": [
+    "Interrogatoire : déroulement de l'accouchement, durée du travail, issue pour le bébé, date d'apparition de la fuite",
+    "Examen au spéculum sous bon éclairage : siège et taille de l'orifice",
+    "Test au bleu de méthylène : remplir la vessie de sérum coloré par une sonde, compresses dans le vagin : compresse bleue = fistule vésico-vaginale ; liquide clair (urine non colorée) = fistule urétéro-vaginale",
+    "Distinguer d'une incontinence d'effort (fuite seulement à la toux ou à l'effort) ou par regorgement",
+    "Hb, bandelette urinaire, test VIH ; état nutritionnel"
+   ],
+   "traitement": [
+    "Fistule récente (moins de 4 à 6 semaines), petite : sonde vésicale à demeure pendant 2 à 4 semaines (parfois plus), boissons abondantes : une partie des fistules se ferment sans chirurgie",
+    "Toute fistule persistante : référence vers un centre de chirurgie des fistules (programmes nationaux et partenaires, campagnes de réparation gratuites) ; réparation par voie vaginale par un chirurgien formé, en général 3 mois après l'accouchement quand les tissus sont propres",
+    "En attendant : boire beaucoup (urines moins concentrées, moins d'odeur), toilette à l'eau propre plusieurs fois par jour, protection de la peau (vaseline, oxyde de zinc), garnitures",
+    "Traiter l'anémie, la malnutrition, les infections urinaires ; kinésithérapie du pied tombant",
+    "Soutien psychologique et social, réinsertion ; informer la famille que la fistule se soigne",
+    "Après réparation : sonde 10 à 14 jours, pas de rapports sexuels pendant 3 mois ; grossesse suivante : césarienne programmée dans un hôpital"
+   ],
+   "gravite": [
+    "Fistule complexe, multiple, recto-vaginale associée, échec d'une réparation : centre expert",
+    "Insuffisance rénale ou infection urinaire haute associée",
+    "Dépression sévère, idées suicidaires"
+   ],
+   "prevention": [
+    "Surveillance du travail par partogramme ou guide de soins du travail, référence et césarienne à temps devant un travail bloqué",
+    "Après un travail prolongé ou bloqué : sonde vésicale pendant 10 à 14 jours (prévient la fistule ou la fait fermer)",
+    "Accouchement assisté par un personnel qualifié ; lutte contre les mariages et grossesses précoces",
+    "Prise en charge des violences sexuelles"
+   ],
+   "medicaments": [
+    "Oxyde de zinc (pommade)",
+    "Fer + acide folique",
+    "Amoxicilline",
+    "Paracétamol"
+   ],
+   "frequence": 1,
+   "physiopathologie": "Pendant un travail bloqué, la tête du bébé comprime longtemps les tissus entre elle et le bassin (vessie, vagin, rectum) : ils manquent de sang et se nécrosent ; quelques jours après, les tissus morts tombent et laissent un trou. Le bébé meurt souvent. La femme peut aussi avoir une paralysie du pied (compression des nerfs), une absence de règles, une stérilité, et subit fréquemment le rejet de son entourage.",
+   "paraclinique": [
+    {
+     "examen": "Test au bleu de méthylène",
+     "resultat": "Compresse vaginale bleue : fistule vésico-vaginale ; non colorée mais mouillée : fistule urétéro-vaginale"
+    },
+    {
+     "examen": "Bandelette urinaire, créatinine",
+     "resultat": "Infection urinaire, retentissement rénal"
+    }
+   ]
+  },
+  {
+   "id": 267,
+   "nom": "Nausées, vomissements de la grossesse et hyperémèse gravidique",
+   "categorie": "grossesse",
+   "synonymes": "vomissements gravidiques, hyperémèse, hyperemesis gravidarum, nausées du premier trimestre, PUQE",
+   "resume": "Les nausées et vomissements touchent la majorité des femmes au 1er trimestre et disparaissent le plus souvent vers 16 à 20 semaines. L'hyperémèse gravidique est leur forme grave : vomissements incoercibles avec déshydratation, perte de plus de 5 % du poids, cétonurie. Elle expose à l'encéphalopathie de Gayet-Wernicke (carence en thiamine).",
+   "signes": [
+    "Nausées et vomissements du 1er trimestre, souvent le matin, avec ou sans perte d'appétit",
+    "Forme grave : vomissements après chaque prise, incapacité de garder les liquides, perte de poids, soif, urines rares et foncées, faiblesse, malaise en se levant",
+    "Signes de gravité : déshydratation, pouls rapide, troubles de conscience, troubles de la marche ou des mouvements des yeux (Gayet-Wernicke), ictère"
+   ],
+   "diagnostic": [
+    "Score PUQE (onglet Outils) pour évaluer la sévérité",
+    "Poids, PA, pouls, signes de déshydratation ; bandelette urinaire (cétones, infection)",
+    "Écarter une autre cause : paludisme (TDR), infection urinaire, hépatite, gastro-entérite, ulcère, hyperthyroïdie, appendicite, pancréatite ; vomissements qui débutent après 10 semaines ou douleurs : chercher une autre cause",
+    "Échographie : grossesse multiple, môle hydatiforme",
+    "Si forme grave : ionogramme (potassium, sodium), créatinine, glycémie, transaminases ; TSH si disponible"
+   ],
+   "traitement": [
+    "Forme légère : petits repas fréquents, secs et froids, éviter les odeurs qui déclenchent, boire par petites gorgées entre les repas, gingembre ; pyridoxine (vitamine B6) 10 à 25 mg 3 fois par jour",
+    "Si insuffisant : prométhazine 12,5 à 25 mg toutes les 6 à 8 h, ou métoclopramide 10 mg 3 fois par jour (maximum 5 jours de suite) ; ondansétron 4 à 8 mg en 2e intention (de préférence après la 10e semaine si possible)",
+    "Hyperémèse : hospitalisation, perfusion de sérum physiologique (avec potassium selon l'ionogramme), 2 à 3 litres par jour ; antiémétiques IV ou IM",
+    "Thiamine 100 mg par jour (IV ou IM au début) AVANT toute perfusion de glucosé, pour prévenir l'encéphalopathie de Gayet-Wernicke",
+    "Prévention des thromboses (énoxaparine) si hospitalisation prolongée et alitement",
+    "Reprise progressive de l'alimentation dès que les vomissements cèdent ; soutien psychologique",
+    "Formes résistantes : avis spécialisé ; corticoïdes en dernier recours, après 10 semaines"
+   ],
+   "gravite": [
+    "Déshydratation sévère, perte de poids > 10 %, hypokaliémie",
+    "Confusion, troubles de l'équilibre ou des mouvements des yeux : encéphalopathie de Gayet-Wernicke (thiamine en urgence)",
+    "Ictère, transaminases élevées, insuffisance rénale"
+   ],
+   "prevention": [
+    "Prendre l'acide folique avant et au début de la grossesse ; consulter tôt",
+    "Traiter dès les premiers symptômes pour éviter l'évolution vers l'hyperémèse"
+   ],
+   "medicaments": [
+    "Pyridoxine (vitamine B6)",
+    "Prométhazine",
+    "Métoclopramide",
+    "Ondansétron",
+    "Thiamine (vitamine B1)",
+    "Chlorure de sodium 0,9 % (sérum physiologique)"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Liés à l'hormone de grossesse (hCG) et à une hormone du placenta (GDF15), d'où une fréquence plus grande en cas de grossesse multiple ou de môle hydatiforme, où l'hCG est très élevée. Les vomissements répétés entraînent déshydratation, perte de potassium, alcalose et carence en vitamines B, en particulier en thiamine.",
+   "paraclinique": [
+    {
+     "examen": "Bandelette urinaire",
+     "resultat": "Cétonurie (jeûne) ; leucocytes et nitrites : infection urinaire"
+    },
+    {
+     "examen": "Ionogramme, créatinine",
+     "resultat": "Hypokaliémie, insuffisance rénale fonctionnelle dans les formes graves"
+    },
+    {
+     "examen": "Échographie",
+     "resultat": "Grossesse multiple, môle hydatiforme"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "nom": "Diabète gestationnel et diabète pendant la grossesse",
+   "categorie": "grossesse",
+   "synonymes": "diabète gestationnel, hyperglycémie de la grossesse, HGPO, diabète et grossesse, macrosomie",
+   "resume": "Hyperglycémie découverte pendant la grossesse. Elle augmente le risque de gros bébé (macrosomie), de dystocie des épaules, de pré-éclampsie, de césarienne, d'hypoglycémie du nouveau-né et, pour la mère, de diabète de type 2 plus tard. Le dépistage par l'épreuve d'hyperglycémie provoquée (HGPO) se fait entre 24 et 28 semaines chez les femmes à risque, ou chez toutes si les moyens le permettent.",
+   "signes": [
+    "Souvent aucun symptôme : d'où le dépistage",
+    "Facteurs de risque : surpoids, âge ≥ 35 ans, antécédent de gros bébé (≥ 4 kg), de mort-né ou de diabète gestationnel, diabète dans la famille, glycosurie, hydramnios, hauteur utérine trop grande",
+    "Diabète découvert au 1er trimestre (glycémie à jeun ≥ 1,26 g/l) : diabète préexistant méconnu, plus grave (malformations)"
+   ],
+   "diagnostic": [
+    "Glycémie à jeun à la 1re CPN chez les femmes à risque : ≥ 1,26 g/l (7 mmol/l) = diabète ; 0,92 à 1,25 g/l = diabète gestationnel",
+    "HGPO 75 g entre 24 et 28 semaines (à jeun, après 3 jours d'alimentation normale) ; diabète gestationnel si au moins une valeur : à jeun ≥ 0,92 g/l (5,1 mmol/l), 1 h ≥ 1,80 g/l (10,0 mmol/l), 2 h ≥ 1,53 g/l (8,5 mmol/l) (critères OMS 2013)",
+    "Sans HGPO possible : glycémie à jeun ; glycosurie seule insuffisante",
+    "Échographie : croissance fœtale, liquide amniotique"
+   ],
+   "traitement": [
+    "Conseils alimentaires (3 repas et 2 à 3 collations, moins de sucres rapides et de boissons sucrées, féculents en quantité modérée, légumes, légumineuses) et marche 30 min par jour",
+    "Autosurveillance si possible (4 fois par jour) ; objectifs : à jeun < 0,95 g/l (5,3 mmol/l), 1 h après le repas < 1,40 g/l (7,8 mmol/l) ou 2 h après < 1,20 g/l (6,7 mmol/l)",
+    "Objectifs non atteints après 1 à 2 semaines : insuline (NPH au coucher si glycémie à jeun élevée, insuline rapide avant les repas si glycémies après repas élevées), ajustée tous les 2 à 3 jours ; metformine possible en alternative ou en complément selon le protocole",
+    "Surveillance de la PA et de la protéinurie (pré-éclampsie plus fréquente), de la croissance fœtale",
+    "Accouchement : à terme (39 à 40 semaines) si bien équilibrée ; plus tôt si complications ou macrosomie ; césarienne si poids estimé très élevé ; prévoir la dystocie des épaules",
+    "Nouveau-né : mise au sein dans l'heure, glycémie avant la 2e tétée et dans les premières 24 h (voir la fiche Hypoglycémie)",
+    "Après l'accouchement : arrêter l'insuline ; HGPO 75 g ou glycémie à jeun 6 à 12 semaines après, puis tous les 1 à 3 ans (risque élevé de diabète de type 2) ; allaitement, perte de poids"
+   ],
+   "gravite": [
+    "Glycémies très élevées, cétonurie : hospitalisation",
+    "Diabète préexistant (type 1 ou 2) : grossesse à haut risque (malformations, mort fœtale), suivi spécialisé, insuline",
+    "Pré-éclampsie associée, hydramnios, macrosomie"
+   ],
+   "prevention": [
+    "Activité physique et poids normal avant et pendant la grossesse",
+    "Dépistage ciblé à la 1re CPN et à 24-28 semaines"
+   ],
+   "medicaments": [
+    "Insuline humaine (rapide et NPH)",
+    "Metformine",
+    "Acide folique"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Les hormones du placenta augmentent la résistance à l'insuline à partir du 2e trimestre. Si le pancréas ne compense pas, la glycémie s'élève. Le glucose passe le placenta et le fœtus fabrique plus d'insuline, ce qui le fait grossir ; à la naissance, l'apport de sucre s'arrête brutalement mais l'insuline du bébé reste élevée : hypoglycémie néonatale.",
+   "paraclinique": [
+    {
+     "examen": "HGPO 75 g (24 à 28 semaines)",
+     "resultat": "Diabète gestationnel si à jeun ≥ 0,92 g/l, 1 h ≥ 1,80 g/l ou 2 h ≥ 1,53 g/l"
+    },
+    {
+     "examen": "Glycémie à jeun (1re CPN)",
+     "resultat": "≥ 1,26 g/l : diabète préexistant"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "nom": "Silicose et maladies pulmonaires des mineurs (pneumoconioses)",
+   "categorie": "respiratoire",
+   "synonymes": "silicose, pneumoconiose, poussière, mineur, maladie des métaux durs, poumon du mineur, cobalt poumon, fibrose pulmonaire professionnelle",
+   "resume": "Maladies pulmonaires dues à l'inhalation prolongée de poussières minérales dans les mines, carrières et ateliers de broyage : silice (silicose), poussières de métaux (cobalt et métaux durs), charbon. Elles sont fréquentes chez les mineurs du Katanga, y compris les creuseurs artisanaux. La silicose multiplie fortement le risque de tuberculose. Il n'existe pas de traitement qui guérit la fibrose : tout repose sur l'arrêt de l'exposition et la prévention.",
+   "signes": [
+    "Travail exposé : creusage, forage, concassage, broyage et tamisage de minerai, souvent sans protection ; plusieurs années d'exposition (forme aiguë possible après une exposition très intense de quelques mois)",
+    "Toux sèche ou productive, essoufflement à l'effort qui s'aggrave, fatigue",
+    "Sifflements, oppression thoracique au travail qui s'améliorent en congé : asthme professionnel (cobalt)",
+    "Formes évoluées : essoufflement au repos, cyanose, hippocratisme digital, signes d'insuffisance cardiaque droite",
+    "Fièvre, sueurs nocturnes, amaigrissement, hémoptysie : tuberculose associée à rechercher en priorité"
+   ],
+   "diagnostic": [
+    "Histoire professionnelle détaillée : type de mine, tâches, années, protection, poussière au domicile",
+    "Radiographie du thorax : petites opacités nodulaires des lobes supérieurs, calcifications des ganglions hilaires « en coquille d'œuf », masses fibreuses (fibrose massive progressive)",
+    "Recherche systématique de la tuberculose : symptômes, GeneXpert sur crachats (les images de silicose peuvent masquer une tuberculose)",
+    "Spirométrie si disponible (troubles obstructifs ou restrictifs), SpO₂ au repos et à l'effort",
+    "Test VIH (aggrave le risque de tuberculose)",
+    "Déclaration comme maladie professionnelle"
+   ],
+   "traitement": [
+    "Arrêt ou réduction maximale de l'exposition (changement de poste) : c'est la mesure principale",
+    "Tuberculose active : traitement standard (voir la fiche Tuberculose pulmonaire) ; silicose sans tuberculose active : traitement préventif de la tuberculose (la silicose est une indication de l'OMS)",
+    "Bronchodilatateurs (salbutamol, et tiotropium si obstruction), traitement de l'asthme professionnel par corticoïde inhalé",
+    "Arrêt du tabac, vaccination antigrippale et antipneumococcique",
+    "Réhabilitation respiratoire (marche, exercices), nutrition",
+    "Oxygène au long cours si SpO₂ ≤ 88 % au repos ; traitement du cœur pulmonaire (diurétique)",
+    "Pneumopathie aux métaux durs récente : arrêt de l'exposition, corticoïdes discutés en milieu spécialisé",
+    "Information sur les droits (réparation des maladies professionnelles) ; soutien social"
+   ],
+   "gravite": [
+    "Tuberculose associée (souvent grave, parfois résistante)",
+    "Insuffisance respiratoire, cœur pulmonaire chronique",
+    "Silicose aiguë après exposition massive : évolution rapide",
+    "Pneumothorax ; cancer du poumon (silice reconnue cancérogène)"
+   ],
+   "prevention": [
+    "Méthodes humides (forage et broyage à l'eau), ventilation, captage des poussières",
+    "Masques filtrants adaptés (FFP2 ou mieux) portés correctement, changés régulièrement",
+    "Interdire le travail des enfants et des femmes enceintes dans les mines ; ne pas traiter le minerai à la maison",
+    "Surveillance médicale des mineurs : radiographie et dépistage de la tuberculose réguliers, à l'embauche puis chaque année"
+   ],
+   "medicaments": [
+    "Salbutamol",
+    "Isoniazide + rifapentine (3HP / 1HP)",
+    "RHZE (rifampicine + isoniazide + pyrazinamide + éthambutol)",
+    "Oxygène",
+    "Furosémide"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Les particules fines atteignent les alvéoles ; les macrophages qui les absorbent meurent et libèrent des substances qui provoquent inflammation et fibrose (nodules). La silice altère aussi les défenses contre le bacille tuberculeux. Le cobalt et les métaux durs donnent une pneumopathie à cellules géantes et un asthme professionnel. La maladie peut continuer à progresser après la fin de l'exposition.",
+   "paraclinique": [
+    {
+     "examen": "Radiographie du thorax",
+     "resultat": "Micronodules des sommets, ganglions calcifiés en coquille d'œuf, masses de fibrose"
+    },
+    {
+     "examen": "GeneXpert sur crachats",
+     "resultat": "Indispensable : la tuberculose est fréquente et ses images se confondent avec la silicose"
+    },
+    {
+     "examen": "Spirométrie",
+     "resultat": "Obstruction (asthme, bronchite) ou restriction (fibrose)"
+    }
+   ]
+  },
+  {
+   "id": 270,
+   "nom": "Exposition au cobalt et aux métaux des mines (Katanga)",
+   "categorie": "intoxications",
+   "synonymes": "cobalt, cuivre, métaux lourds, pollution minière, creuseurs, Kolwezi, Likasi, Lubumbashi, hétérogénite, mine artisanale, malformations",
+   "resume": "Le Katanga produit plus de la moitié du cobalt mondial, en partie par des creuseurs artisanaux. Les habitants proches des mines, des usines de traitement et des zones d'extraction artisanale, et surtout les enfants, ont des taux très élevés de cobalt et d'autres métaux (cuivre, manganèse, plomb, arsenic, uranium par endroits) dans le sang et les urines. Les effets touchent les poumons, la peau, le cœur, la thyroïde et la grossesse. Il n'existe pas d'antidote : la conduite repose sur la réduction de l'exposition et le traitement des atteintes.",
+   "signes": [
+    "Vivre ou travailler près d'une mine, d'une usine de traitement, d'un site de lavage ou de tri de minerai ; enfants qui jouent ou travaillent sur les sites ; minerai stocké ou traité à la maison",
+    "Respiratoire : toux, sifflements, asthme apparu chez un travailleur exposé, essoufflement",
+    "Peau : eczéma de contact (mains, avant-bras), démangeaisons",
+    "Cœur : essoufflement, œdèmes, gros cœur (cardiomyopathie) chez des sujets fortement exposés",
+    "Thyroïde : goitre, signes d'hypothyroïdie",
+    "Sang : polyglobulie (visage rouge, céphalées) possible avec le cobalt",
+    "Enfant : retard de développement, anémie, troubles du comportement (plomb, manganèse associés)",
+    "Grossesse : antécédents de fausses couches, de malformations chez les enfants précédents"
+   ],
+   "diagnostic": [
+    "Interroger systématiquement sur le lieu de vie, le métier du patient et de ses parents, le traitement de minerai à domicile",
+    "Dosage du cobalt et des métaux dans les urines ou le sang : laboratoires spécialisés (Université de Lubumbashi, partenaires de recherche), rarement disponible en routine",
+    "Plombémie chez l'enfant exposé (voir la fiche Saturnisme)",
+    "Selon les signes : radiographie du thorax et spirométrie, NFS, TSH, ECG et échographie cardiaque, créatinine",
+    "Écarter les autres causes : tuberculose, asthme non professionnel, carence en iode"
+   ],
+   "traitement": [
+    "Réduire l'exposition : ne pas laisser les enfants sur les sites, ne pas stocker ni traiter le minerai à la maison, changer de vêtements et se laver avant de rentrer, laver les mains avant de manger, nettoyer le sol à l'eau (pas de balayage à sec), eau de boisson sûre",
+    "Pas de chélateur efficace et sans danger pour le cobalt en routine ; la chélation ne s'utilise que pour le plomb selon les seuils (voir Saturnisme)",
+    "Asthme ou pneumopathie : arrêt de l'exposition, traitement de l'asthme (corticoïde inhalé, salbutamol), voir la fiche Silicose",
+    "Eczéma : éviction du contact, émollients, dermocorticoïde",
+    "Hypothyroïdie : lévothyroxine ; cardiomyopathie : traitement de l'insuffisance cardiaque",
+    "Enfant : nutrition riche en fer et en calcium (réduit l'absorption des métaux), suivi du développement, scolarisation plutôt que travail",
+    "Femme enceinte ou qui souhaite une grossesse : éviter toute activité minière ou de traitement du minerai, vitamines (acide folique), CPN précoce ; examen attentif du nouveau-né",
+    "Signalement aux autorités sanitaires et environnementales des situations de pollution ; orientation vers les programmes de santé au travail"
+   ],
+   "gravite": [
+    "Asthme sévère, insuffisance respiratoire",
+    "Insuffisance cardiaque",
+    "Enfant très exposé avec signes neurologiques ou anémie sévère (rechercher le plomb)"
+   ],
+   "prevention": [
+    "Interdiction du travail des enfants et des femmes enceintes dans les mines",
+    "Équipements de protection (masques, gants, vêtements de travail laissés sur le site), méthodes humides",
+    "Éloigner les habitations, les écoles et les cultures des sites miniers et des rejets ; eau potable sûre",
+    "Information des familles et des creuseurs sur les risques"
+   ],
+   "medicaments": [
+    "Salbutamol",
+    "Hydrocortisone crème 1 %",
+    "Sulfate ferreux",
+    "Carbonate de calcium",
+    "Acide folique"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Les métaux entrent par les poussières inhalées et avalées (mains, sols, maisons), l'eau, les poissons et les légumes cultivés sur des sols pollués. Le cobalt irrite et sensibilise les voies respiratoires (asthme, pneumopathie des métaux durs) et la peau (eczéma), peut léser le cœur (cardiomyopathie) et freiner la thyroïde. Une étude à Lubumbashi a associé le travail minier du père et certains métaux mesurés à la naissance à un risque plus élevé de malformations visibles chez le nouveau-né.",
+   "paraclinique": [
+    {
+     "examen": "Cobalt urinaire ou sanguin",
+     "resultat": "Élevé chez les personnes exposées, surtout les enfants ; laboratoire spécialisé"
+    },
+    {
+     "examen": "Plombémie",
+     "resultat": "Rechercher une intoxication au plomb associée chez l'enfant"
+    },
+    {
+     "examen": "NFS, TSH",
+     "resultat": "Polyglobulie, hypothyroïdie possibles"
+    }
+   ]
+  },
+  {
+   "id": 271,
+   "nom": "Écrasement et syndrome de crush (éboulements, accidents de mine)",
+   "categorie": "urgences",
+   "synonymes": "écrasement, crush syndrome, ensevelissement, éboulement, accident de mine, rhabdomyolyse traumatique, syndrome de loges",
+   "resume": "Lorsqu'un membre ou le corps reste écrasé plusieurs heures (éboulement de mine, effondrement de bâtiment, accident), la libération provoque la sortie brutale dans le sang de potassium, de myoglobine et d'acide venant des muscles détruits : arrêt cardiaque par hyperkaliémie et insuffisance rénale aiguë. La perfusion abondante commencée AVANT ou pendant la désincarcération sauve des vies.",
+   "signes": [
+    "Membre écrasé pendant plus d'une heure (souvent plusieurs heures), parfois sans plaie visible",
+    "Membre gonflé, tendu, froid ou insensible, paralysie ; douleur parfois absente",
+    "Après la libération : choc, troubles du rythme ou arrêt cardiaque brutal (hyperkaliémie)",
+    "Urines rares, rouges ou couleur coca (myoglobine), puis oligurie ou anurie",
+    "Syndrome de loges : douleur intense à l'étirement des muscles, loge très tendue"
+   ],
+   "diagnostic": [
+    "Durée et étendue de l'écrasement ; recherche d'autres lésions (polytraumatisé, voir la fiche dédiée)",
+    "Bandelette urinaire : sang positif sans globules rouges au microscope = myoglobine",
+    "Potassium (et ECG : ondes T pointues), créatinine, CPK (très élevées), calcium, gaz du sang ou bicarbonates",
+    "Diurèse horaire par sonde urinaire"
+   ],
+   "traitement": [
+    "Avant ou pendant la désincarcération : voie veineuse (ou intra-osseuse) et sérum physiologique 1 à 1,5 litre par heure chez l'adulte (enfant 15 à 20 ml/kg/h) ; pas de soluté contenant du potassium (Ringer lactate à éviter au début)",
+    "Si la perfusion est impossible avant une libération après un écrasement prolongé : garrot posé juste avant de libérer le membre, en attendant la perfusion",
+    "Après la libération : poursuivre l'hydratation pour obtenir 200 à 300 ml d'urine par heure chez l'adulte, en surveillant la surcharge (crépitants, turgescence jugulaire) ; furosémide seulement si surcharge",
+    "Hyperkaliémie : gluconate de calcium, insuline + glucose, salbutamol, bicarbonate si acidose (voir la fiche Hyperkaliémie) ; dialyse si elle persiste ou en cas d'anurie",
+    "Bicarbonate de sodium dans la perfusion pour alcaliniser les urines : discuté, seulement si acidose",
+    "Syndrome de loges confirmé avec membre viable : aponévrotomie ; membre non viable : amputation (avis chirurgical) ; pas de fasciotomie systématique (risque d'infection)",
+    "Antalgie (morphine titrée, kétamine), prévention du tétanos, antibiotique si plaie ouverte (céfazoline)",
+    "Afflux de victimes : triage, organisation de la dialyse (transfert vers un centre de dialyse)"
+   ],
+   "gravite": [
+    "Écrasement de plusieurs membres ou du tronc, durée prolongée",
+    "Hyperkaliémie (troubles ECG), choc, anurie",
+    "Personne âgée, déshydratée ou ensevelie depuis longtemps"
+   ],
+   "prevention": [
+    "Sécurité dans les mines : soutènement des galeries, interdiction des puits non sécurisés, formation des secouristes",
+    "Équipes de secours formées à commencer la perfusion avant la désincarcération"
+   ],
+   "medicaments": [
+    "Chlorure de sodium 0,9 % (sérum physiologique)",
+    "Gluconate de calcium 10 %",
+    "Insuline humaine (rapide et NPH)",
+    "Glucose 10 %",
+    "Salbutamol",
+    "Bicarbonate de sodium 8,4 % / 4,2 %",
+    "Morphine",
+    "Kétamine",
+    "Céfazoline"
+   ],
+   "frequence": 1,
+   "physiopathologie": "Les muscles comprimés manquent d'oxygène et se nécrosent (rhabdomyolyse). Tant que la compression dure, leurs déchets restent sur place. À la libération, le sang revient dans le membre, de grandes quantités de liquide s'y accumulent (choc hypovolémique) et le potassium, la myoglobine et les acides passent dans la circulation. La myoglobine bouche les tubules rénaux, surtout si le patient est déshydraté et ses urines acides.",
+   "paraclinique": [
+    {
+     "examen": "Potassium et ECG",
+     "resultat": "Hyperkaliémie : ondes T amples et pointues, QRS larges"
+    },
+    {
+     "examen": "CPK",
+     "resultat": "Très élevées (souvent > 5 000 UI/l) : rhabdomyolyse"
+    },
+    {
+     "examen": "Bandelette urinaire",
+     "resultat": "Sang positif sans hématies : myoglobinurie"
+    }
+   ]
+  },
+  {
+   "id": 272,
+   "nom": "Mycétome",
+   "categorie": "peau",
+   "synonymes": "mycétome, pied de Madura, madura foot, eumycétome, actinomycétome, grains",
+   "resume": "Infection chronique de la peau et des tissus profonds, le plus souvent du pied, due à des champignons (eumycétome) ou à des bactéries (actinomycétome) entrés par une épine ou une blessure. Maladie tropicale négligée (OMS) des zones sèches, présente en RDC. Triade : tuméfaction indolore, fistules, écoulement de grains. Le traitement est long et dépend de la cause : il faut identifier les grains.",
+   "signes": [
+    "Tuméfaction ferme et indolore du pied (parfois main, jambe, dos), qui grossit lentement pendant des mois ou des années",
+    "Multiples orifices (fistules) qui écoulent du pus contenant des grains visibles à l'œil nu",
+    "Couleur des grains : noirs = presque toujours fongique ; blancs ou jaunes = fongique ou bactérien ; rouges = bactérien",
+    "Douleur tardive (surinfection, atteinte osseuse) ; déformation du pied, difficulté à marcher",
+    "Pas de fièvre ni d'altération de l'état général, sauf surinfection"
+   ],
+   "diagnostic": [
+    "Recueillir les grains (pression d'une fistule, compresse) : couleur, examen direct au microscope (filaments larges = champignon ; fins = bactérie), culture",
+    "Biopsie profonde à l'aiguille fine ou chirurgicale avec histologie si disponible",
+    "Radiographie du pied : atteinte osseuse (érosions, cavités)",
+    "Échographie : cavités contenant des grains (images brillantes)",
+    "Différentiels : tuberculose ostéo-articulaire, ostéomyélite chronique, sarcome de Kaposi, chromoblastomycose, tumeur"
+   ],
+   "traitement": [
+    "Actinomycétome (bactérien) : cotrimoxazole + amoxicilline-acide clavulanique pendant plusieurs mois (souvent 6 à 12 mois) jusqu'à guérison clinique ; formes étendues : ajouter amikacine en cures (schéma du centre spécialisé)",
+    "Eumycétome (fongique) : itraconazole 200 mg 2 fois par jour pendant au moins 6 à 12 mois ; chirurgie d'exérèse des lésions limitées, au mieux après quelques mois de traitement ; pas de chirurgie incomplète répétée",
+    "Formes très étendues avec destruction osseuse : avis chirurgical (parfois amputation)",
+    "Surinfection : antibiotique adapté ; soins locaux",
+    "Suivi mensuel : taille, fistules, tolérance (transaminases sous itraconazole ; NFS sous cotrimoxazole) ; ne pas arrêter trop tôt (rechutes)"
+   ],
+   "gravite": [
+    "Atteinte osseuse étendue, extension vers la jambe ou le tronc",
+    "Mycétome du dos ou de la tête : risque d'atteinte des organes profonds",
+    "Abandon du traitement : rechute et aggravation"
+   ],
+   "prevention": [
+    "Porter des chaussures fermées, surtout au champ et en brousse",
+    "Nettoyer et désinfecter toute blessure par épine",
+    "Consulter tôt devant une petite tuméfaction indolore du pied"
+   ],
+   "medicaments": [
+    "Cotrimoxazole (sulfaméthoxazole + triméthoprime)",
+    "Amoxicilline + acide clavulanique",
+    "Amikacine",
+    "Itraconazole"
+   ],
+   "frequence": 1,
+   "physiopathologie": "Le germe, présent dans le sol et sur les épines, est inoculé lors d'une petite blessure, souvent chez les cultivateurs et éleveurs qui marchent pieds nus. Il forme des colonies (grains) entourées d'inflammation, qui s'étendent lentement en profondeur vers les tendons et l'os, sans douleur au début. L'actinomycétome évolue plus vite et répond aux antibiotiques ; l'eumycétome évolue plus lentement et répond mal aux antifongiques, d'où la place de la chirurgie.",
+   "paraclinique": [
+    {
+     "examen": "Examen des grains",
+     "resultat": "Couleur et microscopie : champignon (filaments larges) ou bactérie (filaments fins)"
+    },
+    {
+     "examen": "Radiographie du pied",
+     "resultat": "Érosions et cavités osseuses en cas d'atteinte de l'os"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "nom": "Anguillulose (strongyloïdose) et anguillulose maligne",
+   "categorie": "paludisme",
+   "synonymes": "anguillulose, strongyloïdose, Strongyloides stercoralis, hyperinfestation, anguillulose maligne, larva currens",
+   "resume": "Parasitose intestinale due à un petit ver (Strongyloides stercoralis) qui peut se multiplier dans le corps pendant des décennies. Souvent discrète, elle devient mortelle (anguillulose maligne, hyperinfestation) chez les personnes dont l'immunité est affaiblie, en particulier sous corticoïdes, ou infectées par le HTLV-1. Traitement : ivermectine. Penser à la traiter avant toute corticothérapie chez une personne ayant vécu en zone tropicale.",
+   "signes": [
+    "Souvent aucun symptôme ; éosinophilie inexpliquée",
+    "Douleurs abdominales, diarrhée intermittente, ballonnements",
+    "Larva currens : trace rouge qui démange et se déplace vite (plusieurs cm par heure) sur les fesses, le périnée ou le tronc",
+    "Toux, sifflements lors du passage pulmonaire",
+    "Forme maligne (patient sous corticoïdes, chimiothérapie, HTLV-1, malnutrition, alcoolisme) : fièvre, diarrhée profuse, vomissements, occlusion, détresse respiratoire, hémoptysie, purpura du ventre, sepsis ou méningite à bacilles Gram négatifs"
+   ],
+   "diagnostic": [
+    "Recherche de larves dans les selles (méthode de Baermann ou coproculture sur gélose ; l'examen direct simple manque souvent le diagnostic) ; répéter les examens",
+    "Sérologie si disponible",
+    "Éosinophilie (souvent absente dans la forme maligne)",
+    "Forme maligne : larves nombreuses dans les selles, les crachats, le liquide d'aspiration gastrique ; hémocultures (germes digestifs)"
+   ],
+   "traitement": [
+    "Forme simple : ivermectine 200 µg/kg par voie orale, 1 dose par jour pendant 1 à 2 jours (répéter à 2 semaines selon le protocole) ; albendazole 400 mg 2 fois par jour pendant 7 jours si ivermectine indisponible (moins efficace)",
+    "Forme maligne : hospitalisation, ivermectine 200 µg/kg par jour jusqu'à disparition des larves dans les selles pendant 2 semaines ; réduire ou arrêter les corticoïdes si possible",
+    "Antibiotiques à large spectre couvrant les germes digestifs (par exemple ceftriaxone ; méningite : doses méningées) en cas de sepsis",
+    "Avant une corticothérapie prolongée (y compris dexaméthasone pour COVID ou méningite), une chimiothérapie ou une greffe chez une personne exposée : ivermectine en traitement présomptif",
+    "Ivermectine non recommandée chez la femme enceinte et l'enfant de moins de 15 kg en dehors d'une forme grave (avis)"
+   ],
+   "gravite": [
+    "Hyperinfestation : mortalité très élevée même traitée",
+    "Sepsis ou méningite à germes digestifs chez un patient sous corticoïdes",
+    "Patient VIH avancé, HTLV-1, greffé, sous chimiothérapie"
+   ],
+   "prevention": [
+    "Porter des chaussures ; latrines et hygiène",
+    "Traitement présomptif par ivermectine avant une corticothérapie chez les personnes exposées",
+    "Distributions de masse d'ivermectine (onchocercose) qui réduisent aussi l'anguillulose"
+   ],
+   "medicaments": [
+    "Ivermectine",
+    "Albendazole",
+    "Ceftriaxone"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Les larves du sol traversent la peau des pieds, gagnent les poumons puis l'intestin, où les femelles pondent. Particularité : certaines larves se transforment dans l'intestin et réinfectent la personne (auto-infestation), ce qui entretient l'infection toute la vie. Quand l'immunité baisse (corticoïdes surtout), ce cycle s'emballe : des millions de larves envahissent tous les organes et emportent avec elles des bactéries de l'intestin (sepsis à germes digestifs, méningite).",
+   "paraclinique": [
+    {
+     "examen": "Selles (Baermann, coproculture sur gélose)",
+     "resultat": "Larves rhabditoïdes ; l'examen direct simple est peu sensible"
+    },
+    {
+     "examen": "NFS",
+     "resultat": "Éosinophilie fréquente dans la forme chronique, souvent absente dans la forme maligne"
+    }
+   ],
+   "autresCategories": [
+    "digestif"
+   ]
+  },
+  {
+   "id": 274,
+   "nom": "Fibrose endomyocardique",
+   "categorie": "cardio",
+   "synonymes": "fibrose endomyocardique, FEM, EMF, cardiomyopathie restrictive tropicale, maladie de Davies",
+   "resume": "Cardiomyopathie restrictive propre aux régions tropicales humides d'Afrique (dont la RDC), touchant surtout enfants, adolescents et jeunes adultes pauvres. Une fibrose recouvre la pointe des ventricules et les valves auriculo-ventriculaires : les ventricules ne se remplissent plus. Tableau typique : énorme ascite contrastant avec peu d'œdèmes des jambes. L'échographie fait le diagnostic.",
+   "signes": [
+    "Atteinte droite (la plus fréquente) : ascite importante et récidivante, gros foie, veines du cou gonflées, œdèmes des jambes modérés ou absents, parfois exophtalmie et gonflement du visage",
+    "Retard de croissance, retard pubertaire, amaigrissement des bras contrastant avec le gros ventre",
+    "Atteinte gauche : essoufflement, toux, crachats sanglants (hypertension pulmonaire), souffle d'insuffisance mitrale",
+    "Palpitations : fibrillation auriculaire fréquente ; épanchement péricardique",
+    "Fatigue, essoufflement à l'effort"
+   ],
+   "diagnostic": [
+    "Échographie cardiaque (examen clé) : comblement fibreux de la pointe d'un ou des deux ventricules, oreillette(s) très dilatée(s), fuite tricuspide ou mitrale, épanchement péricardique",
+    "ECG : microvoltage, fibrillation auriculaire, troubles de la repolarisation",
+    "Radiographie : gros cœur (oreillette droite), parfois calcifications",
+    "Ascite : liquide riche en protéines (exsudat) ; écarter tuberculose péritonéale, cirrhose, schistosomose, péricardite constrictive",
+    "NFS (éosinophilie parfois), selles (parasites), test VIH"
+   ],
+   "traitement": [
+    "Pas de traitement curatif médical : traitement de l'insuffisance cardiaque",
+    "Diurétiques : furosémide et spironolactone, à doses prudentes (le cœur a besoin d'une pression de remplissage suffisante)",
+    "Ponctions d'ascite évacuatrices si gêne respiratoire ou douleur, avec prudence (rechute rapide, perte de protéines)",
+    "Fibrillation auriculaire : contrôle de la fréquence (bisoprolol, digoxine), anticoagulation (warfarine) si possible",
+    "Déparasitage (albendazole, praziquantel selon la région), correction de la malnutrition",
+    "Chirurgie cardiaque (endocardectomie, réparation ou remplacement valvulaire) dans des centres spécialisés pour certains patients",
+    "Soins palliatifs, soutien de la famille dans les formes évoluées"
+   ],
+   "gravite": [
+    "Ascite massive réfractaire, dénutrition sévère",
+    "Atteinte biventriculaire, hypertension pulmonaire",
+    "Fibrillation auriculaire, embolies, mort subite"
+   ],
+   "prevention": [
+    "Lutte contre la malnutrition et les parasitoses ; diversification de l'alimentation"
+   ],
+   "medicaments": [
+    "Furosémide",
+    "Spironolactone",
+    "Bisoprolol",
+    "Warfarine",
+    "Albendazole"
+   ],
+   "frequence": 1,
+   "physiopathologie": "Sa cause reste discutée : malnutrition, infections parasitaires répétées avec éosinophilie, aliments comme le manioc, carence en magnésium. Une inflammation de l'endocarde est suivie d'une fibrose qui comble la pointe des ventricules (le droit, le gauche ou les deux) et fixe les valves tricuspide et mitrale (fuite). Les oreillettes se dilatent énormément, la pression veineuse monte et le liquide s'accumule dans l'abdomen.",
+   "paraclinique": [
+    {
+     "examen": "Échographie cardiaque",
+     "resultat": "Comblement de la pointe ventriculaire, oreillettes géantes, fuite tricuspide ou mitrale"
+    },
+    {
+     "examen": "Analyse du liquide d'ascite",
+     "resultat": "Exsudat riche en protéines"
+    }
+   ],
+   "autresCategories": [
+    "enfant"
+   ]
+  },
+  {
+   "id": 275,
+   "nom": "Hernie inguinale étranglée",
+   "categorie": "chirurgie",
+   "synonymes": "hernie étranglée, hernie inguinale, hernie crurale, hernie ombilicale étranglée, étranglement herniaire",
+   "resume": "Hernie (de l'aine, crurale ou ombilicale) qui devient brutalement douloureuse, dure et irréductible : l'intestin ou l'épiploon est pincé et son sang ne circule plus. Urgence chirurgicale : au-delà de 6 heures, l'intestin peut se nécroser et perforer. Très fréquente en Afrique où beaucoup de hernies ne sont jamais opérées.",
+   "signes": [
+    "Hernie connue (ou non) devenue brutalement douloureuse, tendue, dure, qui ne rentre plus",
+    "Pas d'impulsion à la toux",
+    "Vomissements, arrêt des matières et des gaz, ventre gonflé : occlusion",
+    "Peau rouge, chaude, œdème, fièvre, état de choc : nécrose ou perforation",
+    "Toujours examiner les orifices herniaires (aine, crural sous le pli de l'aine, ombilic) devant une occlusion ou une douleur abdominale, surtout chez la femme âgée"
+   ],
+   "diagnostic": [
+    "Clinique : masse douloureuse, irréductible, sans impulsion à la toux",
+    "Radiographie de l'abdomen debout si disponible : niveaux hydro-aériques (occlusion)",
+    "Bilan préopératoire : Hb, groupe, ionogramme et créatinine si vomissements",
+    "Différentiels : hydrocèle, torsion du testicule (enfant, adolescent), adénopathie de l'aine, abcès, hernie simplement engouée (douloureuse mais réductible)"
+   ],
+   "traitement": [
+    "Urgence : à jeun, voie veineuse, perfusion (Ringer lactate ou sérum physiologique), sonde nasogastrique si vomissements, antalgique",
+    "Opération rapide : ouvrir le sac, examiner l'intestin ; anse viable (rose, qui saigne, péristaltisme) : réintégration ; anse nécrosée : résection-anastomose (laparotomie si besoin)",
+    "Réparation de la paroi : raphie (technique de Bassini, Shouldice) ; filet (même moustiquaire stérilisée selon les protocoles validés) en l'absence de nécrose ou de contamination",
+    "Antibioprophylaxie (céfazoline) ; antibiothérapie si résection (ceftriaxone + métronidazole)",
+    "Réduction manuelle (taxis) seulement si étranglement très récent (moins de 4 à 6 h), sans signe de souffrance, chez l'enfant surtout, puis opération programmée ; jamais en force",
+    "Enfant : la hernie de l'aine se réduit souvent sous sédation douce ; opérer ensuite dans les jours suivants",
+    "Prévention des récidives : opérer toutes les hernies de l'aine symptomatiques à froid"
+   ],
+   "gravite": [
+    "Étranglement depuis plus de 6 h, signes d'occlusion, peau inflammatoire",
+    "Choc, péritonite : nécrose ou perforation",
+    "Personne âgée, hernie crurale (s'étrangle facilement)"
+   ],
+   "prevention": [
+    "Opérer à froid toutes les hernies de l'aine (programmes de chirurgie et campagnes)",
+    "Expliquer les signes d'étranglement aux porteurs de hernie : consulter le jour même"
+   ],
+   "medicaments": [
+    "Ringer lactate",
+    "Céfazoline",
+    "Ceftriaxone",
+    "Métronidazole",
+    "Morphine",
+    "Kétamine"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Le contenu de la hernie passe par un orifice étroit de la paroi. S'il s'y bloque, les veines sont comprimées, le contenu gonfle, puis les artères sont comprimées : l'anse intestinale manque de sang et se nécrose. L'occlusion intestinale apparaît si une anse est pincée. Chez la femme, la hernie crurale, petite et méconnue, s'étrangle souvent.",
+   "paraclinique": [
+    {
+     "examen": "Radiographie de l'abdomen debout",
+     "resultat": "Niveaux hydro-aériques en cas d'occlusion"
+    },
+    {
+     "examen": "Hb, groupe, ionogramme",
+     "resultat": "Bilan avant l'opération"
+    }
+   ],
+   "autresCategories": [
+    "urgences"
+   ]
+  },
+  {
+   "id": 276,
+   "nom": "Rachitisme",
+   "categorie": "enfant",
+   "synonymes": "rachitisme, carence en vitamine D, carence en calcium, jambes arquées, chapelet costal, ostéomalacie",
+   "resume": "Défaut de minéralisation des os en croissance, dû en Afrique surtout au manque de calcium dans l'alimentation, et aussi au manque de vitamine D (enfants gardés à l'intérieur, couverts, peau foncée, allaitement prolongé sans diversification). Il déforme les os, retarde la marche et fragilise l'enfant (pneumonies). Il se traite simplement par calcium et vitamine D.",
+   "signes": [
+    "Âge : 6 mois à 3 ans le plus souvent, aussi l'adolescent",
+    "Poignets et chevilles élargis (bourrelets), chapelet costal (nodosités le long des côtes), front bombé, fontanelle qui ferme tard, dents en retard",
+    "Jambes arquées (genu varum) ou en X (genu valgum) après la marche ; retard de la marche, douleurs osseuses, fractures",
+    "Faiblesse musculaire, gros ventre, retard de croissance",
+    "Hypocalcémie : convulsions, spasmes des mains, stridor laryngé (laryngospasme) chez le nourrisson",
+    "Pneumonies répétées"
+   ],
+   "diagnostic": [
+    "Clinique : signes osseux typiques ; histoire alimentaire (lait, poissons séchés entiers, légumes verts) et exposition au soleil",
+    "Radiographie du poignet : métaphyses élargies, en coupe, aux contours flous",
+    "Biologie si disponible : phosphatases alcalines élevées, calcium et phosphore bas ou normaux, 25-OH vitamine D",
+    "Différentiels : rachitisme d'origine rénale ou héréditaire (résistant au traitement : référer), malnutrition, drépanocytose, déformations physiologiques (jambes arquées avant 2 ans sans autre signe)"
+   ],
+   "traitement": [
+    "Calcium : 500 à 1 000 mg de calcium élément par jour (carbonate de calcium), en 2 à 3 prises, pendant au moins 3 à 6 mois ; souvent suffisant dans le rachitisme par carence en calcium",
+    "Vitamine D : 2 000 UI par jour pendant 3 mois (ou dose unique de 100 000 UI chez l'enfant de plus de 3 mois, selon le protocole), toujours associée au calcium ; puis 400 UI par jour en entretien",
+    "Hypocalcémie avec convulsions : gluconate de calcium 10 % 0,5 ml/kg IV lente (sous surveillance du cœur), puis calcium oral",
+    "Alimentation : laits et produits laitiers, petits poissons séchés entiers (ndakala, mikebuka) écrasés, légumes verts, œufs ; exposition au soleil 15 à 30 min par jour bras et jambes découverts",
+    "Contrôle à 3 mois : phosphatases alcalines, radiographie ; déformations importantes persistantes après 2 ans de traitement : avis orthopédique",
+    "Pas d'amélioration après 3 mois : rechercher une cause rénale ou héréditaire (référence)"
+   ],
+   "gravite": [
+    "Convulsions ou laryngospasme par hypocalcémie",
+    "Cardiomyopathie par carence sévère en vitamine D (nourrisson)",
+    "Pneumonie grave chez un enfant rachitique"
+   ],
+   "prevention": [
+    "Allaitement maternel avec diversification adaptée dès 6 mois, aliments riches en calcium",
+    "Exposition régulière au soleil ; vitamine D chez les enfants à risque selon le protocole",
+    "Calcium pendant la grossesse (prévient aussi la pré-éclampsie)"
+   ],
+   "medicaments": [
+    "Carbonate de calcium",
+    "Vitamine D (ergocalciférol / cholécalciférol)",
+    "Gluconate de calcium 10 %"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Le calcium et le phosphore sont nécessaires pour durcir l'os des cartilages de croissance. La vitamine D, fabriquée par la peau au soleil, permet d'absorber le calcium de l'intestin. Quand le calcium alimentaire ou la vitamine D manquent, le cartilage de croissance s'épaissit sans se calcifier (poignets élargis, chapelet costal) et les os mous se déforment sous le poids. Un taux de calcium très bas peut donner des convulsions chez le nourrisson.",
+   "paraclinique": [
+    {
+     "examen": "Radiographie du poignet",
+     "resultat": "Métaphyses élargies, en cupule, aux bords flous"
+    },
+    {
+     "examen": "Phosphatases alcalines",
+     "resultat": "Élevées ; leur baisse montre l'efficacité du traitement"
+    }
+   ],
+   "autresCategories": [
+    "sang"
+   ]
+  },
+  {
+   "id": 277,
+   "nom": "Hypothermie du nouveau-né",
+   "categorie": "enfant",
+   "synonymes": "hypothermie néonatale, nouveau-né froid, peau à peau, méthode kangourou, chaîne du chaud",
+   "resume": "Température du nouveau-né inférieure à 36,5 °C. Très fréquente, même en climat chaud, surtout chez le prématuré et le petit poids. Elle aggrave l'hypoglycémie, les détresses respiratoires et les infections, et augmente la mortalité. La prévention (chaîne du chaud) et le contact peau à peau sont simples et efficaces.",
+   "signes": [
+    "Pieds et mains froids au toucher (signe précoce), puis tronc froid",
+    "Hypothermie modérée (32 à 36,4 °C) : enfant moins actif, tète mal, pleure faiblement",
+    "Hypothermie sévère (< 32 °C) : léthargie, respiration lente ou irrégulière, apnées, bradycardie, visage et extrémités rouges, sclérème (peau dure), hypoglycémie, saignements",
+    "Une hypothermie peut être le premier signe d'une infection grave (sepsis néonatal)"
+   ],
+   "diagnostic": [
+    "Mesurer la température (axillaire, 5 min) : normale 36,5 à 37,5 °C ; légère 36 à 36,4 °C ; modérée 32 à 35,9 °C ; sévère < 32 °C",
+    "Glycémie systématique",
+    "Rechercher une infection (fièvre ou hypothermie, tétées, respiration, convulsions) et la cause du refroidissement (bain précoce, enfant découvert, salle froide, transport)"
+   ],
+   "traitement": [
+    "Hypothermie légère ou modérée : contact peau à peau avec la mère (enfant nu contre la poitrine, couvert, bonnet), pièce chaude (25 à 28 °C) ; contrôler la température toutes les 15 à 30 min jusqu'à la normale",
+    "Si le peau à peau est impossible : incubateur ou table chauffante, ou enfant habillé et couvert avec un bonnet près d'une source de chaleur sûre ; éviter les bouillottes posées directement sur la peau (brûlures)",
+    "Hypothermie sévère : réchauffer en incubateur ou sous radiant (augmenter la température de 0,5 °C par heure environ), oxygène si besoin, surveillance de la respiration",
+    "Alimentation : poursuivre l'allaitement ; si l'enfant ne tète pas : lait maternel à la tasse ou par sonde ; perfusion de glucose 10 % si hypoglycémie ou incapacité de s'alimenter (voir Hypoglycémie)",
+    "Antibiotiques (ampicilline + gentamicine) si hypothermie sévère ou signes d'infection",
+    "Méthode mère kangourou en continu pour les enfants de moins de 2 kg une fois stables (et même instables selon l'OMS)"
+   ],
+   "gravite": [
+    "Température < 32 °C, apnées, bradycardie, sclérème",
+    "Hypoglycémie associée, refus de téter",
+    "Prématuré ou poids < 1 500 g, suspicion de sepsis"
+   ],
+   "prevention": [
+    "Chaîne du chaud : salle d'accouchement chaude, sécher immédiatement, peau à peau, bonnet, mise au sein précoce, retarder le premier bain d'au moins 24 h, vêtements et couvertures, transport en peau à peau",
+    "Méthode mère kangourou pour les petits poids",
+    "Apprendre aux mères à toucher les pieds du bébé : pieds froids = le réchauffer"
+   ],
+   "medicaments": [
+    "Glucose 10 %",
+    "Ampicilline",
+    "Gentamicine",
+    "Oxygène"
+   ],
+   "frequence": 3,
+   "physiopathologie": "Le nouveau-né perd vite sa chaleur : grande surface de peau pour son poids, peau mouillée à la naissance, peu de graisse. Il produit de la chaleur en brûlant une graisse spéciale (graisse brune), ce qui consomme de l'oxygène et du sucre : le froid entraîne donc hypoglycémie, acidose et détresse respiratoire. Le prématuré en a très peu.",
+   "paraclinique": [
+    {
+     "examen": "Température axillaire",
+     "resultat": "< 36,5 °C : hypothermie ; < 32 °C : sévère"
+    },
+    {
+     "examen": "Glycémie",
+     "resultat": "< 0,45 g/l (2,5 mmol/l) : hypoglycémie à corriger"
+    }
+   ]
+  },
+  {
+   "id": 278,
+   "nom": "Cannabis : usage, intoxication et troubles liés",
+   "categorie": "mentale",
+   "synonymes": "cannabis, chanvre, bangi, banghi, marijuana, joint, haschich, THC, psychose cannabique, syndrome d'hyperémèse cannabinoïde",
+   "resume": "Le cannabis (bangi) est la drogue illicite la plus consommée en RDC, souvent dès l'adolescence et parfois avec l'alcool. Il peut provoquer une intoxication aiguë (anxiété, palpitations, confusion), des épisodes psychotiques, une dépendance et des vomissements cycliques chez les gros consommateurs. Le risque est plus élevé quand la consommation commence tôt et qu'elle est quotidienne.",
+   "signes": [
+    "Intoxication aiguë : yeux rouges, bouche sèche, appétit augmenté, euphorie ou anxiété, pouls rapide, troubles de la coordination et du temps de réaction (accidents de la route)",
+    "Attaque de panique, idées de persécution, hallucinations, agitation : intoxication sévère ou épisode psychotique",
+    "Enfant qui a avalé du cannabis (biscuits, gâteaux) : somnolence, ataxie, parfois coma ou convulsions",
+    "Consommation chronique : démotivation, échec scolaire, troubles de la mémoire, toux et bronchite (fumée), dépression, anxiété",
+    "Syndrome d'hyperémèse cannabinoïde : crises répétées de vomissements avec douleurs abdominales chez un gros consommateur, soulagées par les douches chaudes",
+    "Sevrage (quelques jours après l'arrêt) : irritabilité, insomnie, perte d'appétit, anxiété"
+   ],
+   "diagnostic": [
+    "Interroger avec tact, sans jugement, en garantissant la confidentialité (adolescent : voir aussi seul)",
+    "Outil de repérage (ASSIST de l'OMS ou CAST) : fréquence, quantité, conséquences, envie irrésistible",
+    "Tests urinaires du THC si disponibles (restent positifs plusieurs jours à semaines après)",
+    "Rechercher d'autres substances (alcool, tramadol, solvants), une dépression, un risque suicidaire",
+    "Épisode psychotique : examen complet, écarter une cause médicale (paludisme grave, méningite, hypoglycémie)"
+   ],
+   "traitement": [
+    "Intoxication aiguë : environnement calme, réassurance ; anxiété intense : diazépam 5 à 10 mg oral ; agitation psychotique : halopéridol 2 à 5 mg IM (voir Agitation)",
+    "Enfant intoxiqué : surveillance hospitalière (respiration, glycémie), traitement symptomatique",
+    "Hyperémèse : réhydratation IV, arrêt du cannabis (seul traitement durable) ; douches chaudes ; halopéridol à faible dose plus efficace que les antiémétiques habituels",
+    "Usage problématique : intervention brève (motivationnelle) : informer, faire le point sur les conséquences, fixer un objectif choisi par le patient, revoir",
+    "Dépendance : entretiens motivationnels, thérapie cognitivo-comportementale si disponible, soutien familial et communautaire, activités et formation professionnelle",
+    "Psychose persistante : traitement antipsychotique (voir Psychoses chroniques) et arrêt du cannabis ; risque de rechute si la consommation reprend",
+    "Traiter la dépression ou l'anxiété associées"
+   ],
+   "gravite": [
+    "Épisode psychotique, idées suicidaires, violence",
+    "Jeune enfant ayant avalé du cannabis",
+    "Associations avec l'alcool, le tramadol ou d'autres produits ; conduite d'un véhicule"
+   ],
+   "prevention": [
+    "Information des jeunes à l'école et dans la communauté, implication des familles",
+    "Repérage précoce dans les consultations des adolescents",
+    "Garder tout produit hors de portée des enfants"
+   ],
+   "medicaments": [
+    "Diazépam",
+    "Halopéridol",
+    "Chlorure de sodium 0,9 % (sérum physiologique)"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Le THC agit sur les récepteurs cannabinoïdes du cerveau qui règlent l'humeur, la mémoire, la coordination et le plaisir. Une consommation précoce et régulière, pendant que le cerveau se développe, augmente le risque de troubles de la mémoire et de l'attention, de dépression et de psychose (surtout en cas de vulnérabilité familiale). Les produits actuels sont souvent plus concentrés en THC. Une utilisation chronique importante peut dérégler les centres du vomissement.",
+   "paraclinique": [
+    {
+     "examen": "Test urinaire du THC",
+     "resultat": "Positif plusieurs jours (usage occasionnel) à plusieurs semaines (usage quotidien) après la dernière prise"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "nom": "Mésusage du tramadol",
+   "categorie": "mentale",
+   "synonymes": "tramadol, tramol, abus de tramadol, dépendance au tramadol, surdosage tramadol, convulsions tramadol, opioïde",
+   "resume": "Le tramadol, antalgique vendu sans contrôle dans de nombreuses pharmacies et sur les marchés d'Afrique centrale et de l'Ouest, souvent en comprimés fortement dosés (100 à 250 mg) de contrefaçon, est détourné par des jeunes, des travailleurs (mineurs, conducteurs) pour supporter la fatigue ou la douleur, ou pour ses effets euphorisants. Il cause dépendance, convulsions, syndrome sérotoninergique et surdosages mortels.",
+   "signes": [
+    "Usage détourné : prises répétées sans prescription, augmentation des doses, achat de comprimés fortement dosés, mélange avec alcool, cannabis, boissons énergisantes",
+    "Surdosage : somnolence, myosis, respiration lente, coma ; convulsions (fréquentes, même sans coma) ; vomissements",
+    "Syndrome sérotoninergique : agitation, fièvre, sueurs, tremblements, myoclonies, réflexes vifs, diarrhée",
+    "Sevrage : agitation, anxiété, douleurs, diarrhée, sueurs, frissons, insomnie, envie intense ; parfois hallucinations",
+    "Conséquences : accidents, troubles sexuels, problèmes au travail ou à l'école, dépenses, actes dangereux"
+   ],
+   "diagnostic": [
+    "Histoire de consommation (dose, fréquence, durée, autres produits), outil de repérage ASSIST",
+    "Surdosage : FR, SpO₂, glycémie, recherche de convulsions et d'autres produits (alcool, benzodiazépines)",
+    "Rechercher une dépression, un risque suicidaire, un VIH ou une hépatite si injections"
+   ],
+   "traitement": [
+    "Surdosage avec dépression respiratoire : libération des voies aériennes, ventilation au ballon, naloxone (voir Surdosage en opioïdes) ; la naloxone peut ne pas arrêter les convulsions",
+    "Convulsions : diazépam ; surveillance d'au moins 12 à 24 h (comprimés à libération prolongée)",
+    "Syndrome sérotoninergique : arrêt des produits, refroidissement, benzodiazépines, hospitalisation",
+    "Sevrage et dépendance : diminution progressive des doses sous suivi (quelques semaines), traitement des symptômes (paracétamol, lopéramide, clonidine si disponible), soutien psychologique ; dépendance sévère : traitement par agonistes opioïdes selon le programme national (voir Dépendance aux opioïdes)",
+    "Intervention brève motivationnelle, implication de la famille, prise en charge des causes (douleur chronique, travail pénible, dépression)",
+    "Prescrire le tramadol prudemment : petites quantités, durée courte, pas chez l'épileptique, pas avec les antidépresseurs sérotoninergiques"
+   ],
+   "gravite": [
+    "Coma, respiration lente, convulsions répétées",
+    "Association avec alcool, benzodiazépines ou autres opioïdes",
+    "Syndrome sérotoninergique avec fièvre élevée"
+   ],
+   "prevention": [
+    "Vente sur ordonnance seulement, lutte contre les comprimés fortement dosés de contrefaçon",
+    "Information des jeunes et des travailleurs (mines, transport)",
+    "Prescription prudente et éducation des patients"
+   ],
+   "medicaments": [
+    "Naloxone",
+    "Diazépam",
+    "Paracétamol",
+    "Lopéramide",
+    "Tramadol"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Le tramadol agit de deux façons : comme un opioïde faible (par un métabolite actif) et en augmentant la sérotonine et la noradrénaline. À forte dose, il abaisse le seuil de convulsion, déprime la respiration (effet opioïde), et, associé à d'autres médicaments sérotoninergiques (antidépresseurs), peut provoquer un syndrome sérotoninergique. L'usage régulier entraîne tolérance et dépendance avec un sevrage pénible.",
+   "paraclinique": [
+    {
+     "examen": "Glycémie, SpO₂",
+     "resultat": "À contrôler chez tout patient somnolent ou qui convulse"
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "nom": "Intoxication par les plantes et remèdes traditionnels",
+   "categorie": "intoxications",
+   "synonymes": "médecine traditionnelle, tradipraticien, remède traditionnel, décoction, lavement traditionnel, plante toxique, datura, ricin, kaolin, intoxication par les plantes, nganga",
+   "resume": "Le recours aux tradipraticiens et aux remèdes à base de plantes est très répandu en RDC. La plupart des préparations sont bien tolérées, mais certaines provoquent des intoxications graves : atteinte du foie ou du rein, convulsions, troubles du rythme cardiaque, coma, lésions du tube digestif après lavements, retards de soins. Les enfants sont les plus touchés. Il faut interroger systématiquement, sans juger, sur ce qui a été pris.",
+   "signes": [
+    "Délai variable après la prise : quelques minutes à plusieurs jours",
+    "Syndrome anticholinergique (datura) : peau chaude et sèche, rouge, pupilles dilatées, pouls rapide, agitation, hallucinations, rétention urinaire",
+    "Troubles digestifs : vomissements, diarrhée sanglante, douleurs ; rectite ou perforation après lavement traditionnel",
+    "Foie : ictère, gros foie douloureux, ascite, saignements",
+    "Rein : urines rares, œdèmes",
+    "Cœur : pouls très lent ou irrégulier, malaise",
+    "Système nerveux : convulsions, coma, troubles du comportement",
+    "Grossesse : décoctions ocytociques pour accélérer le travail : contractions violentes, rupture utérine, souffrance fœtale"
+   ],
+   "diagnostic": [
+    "Demander : nom local et aspect du produit, partie de la plante, préparation, voie (orale, lavement, inhalation, scarification), quantité, nombre de personnes ayant pris le même produit ; faire apporter un échantillon",
+    "Examen complet, glycémie, température, pupilles, ECG si troubles du pouls",
+    "Créatinine, urée, transaminases, bilirubine, TP, NFS, ionogramme (potassium)",
+    "Ne pas oublier la maladie initiale pour laquelle le remède a été pris (paludisme, méningite, diarrhée…)",
+    "Centre antipoison si disponible ; déclarer les intoxications collectives"
+   ],
+   "traitement": [
+    "Mesures générales des intoxications (voir Intoxications : conduite générale) : libération des voies aériennes, oxygène, voie veineuse, glycémie",
+    "Charbon activé 1 g/kg dans l'heure suivant une prise orale, si le patient est conscient et protège ses voies aériennes",
+    "Syndrome anticholinergique : calme, benzodiazépines (diazépam) pour l'agitation et les convulsions, refroidissement, sonde urinaire si rétention",
+    "Troubles du rythme : surveillance ECG, atropine si bradycardie, correction du potassium",
+    "Insuffisance rénale ou hépatique : traitement symptomatique, avis spécialisé, dialyse si indiquée ; éviter les médicaments toxiques pour le foie et le rein",
+    "Lésions après lavement : avis chirurgical (perforation)",
+    "Traiter la maladie initiale ; dialoguer avec la famille et, si possible, avec le tradipraticien, sans mépris, pour éviter les retards de soins"
+   ],
+   "gravite": [
+    "Coma, convulsions, troubles du rythme",
+    "Insuffisance hépatique ou rénale aiguë",
+    "Enfant, femme enceinte (décoctions pendant le travail), intoxication de plusieurs personnes"
+   ],
+   "prevention": [
+    "Informer les familles sur les dangers des décoctions chez l'enfant, des lavements et des produits pendant le travail",
+    "Collaboration avec les associations de tradipraticiens (orientation précoce des cas graves)",
+    "Conserver les produits hors de portée des enfants"
+   ],
+   "medicaments": [
+    "Charbon activé",
+    "Diazépam",
+    "Atropine",
+    "Glucose 10 %",
+    "Oxygène"
+   ],
+   "frequence": 2,
+   "physiopathologie": "Les plantes contiennent de nombreux principes actifs dont la dose varie selon la partie utilisée, la saison et la préparation. Exemples de mécanismes : alcaloïdes anticholinergiques (datura : agitation, mydriase, fièvre, rétention urinaire), glycosides cardiotoniques (troubles du rythme comme la digoxine), substances irritantes (lavements, scarifications : brûlures, perforations), toxines du foie (alcaloïdes pyrrolizidiniques : maladie veino-occlusive), toxines rénales (insuffisance rénale aiguë), produits ajoutés (corticoïdes, métaux comme le plomb ou le mercure dans certaines poudres).",
+   "paraclinique": [
+    {
+     "examen": "Créatinine, transaminases, TP",
+     "resultat": "Atteinte rénale ou hépatique, parfois retardée de plusieurs jours"
+    },
+    {
+     "examen": "ECG et potassium",
+     "resultat": "Troubles du rythme (glycosides cardiotoniques)"
+    }
    ]
   }
  ],

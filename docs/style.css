@@ -185,3 +185,7 @@ body.plein-ecran main > p:first-child { max-width: 1200px; margin-left: auto; ma
   .entete, .menu, .col-liste, .outils-fiche, .sommaire, .bloc-note { display: none !important; }
   .deux { display: block; } main { padding: 0; } .fiche { box-shadow: none; border: 0; zoom: 1; }
 }
+
+.bandeau-surv { display:block; margin:10px 0; padding:10px 12px; border-radius:10px; background:#E6510016; border-left:4px solid #E65100; color:inherit; text-decoration:none; }
+.bandeau-surv u { color:#E65100; }
+@media print { .bandeau-surv { border:1px solid #E65100; } }
