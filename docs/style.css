@@ -189,3 +189,11 @@ body.plein-ecran main > p:first-child { max-width: 1200px; margin-left: auto; ma
 .bandeau-surv { display:block; margin:10px 0; padding:10px 12px; border-radius:10px; background:#E6510016; border-left:4px solid #E65100; color:inherit; text-decoration:none; }
 .bandeau-surv u { color:#E65100; }
 @media print { .bandeau-surv { border:1px solid #E65100; } }
+
+.parto-svg { width:100%; height:auto; display:block; margin:6px 0; background:var(--surface); border-radius:8px; }
+.parto-table { overflow-x:auto; }
+.parto-table table { border-collapse:collapse; width:100%; font-size:13px; }
+.parto-table th, .parto-table td { border:1px solid var(--bord); padding:4px 6px; text-align:center; vertical-align:top; }
+.parto-alertes { display:flex; flex-direction:column; gap:6px; margin:10px 0; }
+.parto-al { border-left:4px solid; padding:8px 10px; border-radius:8px; background:var(--surface2); font-weight:600; }
+@media print { .parto .no-imp { display:none !important; } .parto-svg { background:#fff; } }

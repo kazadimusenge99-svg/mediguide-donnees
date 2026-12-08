@@ -1,5 +1,5 @@
 {
- "version": 110,
+ "version": 111,
  "dateMiseAJour": "2026-12-08",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
@@ -48533,6 +48533,191 @@
    "groupe": "Nouveau-né"
   },
   {
+   "id": "partogramme-rdc",
+   "groupe": "Grossesse et accouchement",
+   "titre": "Partogramme national (RDC) : mode d'emploi",
+   "pictogramme": "grossesse",
+   "couleur": "#AD1457",
+   "intro": "Le partogramme du Ministère de la Santé publique de la RDC suit le travail de l'admission jusqu'au post-partum, sur 6 pages : admission, examen clinique, phase de latence, phase active, accouchement et nouveau-né, post-partum. La phase active y commence à 4 cm. Sur le web, l'outil « Partogramme » (menu Calculs) trace la courbe et signale les anomalies.",
+   "pathologies": [
+    264,
+    265,
+    35,
+    266
+   ],
+   "blocs": [
+    {
+     "type": "tableau",
+     "titre": "Les sections de la fiche",
+     "colonnes": [
+      "Section",
+      "Contenu"
+     ],
+     "lignes": [
+      [
+       "Admission et examen clinique",
+       "Identité, antécédents, CPN, examen général et obstétrical, toucher vaginal, bilan (VIH, syphilis, Hb, groupe)"
+      ],
+      [
+       "Phase de latence (col < 4 cm)",
+       "Tableau de 0 à 12 h : saignement vaginal (0 à +++), contractions en 10 min et leur durée, BCF, température, pouls, TA, diurèse, dilatation ; temps depuis la rupture des membranes et depuis le début du travail ; affections et traitements"
+      ],
+      [
+       "Phase active (col ≥ 4 cm)",
+       "Graphique de la dilatation de 4 à 10 cm sur 14 heures, avec zones verte, jaune et rouge ; courbe des BCF ; engagement, contractions, membranes et liquide, pertes de sang, température, pouls, TA, diurèse, ocytocine (UI/ml et gouttes/min), médicaments et perfusions"
+      ],
+      [
+       "Accouchement et nouveau-né",
+       "Mode d'accouchement (normal, gémellaire, déchirure, épisiotomie, ventouse, forceps, symphyséotomie, césarienne et indication) ; délivrance (ocytocine 10 UI IM, traction contrôlée du cordon, placenta et membranes complets) ; saignement physiologique ≤ 500 ml, pathologique au-delà ; nouveau-né : poids, taille, périmètre crânien, malformations, Apgar à 1, 5 et 10 min, réanimation, vitamine K1, soins du cordon, mise au sein dans l'heure, ARV si besoin"
+      ],
+      [
+       "Post-partum",
+       "Mère : TA, pouls, température, respiration, conscience, saignement, globe de sécurité, vessie, allaitement, état psychologique ; nouveau-né : respiration, coloration, température, signes de danger ; sortie et rendez-vous de consultation postnatale"
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Rythme de surveillance en phase active",
+     "colonnes": [
+      "Paramètre",
+      "Fréquence",
+      "Normal"
+     ],
+     "lignes": [
+      [
+       "Bruits du cœur fœtal",
+       "Toutes les 30 min (après une contraction)",
+       "110 à 160/min"
+      ],
+      [
+       "Contractions (nombre en 10 min, durée)",
+       "Toutes les 30 min",
+       "3 à 5 contractions de 40 s et plus en fin de travail"
+      ],
+      [
+       "Pouls maternel",
+       "Toutes les 30 min",
+       "< 100/min"
+      ],
+      [
+       "Dilatation, engagement, liquide",
+       "Toucher vaginal toutes les 4 h (plus tôt si besoin)",
+       "Progression d'au moins 1 cm/h en moyenne"
+      ],
+      [
+       "TA",
+       "Toutes les 4 h",
+       "< 140/90"
+      ],
+      [
+       "Température",
+       "Toutes les 2 à 4 h",
+       "< 38 °C"
+      ],
+      [
+       "Diurèse",
+       "À chaque miction",
+       "Pas de cétonurie ni de protéinurie"
+      ]
+     ],
+     "note": "Fréquences habituelles du partogramme de l'OMS ; la fiche nationale ne les précise pas pour la phase active."
+    },
+    {
+     "type": "tableau",
+     "titre": "Lire les zones de la phase active",
+     "colonnes": [
+      "Zone",
+      "Signification",
+      "Conduite"
+     ],
+     "lignes": [
+      [
+       "Verte",
+       "La courbe reste à gauche de la ligne d'alerte (1 cm par heure à partir du 1er toucher à 4 cm ou plus)",
+       "Travail normal : poursuivre la surveillance"
+      ],
+      [
+       "Jaune",
+       "La courbe passe entre la ligne d'alerte et la ligne d'action (4 h plus à droite)",
+       "Travail ralenti : vider la vessie, hydrater, changer de position, rechercher une disproportion ou une présentation anormale ; au centre de santé : référer sans attendre"
+      ],
+      [
+       "Rouge",
+       "La courbe franchit la ligne d'action",
+       "Décision médicale immédiate à l'hôpital : ocytocine seulement sans obstacle ni utérus cicatriciel, sinon césarienne"
+      ]
+     ],
+     "note": "Interprétation selon la règle du partogramme de l'OMS ; la fiche nationale montre les 3 zones sans les définir. Se conformer aux consignes locales."
+    },
+    {
+     "type": "tableau",
+     "titre": "Codes à utiliser",
+     "colonnes": [
+      "Élément",
+      "Codes"
+     ],
+     "lignes": [
+      [
+       "Engagement de la tête",
+       "M : mobile ; A : amorcé ; F : fixé ; E : engagé ; D : descendu, au dégagement"
+      ],
+      [
+       "Membranes et liquide",
+       "I : intactes ; C : rompues, liquide clair ; M : méconial ; S : teinté de sang ; A : absent"
+      ],
+      [
+       "Saignement",
+       "0, +, ++, +++"
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "titre": "Surveillance après l'accouchement",
+     "colonnes": [
+      "Moment",
+      "Fréquence"
+     ],
+     "lignes": [
+      [
+       "1re et 2e heure",
+       "Toutes les 15 min"
+      ],
+      [
+       "3e heure",
+       "Toutes les 30 min"
+      ],
+      [
+       "4e, 5e et 6e heure",
+       "Toutes les heures"
+      ],
+      [
+       "J1, J2, J3",
+       "Au moins une fois par jour, puis consultations postnatales"
+      ]
+     ]
+    },
+    {
+     "type": "liste",
+     "titre": "Signes de danger du nouveau-né à rechercher",
+     "elements": [
+      "Tète mal ou ne tète plus, léthargie",
+      "Respiration difficile ou rapide",
+      "Fièvre ou hypothermie",
+      "Convulsions",
+      "Ventre ballonné, vomissements répétés",
+      "Ombilic rouge, gonflé ou purulent"
+     ]
+    },
+    {
+     "type": "texte",
+     "titre": "Source",
+     "texte": "Partogramme utilisé en RDC (fiche du Ministère de la Santé publique), présentation du Dr Bishweka Koroni Blaise-Pascal : https://www.slideshare.net/slideshow/partogramme-utilise-en-rdc-by-dr-bishweka-k-blaise-pdf/283028209 ; règles d'interprétation : OMS, partogramme modifié."
+    }
+   ]
+  },
+  {
    "id": "surv-notifier",
    "groupe": "Surveillance des épidémies",
    "titre": "Notifier un cas : qui, quand, comment",
@@ -71925,9 +72110,9 @@
    ],
    "diagnostic": [
     "À l'admission : histoire (parité, cicatrice utérine, terme), carnet de CPN (VIH, syphilis, Hb, groupe Rhésus), PA, pouls, température, hauteur utérine, présentation, bruits du cœur fœtal (110 à 160/min), toucher vaginal (dilatation, présentation, poche des eaux)",
-    "Ouvrir le partogramme ou le guide de soins du travail de l'OMS (LCG) dès la phase active (5 cm)",
+    "En RDC : remplir le partogramme national dès l'admission (phase de latence < 4 cm sur 12 h, puis phase active à partir de 4 cm avec zones verte, jaune et rouge ; voir Repères cliniques › Partogramme national et l'outil Partogramme) ; le guide de soins du travail de l'OMS (LCG, phase active à 5 cm) est une alternative là où il est adopté",
     "Phase active : bruits du cœur fœtal toutes les 30 min (après une contraction), contractions (nombre en 10 min et durée) toutes les 30 min, pouls toutes les 30 min, PA et température toutes les 4 h, toucher vaginal toutes les 4 h, urines",
-    "Durées d'alerte du guide de soins du travail : la dilatation ne progresse pas de 5 à 6 cm en 6 h, de 6 à 7 cm en 5 h, de 7 à 8 cm en 3 h, de 8 à 9 cm en 2 h 30, de 9 à 10 cm en 2 h : rechercher la cause et agir",
+    "Partogramme national : ligne d'alerte à 1 cm par heure à partir du 1er toucher de la phase active, ligne d'action 4 h plus loin ; zone jaune : rechercher la cause et référer depuis le centre de santé ; zone rouge : décision médicale immédiate. Avec le guide de soins du travail de l'OMS, les durées d'alerte sont : de 5 à 6 cm en 6 h, de 6 à 7 cm en 5 h, de 7 à 8 cm en 3 h, de 8 à 9 cm en 2 h 30, de 9 à 10 cm en 2 h",
     "2e phase : bruits du cœur fœtal toutes les 5 min ; durée maximale environ 3 h chez la primipare, 2 h chez la multipare",
     "Test VIH et syphilis si non faits ; Hb ; glycémie si besoin"
    ],

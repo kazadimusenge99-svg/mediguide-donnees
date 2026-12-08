@@ -983,5 +983,21 @@
   ],
   "source": "GINA 2026 : https://www.guidelinecentral.com/insights/may-2026-gina-asthma-guideline-spotlight/ ; https://thelimbic.com/?p=20607988",
   "motif": "GINA 2026 : technique d'inhalation et sécurité du salbutamol."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 264,
+  "champ": "diagnostic",
+  "valeur": [
+   "À l'admission : histoire (parité, cicatrice utérine, terme), carnet de CPN (VIH, syphilis, Hb, groupe Rhésus), PA, pouls, température, hauteur utérine, présentation, bruits du cœur fœtal (110 à 160/min), toucher vaginal (dilatation, présentation, poche des eaux)",
+   "En RDC : remplir le partogramme national dès l'admission (phase de latence < 4 cm sur 12 h, puis phase active à partir de 4 cm avec zones verte, jaune et rouge ; voir Repères cliniques › Partogramme national et l'outil Partogramme) ; le guide de soins du travail de l'OMS (LCG, phase active à 5 cm) est une alternative là où il est adopté",
+   "Phase active : bruits du cœur fœtal toutes les 30 min (après une contraction), contractions (nombre en 10 min et durée) toutes les 30 min, pouls toutes les 30 min, PA et température toutes les 4 h, toucher vaginal toutes les 4 h, urines",
+   "Partogramme national : ligne d'alerte à 1 cm par heure à partir du 1er toucher de la phase active, ligne d'action 4 h plus loin ; zone jaune : rechercher la cause et référer depuis le centre de santé ; zone rouge : décision médicale immédiate. Avec le guide de soins du travail de l'OMS, les durées d'alerte sont : de 5 à 6 cm en 6 h, de 6 à 7 cm en 5 h, de 7 à 8 cm en 3 h, de 8 à 9 cm en 2 h 30, de 9 à 10 cm en 2 h",
+   "2e phase : bruits du cœur fœtal toutes les 5 min ; durée maximale environ 3 h chez la primipare, 2 h chez la multipare",
+   "Test VIH et syphilis si non faits ; Hb ; glycémie si besoin"
+  ],
+  "source": "Partogramme utilisé en RDC (Ministère de la Santé publique), présentation du Dr Bishweka K. B.-P. : https://www.slideshare.net/slideshow/partogramme-utilise-en-rdc-by-dr-bishweka-k-blaise-pdf/283028209",
+  "motif": "Alignement sur la fiche de partogramme nationale utilisée en RDC (phase active à 4 cm)."
  }
 ]

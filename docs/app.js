@@ -245,7 +245,7 @@ function router() {
   const r = decodeURIComponent(a), r2 = decodeURIComponent(b);
   const vues = { accueil, recherche, sujet, medicaments, med: medicaments, pathologies, patho: pathologies, symptomes, sympt: symptomes,
     urgences: (r) => { catPatho = "urgences"; filtrePatho = ""; pathologies("pathologies"); },
-    dispensaire, disp: dispensaire, reperes, rep: reperes, semiologie, sem: semiologie, materiel, mat: materiel, examens, exam: examens, croissance, quiz, protocoles, proto: protocoles, scores, score: scores, cas, apropos, interactions, patient };
+    dispensaire, disp: dispensaire, reperes, rep: reperes, semiologie, sem: semiologie, materiel, mat: materiel, examens, exam: examens, croissance, partogramme, quiz, protocoles, proto: protocoles, scores, score: scores, cas, apropos, interactions, patient };
   (vues[route] || accueil)(route, r, r2);
   if (route !== "recherche") window.scrollTo(0, 0);
 }
@@ -285,6 +285,7 @@ function accueil() {
     ["#/examens", "🧪", "Examens paracliniques", "Quoi demander, quoi attendre"],
     ["#/semiologie", "🔎", "Sémiologie", `${(D.semiologie || []).length} chapitres`],
     ["#/croissance", "📈", "Courbes de croissance", "OMS et Fenton"],
+    ["#/partogramme", "🤰", "Partogramme", "Suivi du travail (modèle RDC)"],
     ["#/quiz", "❓", "Quiz et cas cliniques", "Formation"],
   ];
   contenu.innerHTML = `
@@ -320,6 +321,7 @@ const OUTILS_RECH = [
   ["#/interactions", "⚠️", "Interactions médicamenteuses", "Outil", "interactions association contre-indication grossesse"],
   ["#/patient", "🧑", "Patient en cours", "Poids, âge, sexe, grossesse, valeurs normales", "patient poids age sexe enceinte normes normales valeurs frequence"],
   ["#/croissance", "📈", "Courbes de croissance", "Outil", "croissance z-score poids taille malnutrition fenton"],
+  ["#/partogramme", "🤰", "Partogramme", "Outil", "partogramme travail accouchement dilatation col ligne alerte action bcf contractions maternite"],
   ["#/protocoles", "🚨", "Protocoles d'urgence", "Outil", "protocoles urgence reanimation"],
   ["#/scores", "🧮", "Scores médicaux", "Outil", "scores echelles"],
   ["#/dispensaire", "🧭", "Que faire devant…", "Outil", "conduite pratique dispensaire"],
@@ -1059,6 +1061,131 @@ async function croissance() {
   };
   contenu.querySelectorAll("input[id^=c_]").forEach((i) => i.addEventListener("input", calc));
   calc();
+}
+
+// ---------------------------------------------------------------------------
+// Partogramme (modèle de la fiche nationale RDC : phase active à partir de 4 cm, zones verte, jaune et rouge)
+// ---------------------------------------------------------------------------
+const PARTO_CLE = "partogramme";
+const partoEtat = () => sto.get(PARTO_CLE, { nom: "", debut: "", obs: [] });
+const minutes = (h) => { const m = /^(\d{1,2})[:hH.](\d{2})$/.exec(String(h || "").trim()); return m ? +m[1] * 60 + +m[2] : null; };
+function partoHeures(e, o) { // heures écoulées depuis le début de la phase active (passage de minuit géré)
+  const d = minutes(e.debut), t = minutes(o.heure); if (d == null || t == null) return null;
+  return ((t - d + 1440) % 1440) / 60;
+}
+function partoZone(e, x, dil) {
+  const prem = e.obs.map((o) => ({ x: partoHeures(e, o), d: nombre(o.dil) })).filter((o) => o.x != null && o.d != null).sort((a, b) => a.x - b.x)[0];
+  if (!prem || x == null || dil == null) return null;
+  const d0 = Math.min(Math.max(prem.d, 4), 10), t = x - prem.x;
+  return dil >= 10 || dil >= d0 + t ? "verte" : dil >= d0 + t - 4 ? "jaune" : "rouge";
+}
+function partoGraphe(e) {
+  const W = 640, H = 300, g = 46, dr = 12, haut = 14, bas = 40, X = (h) => g + (h / 14) * (W - g - dr), Y = (c) => haut + ((10 - c) / 6) * (H - haut - bas);
+  const obs = e.obs.map((o) => ({ ...o, x: partoHeures(e, o), d: nombre(o.dil) })).filter((o) => o.x != null && o.d != null).sort((a, b) => a.x - b.x);
+  const d0 = obs.length ? Math.min(Math.max(obs[0].d, 4), 10) : 4, x0 = obs.length ? obs[0].x : 0;
+  const A = (c) => x0 + (c - d0), B = (c) => x0 + 4 + (c - d0); // heure sur la ligne d'alerte et sur la ligne d'action pour une dilatation c
+  const P = (pts, c) => `<polygon points="${pts.map(([h, c2]) => `${X(h)},${Y(c2)}`).join(" ")}" fill="${c}"/>`;
+  const zones = P([[0, 4], [0, 10], [A(10), 10], [A(d0), d0], [A(d0), 4]], "#2E7D3226")
+    + P([[A(d0), 4], [A(d0), d0], [A(10), 10], [B(10), 10], [B(d0), d0], [B(d0), 4]], "#F9A82538")
+    + P([[B(d0), 4], [B(d0), d0], [B(10), 10], [30, 10], [30, 4]], "#C628282E");
+  let grille = "";
+  for (let h = 0; h <= 14; h++) grille += `<line x1="${X(h)}" y1="${Y(10)}" x2="${X(h)}" y2="${Y(4)}" stroke="var(--bord)"/><text x="${X(h)}" y="${Y(4) + 16}" font-size="11" text-anchor="middle" fill="var(--texte2)">${h}</text>`;
+  for (let c = 4; c <= 10; c++) grille += `<line x1="${X(0)}" y1="${Y(c)}" x2="${X(14)}" y2="${Y(c)}" stroke="var(--bord)"/><text x="${g - 8}" y="${Y(c) + 4}" font-size="11" text-anchor="end" fill="var(--texte2)">${c}</text>`;
+  const L = (f, c, t) => `<line x1="${X(f(d0))}" y1="${Y(d0)}" x2="${X(f(10))}" y2="${Y(10)}" stroke="${c}" stroke-width="2.5"/>${f(10) <= 14 ? `<text x="${X(f(10)) + 4}" y="${Y(10) + 12}" font-size="11" fill="${c}" font-weight="700">${t}</text>` : ""}`;
+  const coul = { verte: "#2E7D32", jaune: "#F9A825", rouge: "#C62828" };
+  const pts = obs.map((o) => `<circle cx="${X(o.x)}" cy="${Y(Math.min(o.d, 10))}" r="5" fill="${coul[partoZone(e, o.x, o.d)] || "var(--primaire)"}" stroke="#fff" stroke-width="1.5"/>`).join("");
+  const trace = obs.length > 1 ? `<polyline points="${obs.map((o) => `${X(o.x)},${Y(Math.min(o.d, 10))}`).join(" ")}" fill="none" stroke="var(--texte)" stroke-width="1.5"/>` : "";
+  const id = "cp" + Math.random().toString(36).slice(2, 7);
+  return `<svg viewBox="0 0 ${W} ${H}" class="parto-svg" role="img" aria-label="Courbe de dilatation">
+    <defs><clipPath id="${id}"><rect x="${X(0)}" y="${Y(10)}" width="${X(14) - X(0)}" height="${Y(4) - Y(10)}"/></clipPath></defs>
+    <g clip-path="url(#${id})">${zones}${L(A, "#F57F17", "Alerte")}${L(B, "#C62828", "Action")}</g>${grille}${trace}${pts}
+    <text x="${(W + g) / 2}" y="${H - 6}" font-size="12" text-anchor="middle" fill="var(--texte2)">Heures depuis le début de la phase active</text>
+    <text x="12" y="${(H - bas + haut) / 2}" font-size="12" text-anchor="middle" fill="var(--texte2)" transform="rotate(-90 12 ${(H - bas + haut) / 2})">Dilatation (cm)</text></svg>`;
+}
+function partoBcf(e) {
+  const W = 640, H = 150, g = 46, dr = 12, haut = 10, bas = 22, X = (h) => g + (Math.min(h, 14) / 14) * (W - g - dr), Y = (b) => haut + ((180 - Math.max(80, Math.min(b, 200))) / 100) * (H - haut - bas);
+  const obs = e.obs.map((o) => ({ x: partoHeures(e, o), b: nombre(o.bcf) })).filter((o) => o.x != null && o.b != null).sort((a, b) => a.x - b.x);
+  let grille = `<rect x="${X(0)}" y="${Y(160)}" width="${X(14) - X(0)}" height="${Y(110) - Y(160)}" fill="#2E7D3218"/>`;
+  for (const b of [100, 110, 140, 160, 180]) grille += `<line x1="${X(0)}" y1="${Y(b)}" x2="${X(14)}" y2="${Y(b)}" stroke="var(--bord)" stroke-width="${b === 110 || b === 160 ? 1.6 : 1}"/><text x="${g - 8}" y="${Y(b) + 4}" font-size="11" text-anchor="end" fill="var(--texte2)">${b}</text>`;
+  for (let h = 0; h <= 14; h++) grille += `<line x1="${X(h)}" y1="${Y(180)}" x2="${X(h)}" y2="${Y(80)}" stroke="var(--bord)" stroke-width=".6"/>`;
+  return `<svg viewBox="0 0 ${W} ${H}" class="parto-svg" role="img" aria-label="Bruits du cœur fœtal">${grille}
+    ${obs.length > 1 ? `<polyline points="${obs.map((o) => `${X(o.x)},${Y(o.b)}`).join(" ")}" fill="none" stroke="var(--texte)" stroke-width="1.5"/>` : ""}
+    ${obs.map((o) => `<circle cx="${X(o.x)}" cy="${Y(o.b)}" r="4" fill="${o.b < 110 || o.b > 160 ? "#C62828" : "#2E7D32"}"/>`).join("")}
+    <text x="${g}" y="${H - 4}" font-size="11" fill="var(--texte2)">BCF (battements/min) — zone verte : 110 à 160</text></svg>`;
+}
+function partoAlertes(e) {
+  const al = [], obs = e.obs.map((o) => ({ ...o, x: partoHeures(e, o) })).sort((a, b) => (a.x ?? 0) - (b.x ?? 0));
+  const der = [...obs].reverse().find((o) => nombre(o.dil) != null);
+  if (der) {
+    const z = partoZone(e, der.x, nombre(der.dil));
+    if (z === "verte") al.push(["ok", "Zone verte : la dilatation progresse normalement. Poursuivre la surveillance."]);
+    if (z === "jaune") al.push(["attention", "Zone jaune : la ligne d'alerte est franchie (progression plus lente que 1 cm/h). Rechercher la cause (contractions insuffisantes, vessie pleine, position, disproportion), réévaluer dans l'heure ; au centre de santé : référer maintenant vers l'hôpital."]);
+    if (z === "rouge") al.push(["danger", "Zone rouge : la ligne d'action est franchie. Décision médicale immédiate : examen complet, recherche d'une disproportion ; ocytocine seulement sans obstacle ni utérus cicatriciel ; sinon césarienne."]);
+  }
+  for (const o of obs) {
+    const t = o.heure ? `${o.heure} : ` : "", b = nombre(o.bcf), p = nombre(o.pouls), te = nombre(o.temp), [s, d] = String(o.ta || "").split("/").map(nombre);
+    if (b != null && (b < 110 || b > 160)) al.push(["danger", `${t}BCF à ${b}/min : anomalie du rythme cardiaque fœtal (normal 110 à 160). Décubitus latéral gauche, perfusion, arrêter l'ocytocine, réécouter après la contraction ; persistance : extraction rapide.`]);
+    if (o.liq === "M") al.push(["attention", `${t}liquide méconial : surveiller les BCF de près, préparer la réanimation du nouveau-né.`]);
+    if (o.liq === "S") al.push(["danger", `${t}liquide teinté de sang : rechercher un décollement placentaire ou une rupture utérine.`]);
+    if (te != null && te >= 38) al.push(["danger", `${t}température ${te} °C : infection (chorioamniotite ?) : antibiotiques, voir la fiche Accouchement.`]);
+    if (p != null && p > 100) al.push(["attention", `${t}pouls à ${p}/min : rechercher une hémorragie, une infection, une déshydratation.`]);
+    if ((s != null && s >= 140) || (d != null && d >= 90)) al.push(["danger", `${t}TA ${o.ta} : rechercher une pré-éclampsie (protéinurie, signes de gravité).`]);
+    if (nombre(o.cu) != null && nombre(o.cu) > 5) al.push(["attention", `${t}${o.cu} contractions en 10 min : hypercinésie (si ocytocine : la réduire ou l'arrêter).`]);
+  }
+  return al;
+}
+function partogramme() {
+  const e = partoEtat();
+  const sauver = () => sto.set(PARTO_CLE, e);
+  const LIQ = { "": "—", I: "I : membranes intactes", C: "C : liquide clair", M: "M : méconial", S: "S : teinté de sang", A: "A : absent" };
+  const ENG = { "": "—", M: "M : mobile", A: "A : amorcé", F: "F : fixé", E: "E : engagé", D: "D : descendu (dégagement)" };
+  const al = partoAlertes(e);
+  const obs = e.obs.map((o, i) => ({ ...o, i, x: partoHeures(e, o) })).sort((a, b) => (a.x ?? 99) - (b.x ?? 99));
+  contenu.innerHTML = `<div class="fiche parto">
+    <h1>🤰 Partogramme</h1><p class="sous">Surveillance de la phase active du travail, sur le modèle de la fiche nationale de la RDC : phase active à partir de 4 cm, zones verte, jaune et rouge</p>
+    <div class="grille parto-ident" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0 16px">
+      <label class="champ">Patiente (nom ou n° de dossier)<input id="p_nom" value="${esc(e.nom)}"><span class="petit">Enregistré seulement sur cet appareil</span></label>
+      <label class="champ">Début de la phase active (heure)<input id="p_debut" placeholder="ex. 08:30" value="${esc(e.debut)}"><span class="petit">Heure du 1er toucher à 4 cm ou plus</span></label>
+    </div>
+    ${al.length ? `<div class="parto-alertes">${al.map(([n, t]) => `<div class="parto-al" style="border-color:${COUL[n]};color:${COUL[n]}">${esc(t)}</div>`).join("")}</div>` : ""}
+    <h3>Dilatation du col</h3>${partoGraphe(e)}
+    <p class="petit">La ligne d'alerte part du premier toucher de la phase active et suit une progression de 1 cm par heure ; la ligne d'action est 4 heures à sa droite. Points : vert = zone verte, jaune = entre les deux lignes, rouge = au-delà de la ligne d'action.</p>
+    <h3>Bruits du cœur fœtal</h3>${partoBcf(e)}
+    <h3>Observations</h3>
+    <div class="parto-table"><table><thead><tr><th>Heure</th><th>Dilat. (cm)</th><th>Engag.</th><th>BCF</th><th>CU /10 min</th><th>Durée (s)</th><th>Liquide</th><th>Pouls</th><th>TA</th><th>T °C</th><th>Diurèse (ml)</th><th>Ocytocine, médicaments</th><th class="no-imp"></th></tr></thead><tbody>
+    ${obs.map((o) => `<tr><td>${esc(o.heure)}${o.x != null ? `<div class="petit">H+${fmt(o.x)}</div>` : ""}</td><td>${esc(o.dil)}</td><td>${esc(o.eng || "")}</td><td>${esc(o.bcf)}</td><td>${esc(o.cu)}</td><td>${esc(o.duree)}</td><td>${esc(o.liq || "")}</td><td>${esc(o.pouls)}</td><td>${esc(o.ta)}</td><td>${esc(o.temp)}</td><td>${esc(o.diur)}</td><td>${esc(o.med)}</td><td class="no-imp"><button class="puce" data-suppr="${o.i}" title="Supprimer">✕</button></td></tr>`).join("") || `<tr><td colspan="13" class="petit">Aucune observation. Ajoutez la première ci-dessous.</td></tr>`}
+    </tbody></table></div>
+    <div class="no-imp">
+    <h3>Ajouter une observation</h3>
+    <div class="grille" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 12px">
+      <label class="champ">Heure<input id="o_heure" placeholder="ex. 10:30"></label>
+      <label class="champ">Dilatation (cm)<input id="o_dil" inputmode="decimal"><span class="petit">Toutes les 4 h</span></label>
+      <label class="champ">Engagement<select id="o_eng">${Object.entries(ENG).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
+      <label class="champ">BCF (/min)<input id="o_bcf" inputmode="numeric"><span class="petit">Toutes les 30 min</span></label>
+      <label class="champ">Contractions en 10 min<input id="o_cu" inputmode="numeric"><span class="petit">Toutes les 30 min</span></label>
+      <label class="champ">Durée des contractions (s)<input id="o_duree" inputmode="numeric"></label>
+      <label class="champ">Liquide amniotique<select id="o_liq">${Object.entries(LIQ).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
+      <label class="champ">Pouls (/min)<input id="o_pouls" inputmode="numeric"><span class="petit">Toutes les 30 min</span></label>
+      <label class="champ">TA (ex. 120/80)<input id="o_ta"><span class="petit">Toutes les 4 h</span></label>
+      <label class="champ">Température (°C)<input id="o_temp" inputmode="decimal"><span class="petit">Toutes les 2 à 4 h</span></label>
+      <label class="champ">Diurèse (ml)<input id="o_diur" inputmode="numeric"></label>
+      <label class="champ">Ocytocine, médicaments, perfusion<input id="o_med"></label>
+    </div>
+    <div class="puces"><button class="puce actif" id="p_ajout">＋ Ajouter</button><button class="puce" id="p_imp">🖨️ Imprimer</button><button class="puce" id="p_neuf">Nouvelle patiente</button></div>
+    </div>
+    <p class="petit">Outil d'aide : il ne remplace ni la fiche officielle du dossier ni le jugement clinique. Interprétation des zones selon la règle de l'OMS (ligne d'alerte à 1 cm/h, ligne d'action 4 h plus loin). Voir aussi <a href="#/patho/264">Accouchement normal et surveillance du travail</a> et <a href="#/rep/partogramme-rdc">Partogramme national : mode d'emploi</a>.</p>
+    </div>`;
+  $("#p_nom").addEventListener("change", (ev) => { e.nom = ev.target.value; sauver(); });
+  $("#p_debut").addEventListener("change", (ev) => { e.debut = ev.target.value.trim(); sauver(); partogramme(); });
+  $("#p_ajout").addEventListener("click", () => {
+    const o = {}; ["heure", "dil", "eng", "bcf", "cu", "duree", "liq", "pouls", "ta", "temp", "diur", "med"].forEach((k) => (o[k] = $("#o_" + k).value.trim()));
+    if (minutes(o.heure) == null) { alert("Indiquez l'heure de l'observation (ex. 10:30)."); return; }
+    if (!e.debut) e.debut = o.heure;
+    e.obs.push(o); sauver(); partogramme();
+  });
+  contenu.querySelectorAll("[data-suppr]").forEach((b) => b.addEventListener("click", () => { e.obs.splice(+b.dataset.suppr, 1); sauver(); partogramme(); }));
+  $("#p_imp").addEventListener("click", () => window.print());
+  $("#p_neuf").addEventListener("click", () => { if (confirm("Effacer ce partogramme et commencer une nouvelle patiente ?")) { sto.set(PARTO_CLE, { nom: "", debut: "", obs: [] }); partogramme(); } });
 }
 
 // ---------------------------------------------------------------------------
