@@ -92,7 +92,9 @@ try:
     for i, k in enumerate(corr):
         for cle in ("date", "cible", "id", "champ", "valeur", "source", "motif"):
             if cle not in k: err(f"correction {i} : clé {cle} manquante")
-        cible = meds["pathologies"] if k.get("cible") == "pathologie" else meds["medicaments"]
+        coll = {"pathologie": "pathologies", "medicament": "medicaments", "dispensaire": "dispensaire",
+                "protocole": "protocoles", "score": "scores", "symptome": "symptomes", "examen": "examens"}.get(k.get("cible"))
+        cible = meds.get(coll, []) if coll else []
         obj = next((o for o in cible if o["id"] == k.get("id")), None)
         if obj is None: err(f"correction {i} : fiche {k.get('cible')} {k.get('id')} inexistante")
         elif obj.get(k["champ"]) != k["valeur"]: err(f"correction {i} : non appliquée dans meds.json")

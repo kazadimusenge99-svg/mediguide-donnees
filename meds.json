@@ -1,5 +1,5 @@
 {
- "version": 104,
+ "version": 105,
  "dateMiseAJour": "2026-12-08",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
@@ -39547,7 +39547,7 @@
      "texte": "SRIS : rechercher une infection, évaluer le qSOFA et les signes de gravité"
     }
    ],
-   "note": "Le SRIS est sensible mais peu spécifique ; le qSOFA identifie mieux les patients graves.",
+   "note": "Le SRIS est sensible mais peu spécifique. Pour dépister un sepsis, les SSC 2026 recommandent NEWS2, MEWS ou SIRS plutôt que le qSOFA seul ; le qSOFA reste utile pour repérer un risque de mauvaise évolution.",
    "source": "Bone et al., 1992"
   },
   {
@@ -41909,7 +41909,7 @@
    "etapes": [
     {
      "titre": "Reconnaître",
-     "texte": "Infection + au moins 2 critères qSOFA (FR ≥ 22, confusion, PA systolique ≤ 100) ou marbrures, oligurie. Lancer le chrono : objectif antibiotique en moins d'1 heure.",
+     "texte": "Infection + score d'alerte élevé (NEWS2 ≥ 5, critères SIRS ; le qSOFA seul ne suffit pas, SSC 2026) ou marbrures, oligurie, confusion, PA systolique ≤ 100. Lancer le chrono : objectif antibiotique en moins d'1 heure.",
      "minuteur": 3600
     },
     {
@@ -41929,12 +41929,12 @@
     },
     {
      "titre": "Remplissage",
-     "texte": "Ringer lactate par bolus de 500 ml en 15 à 30 min, jusqu'à 30 ml/kg, en réévaluant après chaque bolus (crépitants, turgescence jugulaire : arrêter).",
+     "texte": "Ringer lactate (cristalloïde balancé, préféré au sérum physiologique) par bolus de 500 ml en 15 à 30 min, en réévaluant après chaque bolus (crépitants, turgescence jugulaire : arrêter) ; noradrénaline si l'hypotension persiste.",
      "minuteur": 1800
     },
     {
      "titre": "Vasopresseur",
-     "texte": "PA moyenne < 65 mmHg malgré le remplissage : noradrénaline (voie veineuse de bon calibre ou centrale).",
+     "texte": "PA moyenne < 65 mmHg malgré le remplissage : noradrénaline (voie veineuse de bon calibre ou centrale), cible autour de 65 mmHg (60 à 65 après 65 ans).",
      "minuteur": 0
     },
     {
@@ -42019,7 +42019,7 @@
     },
     {
      "titre": "Fin du plan C",
-     "texte": "Réévaluer après 6 h (nourrisson) ou 3 h (enfant, adulte) et choisir le plan A, B ou C. Zinc chez l'enfant (10 à 20 mg/jour pendant 10 jours). Choléra : antibiotique dans les formes sévères.",
+     "texte": "Réévaluer après 6 h (nourrisson) ou 3 h (enfant, adulte) et choisir le plan A, B ou C. Zinc chez l'enfant pendant 10 à 14 jours (5 mg/jour suggéré par l'OMS en 2024 ; à défaut 10 à 20 mg/jour). Choléra : antibiotique dans les formes sévères.",
      "minuteur": 0
     }
    ]
@@ -45926,7 +45926,7 @@
      "titre": "Plan A (à domicile)",
      "elements": [
       "SRO après chaque selle liquide : 50 à 100 ml avant 2 ans, 100 à 200 ml de 2 à 10 ans, à volonté après 10 ans.",
-      "Zinc pendant 10 à 14 jours : 10 mg par jour avant 6 mois, 20 mg par jour à partir de 6 mois.",
+      "Zinc pendant 10 à 14 jours : l'OMS (2024) suggère 5 mg par jour (mieux toléré) ; tant que les comprimés de 5 mg manquent, 10 mg par jour avant 6 mois et 20 mg à partir de 6 mois.",
       "Continuer l'allaitement et l'alimentation ; revenir en cas de signes de danger, de sang dans les selles ou si l'enfant boit mal."
      ]
     },
@@ -46107,9 +46107,9 @@
     },
     {
      "type": "liste",
-     "titre": "Hémorragie du post-partum (plus de 500 ml ou saignement qui retentit sur l'état général)",
+     "titre": "Hémorragie du post-partum (500 ml ou plus, ou 300 ml ou plus avec un pouls ou une tension anormaux — mesurer au champ gradué) : appliquer tout de suite l'ensemble MOTIVE",
      "elements": [
-      "Appeler de l'aide, masser l'utérus, ocytocine 10 UI IM ou IV lente, puis perfusion de 20 à 40 UI dans 1 litre.",
+      "Appeler de l'aide ; MOTIVE : Massage de l'utérus, Ocytocine (10 UI IM ou IV lente, puis perfusion de 20 à 40 UI dans 1 litre.",
       "Acide tranexamique 1 g IV lente en 10 minutes, dans les 3 heures après l'accouchement (2e dose de 1 g si le saignement continue après 30 minutes).",
       "Vider la vessie, vérifier le placenta (complet ?), chercher une déchirure du col ou du vagin.",
       "Si l'utérus reste mou : misoprostol 800 µg sublingual, compression bimanuelle, ballonnet intra-utérin ; transfert pour chirurgie si échec.",
@@ -55756,7 +55756,7 @@
     "Dinitrate d'isosorbide ou trinitrine sublinguale si PA systolique > 90 mmHg (pas en cas d'infarctus du ventricule droit ni après sildénafil)",
     "Morphine 2 à 4 mg IV titrée si douleur intense",
     "SCA confirmé : clopidogrel 300 mg puis 75 mg par jour (600 mg si angioplastie ; 75 mg sans dose de charge après 75 ans en cas de thrombolyse) ; énoxaparine 1 mg/kg SC toutes les 12 h (après 75 ans 0,75 mg/kg sans bolus ; 1 mg/kg une fois par jour si clairance < 30 ml/min) ou héparine non fractionnée ; bisoprolol si pas d'insuffisance cardiaque, de choc ni de bradycardie ; statine à forte dose ; IEC dans les 24 h si fraction d'éjection basse, diabète ou HTA",
-    "Infarctus avec sus-décalage de moins de 12 h : reperfusion ; angioplastie si accessible en moins de 2 h ; sinon thrombolyse dans les 10 à 30 min : streptokinase 1,5 MUI IV en 30 à 60 min, ou altéplase 15 mg IV puis 0,75 mg/kg en 30 min (maximum 50 mg) puis 0,5 mg/kg en 60 min (maximum 35 mg), avec énoxaparine ; puis transfert pour coronarographie dans les 2 à 24 h",
+    "Infarctus avec sus-décalage de moins de 12 h : reperfusion ; angioplastie si accessible en moins de 2 h ; sinon thrombolyse dans les 10 à 30 min, de préférence par ténectéplase en bolus IV unique selon le poids (< 60 kg 30 mg ; 60 à 69 kg 35 mg ; 70 à 79 kg 40 mg ; 80 à 89 kg 45 mg ; ≥ 90 kg 50 mg ; demi-dose à partir de 75 ans), sinon streptokinase 1,5 MUI IV en 30 à 60 min, ou altéplase 15 mg IV puis 0,75 mg/kg en 30 min (maximum 50 mg) puis 0,5 mg/kg en 60 min (maximum 35 mg), avec énoxaparine ; puis transfert pour coronarographie dans les 2 à 24 h",
     "Contre-indications à la thrombolyse : antécédent d'hémorragie cérébrale, AVC ischémique de moins de 3 mois, saignement actif, dissection aortique suspectée, tumeur cérébrale, traumatisme ou chirurgie majeure de moins de 3 semaines ; relatives : PA > 180/110, grossesse, anticoagulant oral ; pas de 2e dose de streptokinase (allergie)",
     "Complications : fibrillation ventriculaire (défibrillation), choc cardiogénique, OAP, bradycardie (atropine)",
     "Péricardite virale : ibuprofène ou aspirine + colchicine si disponible ; péricardite tuberculeuse : antituberculeux, ponction si tamponnade",
@@ -58687,7 +58687,7 @@
    ],
    "diagnostic": [
     "Examen complet : seins, plaie, mollets, utérus, lochies, périnée ; examen au spéculum (débris, déchirure infectée)",
-    "Rechercher un sepsis (score qSOFA dans l'onglet Outils : FR ≥ 22, PA systolique ≤ 100, confusion)",
+    "Rechercher un sepsis : score NEWS2 (ou critères SIRS) dans l'onglet Outils ; FR ≥ 22, PA systolique ≤ 100 ou confusion sont des signes de gravité",
     "Hémocultures et prélèvement des lochies avant l'antibiotique si possible (sans le retarder) ; NFS, CRP, lactates, créatinine",
     "TDR paludisme, bandelette urinaire",
     "Échographie : rétention placentaire, abcès, collection de la cicatrice"
@@ -65770,7 +65770,7 @@
    "resume": "Dysfonction d'organes menaçant la vie, due à une réponse inadaptée de l'organisme à une infection. Le choc septique associe une hypotension nécessitant des amines et une hyperlactatémie. Chaque heure de retard de l'antibiotique augmente la mortalité. En Afrique subsaharienne, les causes fréquentes sont les pneumonies, les infections urinaires, abdominales, gynécologiques et de la peau, les salmonelloses, le paludisme grave et, chez la personne vivant avec le VIH, la tuberculose disséminée. Un remplissage excessif peut être dangereux (essais africains) : il doit être prudent et réévalué.",
    "signes": [
     "Fièvre (> 38 °C) ou hypothermie (< 36 °C), frissons",
-    "Au moins 2 critères qSOFA : FR ≥ 22/min, confusion, PA systolique ≤ 100 mmHg",
+    "Score d'alerte élevé : NEWS2 ≥ 5 ou critères SIRS ; qSOFA ≥ 2 (FR ≥ 22/min, confusion, PA systolique ≤ 100 mmHg) = risque élevé, mais un qSOFA bas n'exclut pas un sepsis",
     "Tachycardie, marbrures, extrémités froides, TRC allongé, oligurie",
     "Signes du foyer : toux et crépitants, brûlures urinaires et douleur lombaire, douleur abdominale, plaie ou cellulite, céphalées et raideur de nuque, pertes génitales",
     "Choc septique : hypotension persistante malgré le remplissage"
