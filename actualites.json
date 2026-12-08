@@ -1,33 +1,33 @@
 {
- "dateActualites": "7 décembre 2026",
- "dateIsoActualites": "2026-12-07",
+ "dateActualites": "8 décembre 2026",
+ "dateIsoActualites": "2026-12-08",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · VALIDATION OMS",
-   "titre": "Trachome : la Namibie",
-   "lieu": "Namibie · Afrique · RDC concernée",
-   "chiffre": "35e pays au monde et 12e de la Région africaine à éliminer le trachome (OMS, 02/12/2026)",
-   "texte": "L'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, sans campagne de traitement de masse, en intégrant le dépistage et la chirurgie dans les soins oculaires courants ; en RDC, la maladie reste un problème de santé publique dans de nombreuses zones de santé.",
+   "etiquette": "SUJET DU JOUR · CONFÉRENCE MONDIALE À ABUJA",
+   "titre": "Antibiorésistance",
+   "lieu": "Abuja (Nigeria) · Afrique · RDC concernée",
+   "chiffre": "1 infection bactérienne sur 5 résistante aux antibiotiques dans la Région africaine (OMS, GLASS 2025)",
+   "texte": "Pour la première fois en Afrique, la 5e conférence ministérielle mondiale sur la résistance aux antimicrobiens se tient à Abuja du 6 au 8 décembre ; l'OMS y appelle les pays à passer des promesses aux actes, avec l'objectif de réduire de 10 % d'ici 2030 les décès liés à la résistance bactérienne.",
    "details": [
-    "Le 2 décembre 2026, l'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, 35e pays au monde et 12e de la Région africaine à atteindre ce cap ; c'est la première maladie tropicale négligée éliminée dans ce pays, après l'Érythrée en novembre",
-    "La Namibie y est parvenue sans programme dédié de distribution de masse d'azithromycine, en intégrant la détection, l'orientation et le traitement dans les soins oculaires et la surveillance intégrée des maladies (SIMR) ; dans le monde, moins de 100 millions de personnes ont désormais besoin d'interventions contre le trachome (OMS, janvier 2026)",
-    "En RDC, les enquêtes de base menées de 2014 à 2020 dans 157 zones de santé endémiques ont trouvé une prévalence du trachome folliculaire supérieure au seuil OMS de 5 % dans 81 d'entre elles ; au Kwango (Popokabaka, Kasongolunda), une enquête de 2023 retrouvait 8,9 % de trachome folliculaire chez les enfants de 1 à 9 ans",
-    "Reconnaître : chez l'enfant, conjonctivite chronique avec follicules sur la conjonctive tarsienne supérieure (retourner la paupière) ; chez l'adulte, surtout la femme, cils qui frottent la cornée (trichiasis), douleur, larmoiement, opacité cornéenne",
-    "Traiter selon la fiche : trachome actif par azithromycine en dose unique ou pommade de tétracycline 1 % deux fois par jour pendant 6 semaines, en traitant aussi la famille ; tout trichiasis doit être orienté vers la chirurgie palpébrale pour éviter la cécité",
-    "Prévenir avec la stratégie CHANCE : chirurgie, antibiotiques, nettoyage du visage des enfants, accès à l'eau et aux latrines ; notifier les cas pour aider le programme national à atteindre à son tour l'élimination"
+    "Ouverte le 6 décembre à Abuja sur le thème « Une seule santé », la 5e conférence ministérielle mondiale sur la résistance aux antimicrobiens est la première organisée en Afrique ; le directeur général de l'OMS y a présenté le plan d'action mondial actualisé 2026-2036, lancé un panel indépendant sur les données probantes et appelé les pays à endosser le « Pacte d'Abuja », qui vise une baisse de 10 % des décès liés à la résistance bactérienne d'ici 2030, en regrettant que de nombreux plans nationaux restent sous-financés ou sur le papier",
+    "Les infections bactériennes résistantes causent directement plus d'un million de décès par an dans le monde (1,14 million en 2021, et 4,71 millions de décès associés) ; sans action, plus de 39 millions de décès leur seraient directement attribuables entre 2025 et 2050 (GRAM, The Lancet, 2024) ; selon l'Africa CDC, l'Afrique a le taux de mortalité associé le plus élevé au monde",
+    "Selon le rapport GLASS de l'OMS (octobre 2025), une infection bactérienne confirmée sur six dans le monde et environ une sur cinq dans la Région africaine résistait au traitement standard en 2023 ; en Afrique, plus de 70 % des E. coli et Klebsiella pneumoniae isolés étaient résistants aux céphalosporines de 3e génération (ceftriaxone), traitement de première intention, alors que seulement 27 des 47 pays de la Région ont transmis des données",
+    "En pratique : ne pas prescrire d'antibiotique pour un rhume, une bronchite aiguë ou une diarrhée aqueuse sans signe de gravité ; confirmer le paludisme par TDR avant de traiter une fièvre ; choisir d'abord les antibiotiques du groupe « Accès » de la classification AWaRe (amoxicilline, cotrimoxazole, doxycycline…), à la bonne dose et pour la durée la plus courte efficace",
+    "Devant une infection grave ou associée aux soins : faire hémocultures et prélèvements avant l'antibiotique quand c'est possible, réévaluer à 48-72 h et désescalader selon l'antibiogramme ; réserver méropénem et vancomycine aux situations prévues par la fiche ; retirer le cathéter ou la sonde infectés",
+    "Prévenir : hygiène des mains à chaque soin, asepsie, vaccination complète des enfants (pneumocoque, Hib, rougeole), eau potable ; décourager l'automédication et la vente d'antibiotiques sans ordonnance, et signaler tout échec thérapeutique au comité d'hygiène ou à la zone de santé"
    ],
-   "couleur": "#1B5E20",
-   "icone": "👁️",
-   "pathologie": 54,
-   "source": "OMS, Bureau régional de l'Afrique, communiqué « Namibia eliminates trachoma as a public health problem » du 02/12/2026 ; OMS, communiqué du 06/01/2026 ; Pan African Medical Journal, vol. 50, art. 45 (enquêtes de base en RDC) ; étude sur le Kwango (PMC12065566, 2025)",
-   "pictogramme": "oeil"
+   "couleur": "#4A148C",
+   "icone": "💊",
+   "pathologie": 185,
+   "source": "OMS, allocution d'ouverture du directeur général à la 5e conférence ministérielle mondiale sur la RAM, Abuja, 06/12/2026 (Vanguard, 12/2026) ; ministère fédéral de la Santé du Nigeria, site de la conférence ; OMS, Global antibiotic resistance surveillance report 2025, communiqué du 13/10/2025 ; GRAM, The Lancet, 2024 ; Africa CDC, déclarations à la conférence (12/2026)",
+   "pictogramme": "comprime"
   },
   {
-   "etiquette": "LE 9 DÉCEMBRE · RAPPORT OMS",
+   "etiquette": "DEMAIN · RAPPORT OMS",
    "titre": "Rapport sur le paludisme",
    "lieu": "Monde · Afrique · RDC",
    "chiffre": "282 millions de cas et 610 000 décès en 2024 (Rapport mondial sur le paludisme 2025, OMS, 04/12/2025)",
-   "texte": "L'OMS publiera le 9 décembre son Rapport mondial sur le paludisme 2026 ; l'édition précédente alertait sur la résistance partielle aux dérivés de l'artémisinine en Afrique.",
+   "texte": "L'OMS publie demain, 9 décembre, son Rapport mondial sur le paludisme 2026 ; l'édition précédente alertait déjà sur la résistance partielle aux dérivés de l'artémisinine en Afrique, une autre facette de la résistance aux antimicrobiens.",
    "details": [
     "La RDC fait partie des pays qui portent la plus lourde charge de paludisme au monde ; l'édition 2025 estimait que moustiquaires de nouvelle génération et vaccins avaient évité environ 170 millions de cas et un million de décès en 2024",
     "Le rapport 2025 mettait en avant la résistance partielle à l'artémisinine confirmée ou suspectée dans plusieurs pays africains, qui menace l'efficacité des combinaisons thérapeutiques (CTA)",
@@ -45,10 +45,10 @@
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
    "titre": "Ebola : riposte attaquée",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "12 550 cas confirmés et 6 209 décès (bilan officiel au 02/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, dépasse 12 500 cas confirmés et 6 200 décès ; le 6 décembre, l'OMS a annoncé la mort de deux transporteurs de matériel de riposte tués dans une attaque armée.",
+   "chiffre": "12 758 cas confirmés et 6 332 décès (INSP, bulletin n°205, 05/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, dépasse 12 700 cas confirmés et 6 300 décès ; le 5 décembre, l'INSP a encore notifié 90 nouveaux cas confirmés et 43 décès en 24 heures, tandis que les combats freinent la riposte.",
    "details": [
-    "Bilan au 2 décembre (OMS, bulletin du 04/12/2026 ; INSP) : 12 550 cas confirmés (+461 en 7 jours), 6 209 décès (létalité 49,5 %) et 3 512 guérisons dans 8 provinces et 69 zones de santé ; l'Ituri reste l'épicentre, suivi du Nord-Kivu ; suivi des contacts à 80,3 % ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Bilan au 5 décembre (INSP, bulletin n°205 ; CDC) : 12 758 cas confirmés, dont 90 nouveaux cas et 43 nouveaux décès en 24 heures, et 6 332 décès ; au 2 décembre (OMS, bulletin du 04/12/2026), 69 zones de santé de 8 provinces étaient touchées, avec une létalité de 49,5 % et un suivi des contacts à 80,3 % ; l'Ituri reste l'épicentre, suivi du Nord-Kivu ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
     "Le 6 décembre, le directeur général de l'OMS a annoncé que deux hommes qui transportaient du matériel de riposte avaient été tués dans une attaque armée, et que les combats en Ituri, dans le Haut-Uele et au Nord-Kivu, où se concentrent la plupart des nouveaux cas, font dérailler la riposte ; la semaine précédente, l'OMS avait dû évacuer ou réaffecter 31 membres de son personnel coupés de sept zones de santé de l'Ituri ; l'INSP a encore notifié 51 nouveaux cas confirmés et 31 décès le 4 décembre",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
     "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
@@ -58,17 +58,17 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; INSP, rapports de situation du 02/12 et du 04/12/2026 ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026",
+   "source": "INSP, bulletin n°205 du 05/12/2026 ; CDC, Ebola Outbreak: Current Situation (données au 05/12/2026) ; OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026",
    "pictogramme": "virus"
   },
   {
-   "etiquette": "ÉPIDÉMIE EN HAUSSE",
+   "etiquette": "ÉPIDÉMIE · TENDANCE À LA BAISSE",
    "titre": "Choléra en RDC",
    "lieu": "RDC · Nord-Kivu et Sud-Kivu en tête · cas à Kinshasa",
-   "chiffre": "65 698 cas suspects et 1 892 décès en 2026 (OMS, semaine 44)",
-   "texte": "L'OMS qualifie l'épidémie de choléra en RDC de pire depuis des décennies ; en semaine 44, 2 083 nouveaux cas et 46 décès, avec des cas le long du fleuve Congo et à Kinshasa.",
+   "chiffre": "1 697 cas suspects et 12 décès en semaine 47 (ministère de la Santé, 07/12/2026)",
+   "texte": "L'OMS qualifie l'épidémie de choléra en RDC de pire depuis des décennies (65 698 cas suspects et 1 892 décès en 2026 à la semaine 44) ; la tendance baisse depuis le pic de la semaine 38, mais la transmission persiste.",
    "details": [
-    "Cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès ; semaine 44 : 2 083 cas (−4,7 % par rapport à la semaine 43) et 46 décès, létalité 2,2 % ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
+    "Semaine 47 : 1 697 cas suspects et 12 décès (létalité 0,8 %), +17 cas par rapport à la semaine 46, tendance globale à la baisse depuis le pic de la semaine 38 (ministère de la Santé, 07/12/2026) ; cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès (OMS) ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
     "Sud-Kivu en semaine 46 : 584 cas et 7 décès (Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; la société civile signale 105 cas dont 57 décès à Kasika et Kilimbwe (Lwindi, Mwenga) du 5 au 21 novembre, chiffres non officiels",
     "Kinshasa : 3 cas signalés à Kingabwa début novembre ; Kinshasa et Brazzaville ont mené du 24 au 28 novembre une campagne synchronisée de vaccination orale (projet « Fleuve sans choléra », INSP avec Gavi, OMS et UNICEF)",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
@@ -77,7 +77,7 @@
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville)",
+   "source": "Ministère de la Santé, bilan de la semaine 47 (Afreeque, 07/12/2026) ; OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville)",
    "pictogramme": "goutte"
   },
   {
