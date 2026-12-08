@@ -1,5 +1,5 @@
 {
- "version": 108,
+ "version": 110,
  "dateMiseAJour": "2026-12-08",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
@@ -3196,7 +3196,9 @@
     "Utiliser une chambre d'inhalation (masque chez le jeune enfant)",
     "Crise sévère : associer oxygène et corticoïde",
     "Recours fréquent = asthme mal contrôlé (traitement de fond)",
-    "Prudence en cas de cardiopathie"
+    "Prudence en cas de cardiopathie",
+    "Agiter l'aérosol avant CHAQUE bouffée : agité une seule fois avant plusieurs bouffées, il peut délivrer plus de 3 fois la dose attendue (GINA 2026)",
+    "Asthme : jamais de salbutamol seul au long cours ; un besoin croissant ou une crise traitée par corticoïde oral impose de revoir le traitement de fond"
    ],
    "effetsIndesirables": [
     "Tremblements",
@@ -21756,16 +21758,16 @@
    "classe": "respiratoire",
    "formes": "Inhalateur de poudre 80/4,5, 160/4,5 et 320/9 µg/dose",
    "indications": [
-    "Asthme : traitement de fond ET de secours dans le même inhalateur (stratégie MART recommandée par GINA dès les étapes 1–2 chez l'adulte et l'adolescent)",
+    "Asthme : traitement de secours anti-inflammatoire (à la demande) et de fond dans le même inhalateur (MART), traitement préférentiel GINA chez l'adulte, l'adolescent et l'enfant de 6 à 11 ans ; crise légère",
     "BPCO"
    ],
    "posologieAdulte": [
-    "Asthme léger : 1 inhalation de 160/4,5 à la demande en cas de symptômes (max 12 inhalations/jour)",
-    "Asthme modéré : 1 à 2 inhalations 2 fois par jour + 1 inhalation à la demande",
+    "Asthme léger : 1 inhalation de 200/6 µg (dose mesurée ; 160/4,5 µg délivrés) à la demande en cas de symptômes ou de crise légère (max 12 inhalations/jour)",
+    "Asthme modéré (MART) : 1 à 2 inhalations 2 fois par jour + 1 inhalation à la demande (max 12 par jour)",
     "BPCO : 2 inhalations de 160/4,5 2 fois par jour"
    ],
    "posologieEnfant": [
-    "6 à 11 ans : 80/4,5, 1 inhalation 1 à 2 fois par jour (+ à la demande selon les protocoles)",
+    "6 à 11 ans : 100/6 µg (dose mesurée ; 80/4,5 délivrés) : 1 inhalation à la demande (paliers 1 et 2) ou 1 inhalation par jour + à la demande (palier 3) ; max 8 inhalations/jour",
     "≥ 12 ans : comme l'adulte"
    ],
    "contreIndications": [
@@ -53375,21 +53377,22 @@
     "Crise menaçant la vie : somnolence, confusion, silence auscultatoire, cyanose, épuisement, bradycardie, respiration paradoxale"
    ],
    "diagnostic": [
-    "Diagnostic clinique ; évaluer la gravité (capacité à parler, FR, FC, tirage, SpO₂, débit de pointe si l'appareil est disponible)",
+    "Diagnostic clinique ; évaluer la gravité (capacité à parler, FR, FC, tirage, SpO₂) ; mesurer le débit de pointe (ou VEMS) chez tout patient qui peut le faire, à l'arrivée et avant la sortie ; enfant : utiliser un score de gravité validé (par exemple PRAM)",
     "Rechercher un facteur déclenchant (infection, exposition, arrêt du traitement) et les facteurs de risque de décès (crise grave antérieure, intubation, corticoïdes oraux récents, recours fréquent au salbutamol, pas de corticoïde inhalé)",
     "Radiographie seulement si suspicion de pneumothorax, pneumonie ou corps étranger",
     "Différentiels : insuffisance cardiaque (asthme cardiaque), corps étranger, anaphylaxie, bronchiolite, pneumonie, BPCO"
    ],
    "traitement": [
-    "Salbutamol en spray avec chambre d'inhalation : 4 à 10 bouffées (100 µg) toutes les 20 min pendant 1 h (enfant de moins de 6 ans : 2 à 6 bouffées avec chambre et masque), une bouffée à la fois suivie de 5 respirations",
+    "Crise légère à modérée : salbutamol en spray avec chambre d'inhalation, 4 à 10 bouffées (100 µg) chez l'adulte (enfant de 6 à 11 ans : 4 à 6 bouffées ; moins de 6 ans : 2 à 6 bouffées avec chambre et masque), une bouffée à la fois suivie de 5 respirations, en agitant l'aérosol avant chaque bouffée ; réévaluer la réponse avant de répéter (jusqu'à toutes les 20 min la 1re heure si besoin)",
+    "Alternative au salbutamol dans la crise légère (6 ans et plus) : budésonide-formotérol à la demande (adulte et adolescent : 200/6 µg, 1 inhalation à répéter si besoin, maximum 12 par jour ; enfant de 6 à 11 ans : 100/6 µg, maximum 8 par jour)",
     "Ou salbutamol en nébulisation : 5 mg chez l'adulte et l'enfant de plus de 5 ans, 2,5 mg avant 5 ans, toutes les 20 min, en continu si crise sévère",
-    "Oxygène pour une SpO₂ de 93 à 95 % chez l'adulte, de 94 à 98 % chez l'enfant",
-    "Corticoïde dans l'heure : prednisolone 40 à 50 mg par jour chez l'adulte pendant 5 à 7 jours ; enfant 1 à 2 mg/kg par jour (maximum 40 mg) pendant 3 à 5 jours ; hydrocortisone 100 à 200 mg IV (enfant 4 mg/kg) si la voie orale est impossible",
+    "Oxygène seulement si SpO₂ < 92 % ; cible 93 à 95 % chez l'adulte, l'adolescent et l'enfant de 6 à 11 ans (ne pas dépasser 95 %) ; enfant de 5 ans ou moins : maintenir ≥ 92 %",
+    "Corticoïde oral dans l'heure, à la dose efficace la plus faible et pour la durée la plus courte : prednisolone 40 à 50 mg par jour chez l'adulte pendant 5 à 7 jours ; enfant 1 à 2 mg/kg par jour (maximum 40 mg) pendant 3 à 5 jours ; hydrocortisone 100 à 200 mg IV (enfant 4 mg/kg) si la voie orale est impossible",
     "Crise sévère : ajouter ipratropium nébulisé 500 µg (enfant 250 µg) aux 3 premières nébulisations de salbutamol",
-    "Absence de réponse ou crise menaçant la vie : sulfate de magnésium IV 2 g en 20 min chez l'adulte, 40 à 50 mg/kg (maximum 2 g) chez l'enfant ; adrénaline IM 0,01 mg/kg si anaphylaxie associée ou en dernier recours ; transfert en réanimation (ventilation par un personnel expérimenté)",
+    "Absence de réponse ou crise menaçant la vie : sulfate de magnésium IV 2 g en 20 min chez l'adulte, 40 à 50 mg/kg (maximum 2 g) chez l'enfant ; transfert en réanimation (ventilation par un personnel expérimenté). Signes d'anaphylaxie associés : adrénaline IM 0,01 mg/kg (maximum 0,5 mg) EN PREMIER, puis les bronchodilatateurs",
     "Pas de sédatifs, pas d'antibiotique systématique (sauf pneumonie), pas de mucolytiques ; hydratation",
     "Hospitaliser si : SpO₂ < 92 % après traitement, impossibilité de parler, absence d'amélioration après 1 h de salbutamol, facteurs de risque de décès, femme enceinte",
-    "Avant la sortie : débuter ou augmenter le traitement de fond par corticoïde inhalé (budésonide-formotérol ou béclométasone), vérifier la technique d'inhalation avec chambre, remettre un plan d'action écrit, revoir dans les 2 à 7 jours"
+    "Avant la sortie : mesurer le débit de pointe ; toute crise ayant demandé des soins urgents ou un corticoïde oral impose de revoir le traitement de fond : débuter ou renforcer un traitement contenant un corticoïde inhalé (budésonide-formotérol de préférence), vérifier la technique d'inhalation avec chambre, remettre un plan d'action écrit, revoir dans les 2 à 7 jours"
    ],
    "gravite": [
     "Silence auscultatoire, cyanose, épuisement, bradycardie",
@@ -62355,23 +62358,24 @@
     "Signes associés : rhinite allergique, eczéma, antécédents familiaux"
    ],
    "diagnostic": [
-    "Diagnostic clinique (épisodes récidivants, réponse au salbutamol) ; débit expiratoire de pointe (amélioration ≥ 20 % après salbutamol, variabilité) ou spirométrie si disponibles",
+    "Diagnostic clinique (épisodes récidivants de sifflements, toux, essoufflement variables) confirmé si possible avant le traitement : réversibilité au salbutamol (VEMS + 12 % et + 200 ml, ou débit de pointe + 20 %) ou variabilité du débit de pointe ; un test négatif n'élimine pas l'asthme (sous-diagnostic fréquent), répéter pendant les symptômes",
     "Éliminer une tuberculose, une insuffisance cardiaque, une BPCO (fumeur âgé), un corps étranger, un reflux",
     "Évaluer à chaque visite : contrôle des symptômes, crises, technique d'inhalation, observance, exposition aux déclencheurs, comorbidités (rhinite, obésité, reflux)"
    ],
    "traitement": [
-    "Adulte et adolescent, traitement préférentiel (GINA) : budésonide-formotérol 200/6 µg à faible dose à la demande, en traitement de secours et anti-inflammatoire (paliers 1 et 2) ; palier 3 : budésonide-formotérol 1 inhalation 2 fois par jour + à la demande (traitement de fond et de secours) ; palier 4 : dose moyenne ; palier 5 : avis spécialisé (ajout de tiotropium, autres traitements)",
-    "Alternative si budésonide-formotérol indisponible : salbutamol à la demande + corticoïde inhalé quotidien à faible dose (béclométasone 100 à 200 µg 2 fois par jour, ou budésonide 200 µg 2 fois par jour), à augmenter si non contrôlé ; au minimum, prendre le corticoïde inhalé à chaque prise de salbutamol",
-    "Enfant de 6 à 11 ans : corticoïde inhalé quotidien à faible dose (béclométasone 50 à 100 µg 2 fois par jour) + salbutamol à la demande",
+    "Adulte et adolescent, traitement préférentiel (GINA, voie 1) : budésonide-formotérol à faible dose (200/6 µg en dose mesurée, soit 160/4,5 µg délivrés) à la demande seul, en secours et anti-inflammatoire (paliers 1 et 2) ; palier 3 : 1 inhalation 2 fois par jour + à la demande (traitement de fond et de secours, MART) ; palier 4 : 2 inhalations 2 fois par jour + à la demande ; maximum 12 inhalations par jour ; palier 5 : avis spécialisé (anticholinergique de longue durée, biothérapies selon le phénotype)",
+    "Alternative (voie 2) si budésonide-formotérol indisponible : corticoïde inhalé quotidien à faible dose (béclométasone 100 à 200 µg 2 fois par jour, ou budésonide 200 µg 2 fois par jour) + salbutamol à la demande, ou au minimum corticoïde inhalé pris à chaque prise de salbutamol (une association corticoïde-salbutamol à la demande est aussi possible) ; jamais de salbutamol seul",
+    "Enfant de 6 à 11 ans : plus de salbutamol seul ; paliers 1 et 2 : budésonide-formotérol 100/6 µg à la demande, ou corticoïde inhalé quotidien à faible dose (béclométasone 50 à 100 µg 2 fois par jour) + salbutamol à la demande ; palier 3 : budésonide-formotérol 100/6 µg 1 inhalation par jour + à la demande (maximum 8 par jour), ou corticoïde inhalé à dose moyenne",
     "Enfant de moins de 5 ans avec sifflements fréquents : corticoïde inhalé à faible dose quotidien (béclométasone 100 µg par jour) avec chambre et masque, essai de 3 mois",
-    "Technique d'inhalation avec chambre (une bouteille en plastique de 500 ml peut servir de chambre chez l'enfant) ; rincer la bouche après le corticoïde inhalé",
+    "Technique d'inhalation avec chambre, en agitant l'aérosol avant chaque bouffée (une bouteille en plastique de 500 ml peut servir de chambre chez l'enfant) ; rincer la bouche après le corticoïde inhalé",
     "Plan d'action écrit : que faire si les symptômes augmentent (augmenter les inhalations, prednisolone, consulter)",
     "Contrôle de l'environnement : pas de tabac à la maison, cuisine aérée, réduire poussière et moisissures",
     "Traiter la rhinite allergique (corticoïde nasal)",
     "Vaccination antigrippale",
     "Revoir 1 à 3 mois après tout changement, puis tous les 3 à 12 mois ; diminuer la dose après 3 mois de contrôle",
     "Grossesse : poursuivre le traitement inhalé (un asthme mal contrôlé est plus dangereux)",
-    "Éviter l'aspirine et les AINS si sensibilité, et les bêtabloquants"
+    "Éviter l'aspirine et les AINS si sensibilité, et les bêtabloquants",
+    "Consulter rapidement si le besoin d'inhalations de secours augmente ou atteint le maximum en 24 h ; toute crise ayant nécessité un corticoïde oral impose de revoir le traitement de fond"
    ],
    "gravite": [
     "Crise grave (voir Crise d'asthme)",
