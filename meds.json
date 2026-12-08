@@ -1,5 +1,5 @@
 {
- "version": 106,
+ "version": 107,
  "dateMiseAJour": "2026-12-08",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
@@ -55840,8 +55840,8 @@
    ],
    "traitement": [
     "Anticoagulation dès que le diagnostic est probable (sauf saignement actif) : énoxaparine 1 mg/kg SC toutes les 12 h (ou 1,5 mg/kg une fois par jour) ; héparine non fractionnée (80 UI/kg IV puis 18 UI/kg/h, adaptée au TCA) si insuffisance rénale sévère ou thrombolyse possible",
-    "Relais par warfarine débutée le 1er jour, avec chevauchement d'au moins 5 jours jusqu'à un INR entre 2 et 3 pendant 24 h ; ou dabigatran 150 mg 2 fois par jour après 5 jours d'héparine (110 mg après 80 ans ; contre-indiqué si clairance < 30 ml/min)",
-    "Durée : 3 mois si cause transitoire (chirurgie, grossesse, plâtre) ; 3 à 6 mois puis discussion d'un traitement prolongé si sans cause ou récidive ; cancer : énoxaparine pendant 6 mois ou tant que le cancer est actif",
+    "Anticoagulant oral direct préféré à la warfarine quand il est disponible (CHEST 2021, ASH 2020) : apixaban 10 mg 2 fois par jour pendant 7 jours puis 5 mg 2 fois par jour, ou rivaroxaban 15 mg 2 fois par jour pendant 3 semaines puis 20 mg par jour (sans héparine préalable) ; dabigatran 150 mg 2 fois par jour après 5 jours d'héparine. Warfarine (débutée le 1er jour, chevauchement d'au moins 5 jours jusqu'à un INR entre 2 et 3 pendant 24 h) si syndrome des antiphospholipides, clairance < 30 ml/min, maladie du foie, interactions (rifampicine, certains ARV) ou anticoagulant direct inaccessible ; pendant la grossesse : énoxaparine seule (voir plus bas)",
+    "Durée : 3 mois si cause transitoire (chirurgie, grossesse, plâtre) ; sans cause ou récidive : traitement prolongé à discuter, avec des doses réduites d'anticoagulant direct après 6 mois (apixaban 2,5 mg 2 fois par jour ou rivaroxaban 10 mg par jour) ; cancer : apixaban ou rivaroxaban (énoxaparine ou apixaban si cancer digestif) tant que le cancer est actif",
     "Grossesse : énoxaparine pendant toute la grossesse et au moins 6 semaines après l'accouchement (3 mois au total au minimum) ; pas de warfarine pendant la grossesse ; warfarine et énoxaparine compatibles avec l'allaitement",
     "Embolie avec choc : thrombolyse (altéplase 100 mg IV en 2 h, ou streptokinase 1,5 MUI en 2 h) en l'absence de contre-indication, oxygène, remplissage prudent, noradrénaline",
     "Warfarine : INR chaque semaine puis chaque mois ; nombreuses interactions (rifampicine, éfavirenz, cotrimoxazole, fluconazole, métronidazole, antiépileptiques, alcool) ; éducation sur les signes de saignement",
@@ -55930,8 +55930,8 @@
    ],
    "traitement": [
     "Arrêter les AINS et l'aspirine (si possible), l'alcool, le tabac",
-    "Éradication d'H. pylori pendant 14 jours : oméprazole 20 à 40 mg 2 fois par jour + amoxicilline 1 g 2 fois par jour + clarithromycine 500 mg 2 fois par jour ; ou oméprazole + amoxicilline + métronidazole 500 mg 2 fois par jour (résistance fréquente au métronidazole) ; quadrithérapie (oméprazole + amoxicilline + clarithromycine + métronidazole) si résistances élevées",
-    "Allergie à la pénicilline : oméprazole + clarithromycine + métronidazole",
+    "Éradication d'H. pylori pendant 14 jours. Là où la résistance à la clarithromycine dépasse 15 % ou n'est pas connue (cas de la plupart des pays d'Afrique), 1re intention : quadrithérapie bismuthée (oméprazole 20 à 40 mg 2 fois par jour + sous-citrate de bismuth + tétracycline 500 mg 4 fois par jour + métronidazole 500 mg 3 à 4 fois par jour) ; sans bismuth : quadrithérapie concomitante (oméprazole + amoxicilline 1 g + clarithromycine 500 mg + métronidazole 500 mg, 2 fois par jour) ; la trithérapie oméprazole + amoxicilline + clarithromycine seulement si la résistance locale est inférieure à 15 %",
+    "Allergie à la pénicilline : quadrithérapie bismuthée (elle ne contient pas d'amoxicilline)",
     "Contrôle de l'éradication 4 semaines après la fin (antigène dans les selles) si possible",
     "Après éradication : oméprazole 20 mg par jour pendant 4 semaines (ulcère duodénal) à 8 semaines (ulcère gastrique, avec fibroscopie de contrôle)",
     "Hémorragie digestive : 2 voies veineuses, remplissage prudent, transfusion si Hb < 7 g/dl (< 8 si maladie cardiaque), oméprazole 80 mg IV puis 40 mg IV 2 fois par jour, à jeun ; fibroscopie dans les 24 h (traitement endoscopique) ; chirurgie si l'hémorragie persiste ; l'acide tranexamique n'est pas recommandé",
@@ -61815,8 +61815,8 @@
    ],
    "traitement": [
     "Arrêt du tabac (conseil à chaque visite, substituts nicotiniques, bupropion, varénicline ou cytisine) et de l'exposition aux fumées (foyers améliorés, cuisine aérée ou à l'extérieur)",
-    "Bronchodilatateurs : salbutamol à la demande ; traitement de fond par bronchodilatateur de longue durée (tiotropium 1 fois par jour) ou, à défaut, ipratropium 2 bouffées 4 fois par jour ; association avec un bêta-2 de longue durée si essoufflement persistant",
-    "Corticoïde inhalé (béclométasone ou budésonide-formotérol) seulement si exacerbations fréquentes ou asthme associé",
+    "Bronchodilatateurs : salbutamol à la demande pour tous ; traitement de fond : peu de symptômes, un bronchodilatateur de longue durée (tiotropium 1 fois par jour) ; essoufflement marqué ou au moins une exacerbation dans l'année : association d'emblée d'un anticholinergique et d'un bêta-2 de longue durée (LAMA + LABA), traitement préféré (GOLD 2025-2026) ; à défaut, ipratropium 2 bouffées 4 fois par jour",
+    "Corticoïde inhalé seulement en association (jamais seul) : ajouter à LAMA + LABA (trithérapie) si exacerbations malgré la bithérapie et éosinophiles sanguins ≥ 300/mm³ (à discuter dès 100/mm³), ou en cas d'asthme associé ; à éviter si pneumonies répétées ; après une exacerbation hospitalisée avec éosinophiles élevés : sortie sous trithérapie",
     "Technique d'inhalation vérifiée à chaque visite (chambre d'inhalation)",
     "Activité physique régulière et réhabilitation respiratoire (marche quotidienne, exercices de respiration) ; nutrition",
     "Vaccinations : grippe chaque année, pneumocoque",
@@ -67065,6 +67065,7 @@
     "Hospitalisation ; antibiothérapie IV prolongée, débutée après les hémocultures (immédiatement si état grave)",
     "Probabiliste sur valve native : ampicilline 2 g toutes les 4 h + cloxacilline 2 g toutes les 4 h + gentamicine 3 mg/kg par jour ; allergie : vancomycine + gentamicine ; prothèse valvulaire ou usager de drogues : vancomycine + gentamicine (+ rifampicine si prothèse et staphylocoque)",
     "Adapter aux hémocultures : streptocoque sensible : benzylpénicilline ou ceftriaxone 2 g par jour pendant 4 semaines (2 semaines avec gentamicine dans les formes non compliquées) ; staphylocoque : cloxacilline 12 g par jour pendant 4 à 6 semaines (6 semaines + rifampicine + gentamicine 2 semaines si prothèse) ; entérocoque : ampicilline + ceftriaxone pendant 6 semaines",
+    "Relais oral possible (ESC 2023, essai POET) chez le patient stable : endocardite du cœur gauche à streptocoque, entérocoque, staphylocoque doré sensible à la méticilline ou staphylocoque à coagulase négative, après au moins 10 jours d'antibiotiques IV (et au moins 7 jours après une chirurgie valvulaire), apyrétique, sans abcès ; par 2 antibiotiques oraux de familles différentes adaptés au germe (par exemple streptocoque : amoxicilline + rifampicine ou linézolide ; staphylocoque sensible : linézolide ou moxifloxacine, associé à la rifampicine), sous surveillance rapprochée",
     "Surveillance : fièvre, hémocultures de contrôle, créatinine et audition sous gentamicine, CRP ; échographie de contrôle",
     "Traitement de l'insuffisance cardiaque ; pas d'anticoagulation initiée pour l'endocardite elle-même (risque hémorragique cérébral)",
     "Avis chirurgical (programmes humanitaires) si : insuffisance cardiaque par destruction valvulaire, infection non contrôlée (abcès, fièvre et hémocultures positives après 7 jours), grosse végétation (> 10 mm) avec embolie",
@@ -67241,7 +67242,7 @@
    ],
    "traitement": [
     "Accès : CTA (artéméther-luméfantrine ou autre CTA du PNLP), qui traite toutes les espèces et les infections mixtes ; ou chloroquine si l'espèce est sensible : 10 mg base/kg à J1 et J2, puis 5 mg/kg à J3 (total 25 mg/kg)",
-    "Prévention des rechutes (vivax, ovale) si G6PD normal : primaquine 0,25 à 0,5 mg/kg par jour pendant 14 jours (ou 0,5 mg/kg par jour pendant 7 jours), avec un repas ; pas pendant la grossesse ni l'allaitement d'un nourrisson de moins de 6 mois (ou de statut G6PD inconnu), ni avant 6 mois",
+    "Prévention des rechutes (vivax, ovale) si G6PD normal : primaquine à forte dose totale (7 mg/kg, OMS 2024) : 0,5 mg/kg par jour pendant 14 jours, ou 1 mg/kg par jour pendant 7 jours, avec un repas ; pas pendant la grossesse, ni chez le nourrisson de moins d'un mois, ni chez la femme qui allaite un nourrisson de moins d'un mois",
     "Déficit en G6PD modéré : primaquine 0,75 mg/kg une fois par semaine pendant 8 semaines sous surveillance (urines foncées, pâleur : arrêter)",
     "Femme enceinte : chloroquine 5 mg/kg par semaine (prophylaxie des rechutes) jusqu'à la fin de l'allaitement, puis primaquine",
     "P. malariae : CTA ou chloroquine, pas de primaquine",
