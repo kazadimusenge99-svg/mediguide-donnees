@@ -697,5 +697,76 @@
   ],
   "source": "ESC, 2023 Guidelines for the management of acute coronary syndromes, Eur Heart J 2023;44:3720-3826 : https://academic.oup.com/eurheartj/article/44/38/3720/7243210 ; STREAM-2 (demi-dose après 75 ans) : https://pubmed.ncbi.nlm.nih.gov/37439219/",
   "motif": "ESC 2023 : agent fibrino-spécifique (ténectéplase) préféré pour la thrombolyse, demi-dose chez le sujet âgé (STREAM-2)."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 9,
+  "champ": "traitement",
+  "valeur": [
+   "Fexinidazole oral 10 jours, stade 1 et stade 2 non sévère (leucocytes du LCR < 100/µl), à partir de 6 ans et 20 kg : 35 kg et plus : 1 800 mg par jour les jours 1 à 4 puis 1 200 mg les jours 5 à 10 ; 20 à 34 kg : 1 200 mg puis 600 mg",
+   "Fexinidazole : à prendre dans les 30 min après le repas principal, sous observation directe ; redonner la dose si vomissement dans les 30 min ; hospitaliser ou suivre de près (troubles psychiatriques, vomissements)",
+   "Stade 2 sévère (leucocytes > 100/µl), enfant de moins de 6 ans ou de moins de 20 kg au stade 2, et échec du fexinidazole : NECT ; nifurtimox 15 mg/kg par jour oral en 3 prises pendant 10 jours + éflornithine 400 mg/kg par jour IV en 2 perfusions de 2 h (toutes les 12 h) pendant 7 jours",
+   "Stade 1 chez l'enfant de moins de 6 ans ou de moins de 20 kg : pentamidine 4 mg/kg IM une fois par jour pendant 7 jours (patient allongé, glycémie et PA après l'injection)",
+   "Acoziborole (homologué en RDC en juin 2026) : traitement oral en dose unique (3 comprimés pris ensemble, en une seule fois), pour le stade 1 et le stade 2, y compris le stade 2 sévère, à partir de 12 ans et 40 kg ; selon la disponibilité et le protocole du programme national",
+   "Traitement des troubles associés : paludisme, déparasitage, nutrition, convulsions (diazépam, phénobarbital)",
+   "Suivi : contrôle clinique ; ponction lombaire de contrôle seulement en cas de réapparition des symptômes (rechute)",
+   "Le mélarsoprol et la suramine ne concernent que la forme à T. b. rhodesiense (Afrique de l'Est), absente de RDC"
+  ],
+  "source": "DNDi, la RDC approuve l'acoziborole (12 juin 2026) : https://dndi.org/press-releases/2026/drc-approves-use-acoziborole-breakthrough-one-day-oral-treatment-against-sleeping-sickness/ ; EMA, avis scientifique Acoziborole Winthrop : https://www.ema.europa.eu/node/274653",
+  "motif": "Homologation de l'acoziborole en RDC (juin 2026) : dose unique orale pour les deux stades chez l'adolescent de 12 ans et plus pesant au moins 40 kg et l'adulte."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 89,
+  "champ": "traitement",
+  "valeur": [
+   "Groupe A (ambulatoire) : repos, boissons abondantes (eau, SRO, jus, soupes : 2 à 3 litres par jour chez l'adulte), paracétamol (maximum 4 g par jour ; enfant 10 à 15 mg/kg toutes les 6 h) ou métamizole là où il est autorisé ; réhydratation orale selon un protocole (quantités et horaires écrits) ; PAS d'aspirine, d'ibuprofène, d'autres AINS, de corticoïdes ni d'injection IM ; revoir chaque jour jusqu'à 48 h après la fin de la fièvre, avec hématocrite et plaquettes si possible",
+   "Expliquer les signes d'alerte qui doivent faire revenir immédiatement, surtout quand la fièvre baisse",
+   "Groupe B, signes d'alerte : hospitaliser, hématocrite de départ, perfusion de cristalloïde (Ringer lactate ou sérum physiologique) 5 à 7 ml/kg/h pendant 1 à 2 h, puis 3 à 5 ml/kg/h pendant 2 à 4 h, puis 2 à 3 ml/kg/h, à adapter à l'hématocrite, à la diurèse (au moins 0,5 ml/kg/h) et à la clinique ; réduire progressivement sur 24 à 48 h",
+   "Groupe C, choc compensé : 5 à 10 ml/kg/h de cristalloïde pendant 1 h, réévaluer et diminuer progressivement ; choc avec hypotension : 20 ml/kg en 15 min, à répéter ; rester aux cristalloïdes (pas de colloïde, OMS 2025) ; guider les volumes par le temps de recoloration cutanée et les lactates, et par le test de lever de jambes passif en cas de doute dans le choc ; si l'hématocrite baisse et l'état reste instable : penser à une hémorragie cachée, transfuser (sang total frais 10 à 20 ml/kg ou culot 5 à 10 ml/kg)",
+   "Pas de transfusion de plaquettes préventive, même si les plaquettes sont basses, en l'absence de saignement grave",
+   "Surveillance du groupe B et C : pouls, PA, TRC, FR, diurèse toutes les 1 à 4 h, hématocrite toutes les 4 à 6 h, glycémie",
+   "Phase de récupération : arrêter les perfusions ; surcharge (essoufflement, crépitants) : furosémide si la PA est stable",
+   "Sortie : sans fièvre depuis 24 à 48 h sans antipyrétique, appétit revenu, diurèse correcte, hématocrite stable, plaquettes > 50 000 et en hausse",
+   "Déclarer les cas (surveillance des arboviroses)"
+  ],
+  "source": "OMS, WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (juillet 2025) : https://www.who.int/publications/i/item/9789240111110 ; https://www.who.int/news/item/10-07-2025-new-who-guidelines-for-clinical-management-of-arboviral-diseases--dengue--chikungunya--zika-and-yellow-fever",
+  "motif": "Première ligne directrice OMS sur les arboviroses (2025) : métamizole possible, réhydratation orale protocolisée, cristalloïdes plutôt que colloïdes, remplissage guidé par TRC et lactates."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 90,
+  "champ": "traitement",
+  "valeur": [
+   "Repos, hydratation, paracétamol (adulte 1 g toutes les 6 h) ; compresses froides sur les articulations",
+   "Phase aiguë : pas d'AINS (ibuprofène, diclofénac) ni d'aspirine, quelle que soit la gravité (OMS 2025 : contre-indiqués dans toute arbovirose aiguë, la dengue pouvant coexister) ; paracétamol ou métamizole ; pas de corticoïde à la phase aiguë",
+   "Douleurs intenses : tramadol ou codéine en complément",
+   "Forme chronique : AINS en cures, kinésithérapie et exercices, corticoïdes de courte durée dans les formes inflammatoires ; arthrite persistante plus de 3 mois : avis rhumatologique (méthotrexate, hydroxychloroquine)",
+   "Accouchement pendant la phase fébrile de la mère (de 4 jours avant à 2 jours après) : risque de transmission ; surveiller le nouveau-né pendant 7 jours (hospitalisation au moindre signe)",
+   "Moustiquaire pour le malade pendant la fièvre (éviter la transmission)",
+   "Déclarer les cas groupés"
+  ],
+  "source": "OMS, WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (juillet 2025) : https://www.who.int/publications/i/item/9789240111110 ; https://www.who.int/news/item/10-07-2025-new-who-guidelines-for-clinical-management-of-arboviral-diseases--dengue--chikungunya--zika-and-yellow-fever",
+  "motif": "OMS 2025 : recommandation forte contre les AINS dans les arboviroses aiguës, quelle que soit la gravité ; corticoïdes déconseillés."
+ },
+ {
+  "date": "2026-12-08",
+  "cible": "pathologie",
+  "id": 70,
+  "champ": "traitement",
+  "valeur": [
+   "Pas de traitement antiviral : soins de support",
+   "Phase aiguë sans complication : repos, hydratation, paracétamol à dose modérée (maximum 2 à 3 g par jour chez l'adulte, toxicité hépatique) ; pas d'aspirine ni d'AINS",
+   "Traiter un paludisme associé",
+   "Isoler le malade sous moustiquaire pendant les 5 premiers jours de fièvre (le sang est infectant pour les moustiques)",
+   "Phase toxique (ictère, saignements, oligurie) : hospitaliser en soins intensifs si possible ; réhydratation IV prudente (Ringer lactate), glycémie toutes les 4 h et glucosé 10 % (hypoglycémie fréquente) ; vitamine K1 10 mg IV ; plasma frais congelé ; insuffisance hépatique : N-acétylcystéine IV (OMS 2025) ; pas de corticoïde ni d'immunoglobuline ; transfusion de plaquettes seulement en cas de saignement actif si troubles de la coagulation avec saignements ; transfusion si hémorragie ; oméprazole pour protéger l'estomac ; antiémétique",
+   "Insuffisance rénale : dialyse si disponible ; troubles de conscience : position latérale, protection des voies aériennes",
+   "Riposte : investigation, vaccination de masse de la population autour des cas confirmés"
+  ],
+  "source": "OMS, WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (juillet 2025) : https://www.who.int/publications/i/item/9789240111110 ; https://www.who.int/news/item/10-07-2025-new-who-guidelines-for-clinical-management-of-arboviral-diseases--dengue--chikungunya--zika-and-yellow-fever",
+  "motif": "OMS 2025 : N-acétylcystéine IV dans l'insuffisance hépatique de la fièvre jaune, pas de corticoïdes ni d'immunoglobulines, pas de transfusion de plaquettes préventive."
  }
 ]
