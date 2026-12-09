@@ -1,44 +1,25 @@
 {
- "dateActualites": "8 décembre 2026",
- "dateIsoActualites": "2026-12-08",
+ "dateActualites": "9 décembre 2026",
+ "dateIsoActualites": "2026-12-09",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · CONFÉRENCE MONDIALE À ABUJA",
-   "titre": "Antibiorésistance",
-   "lieu": "Abuja (Nigeria) · Afrique · RDC concernée",
-   "chiffre": "1 infection bactérienne sur 5 résistante aux antibiotiques dans la Région africaine (OMS, GLASS 2025)",
-   "texte": "Pour la première fois en Afrique, la 5e conférence ministérielle mondiale sur la résistance aux antimicrobiens se tient à Abuja du 6 au 8 décembre ; l'OMS y appelle les pays à passer des promesses aux actes, avec l'objectif de réduire de 10 % d'ici 2030 les décès liés à la résistance bactérienne.",
+   "etiquette": "SUJET DU JOUR · RAPPORT MONDIAL OMS",
+   "titre": "Paludisme : 10 ans après",
+   "lieu": "Monde · Afrique · RDC parmi les plus touchés",
+   "chiffre": "287 millions de cas et 634 000 décès en 2025 (Rapport mondial sur le paludisme 2026, OMS, 09/12/2026)",
+   "texte": "L'OMS publie ce 9 décembre son Rapport mondial sur le paludisme 2026, bilan de dix ans de Stratégie technique mondiale : les étapes fixées pour 2025 n'ont pas été atteintes à l'échelle mondiale, et le nombre estimé de décès continue d'augmenter.",
    "details": [
-    "Ouverte le 6 décembre à Abuja sur le thème « Une seule santé », la 5e conférence ministérielle mondiale sur la résistance aux antimicrobiens est la première organisée en Afrique ; le directeur général de l'OMS y a présenté le plan d'action mondial actualisé 2026-2036, lancé un panel indépendant sur les données probantes et appelé les pays à endosser le « Pacte d'Abuja », qui vise une baisse de 10 % des décès liés à la résistance bactérienne d'ici 2030, en regrettant que de nombreux plans nationaux restent sous-financés ou sur le papier",
-    "Les infections bactériennes résistantes causent directement plus d'un million de décès par an dans le monde (1,14 million en 2021, et 4,71 millions de décès associés) ; sans action, plus de 39 millions de décès leur seraient directement attribuables entre 2025 et 2050 (GRAM, The Lancet, 2024) ; selon l'Africa CDC, l'Afrique a le taux de mortalité associé le plus élevé au monde",
-    "Selon le rapport GLASS de l'OMS (octobre 2025), une infection bactérienne confirmée sur six dans le monde et environ une sur cinq dans la Région africaine résistait au traitement standard en 2023 ; en Afrique, plus de 70 % des E. coli et Klebsiella pneumoniae isolés étaient résistants aux céphalosporines de 3e génération (ceftriaxone), traitement de première intention, alors que seulement 27 des 47 pays de la Région ont transmis des données",
-    "En pratique : ne pas prescrire d'antibiotique pour un rhume, une bronchite aiguë ou une diarrhée aqueuse sans signe de gravité ; confirmer le paludisme par TDR avant de traiter une fièvre ; choisir d'abord les antibiotiques du groupe « Accès » de la classification AWaRe (amoxicilline, cotrimoxazole, doxycycline…), à la bonne dose et pour la durée la plus courte efficace",
-    "Devant une infection grave ou associée aux soins : faire hémocultures et prélèvements avant l'antibiotique quand c'est possible, réévaluer à 48-72 h et désescalader selon l'antibiogramme ; réserver méropénem et vancomycine aux situations prévues par la fiche ; retirer le cathéter ou la sonde infectés",
-    "Prévenir : hygiène des mains à chaque soin, asepsie, vaccination complète des enfants (pneumocoque, Hib, rougeole), eau potable ; décourager l'automédication et la vente d'antibiotiques sans ordonnance, et signaler tout échec thérapeutique au comité d'hygiène ou à la zone de santé"
-   ],
-   "couleur": "#4A148C",
-   "icone": "💊",
-   "pathologie": 185,
-   "source": "OMS, allocution d'ouverture du directeur général à la 5e conférence ministérielle mondiale sur la RAM, Abuja, 06/12/2026 (Vanguard, 12/2026) ; ministère fédéral de la Santé du Nigeria, site de la conférence ; OMS, Global antibiotic resistance surveillance report 2025, communiqué du 13/10/2025 ; GRAM, The Lancet, 2024 ; Africa CDC, déclarations à la conférence (12/2026)",
-   "pictogramme": "comprime"
-  },
-  {
-   "etiquette": "DEMAIN · RAPPORT OMS",
-   "titre": "Rapport sur le paludisme",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "282 millions de cas et 610 000 décès en 2024 (Rapport mondial sur le paludisme 2025, OMS, 04/12/2025)",
-   "texte": "L'OMS publie demain, 9 décembre, son Rapport mondial sur le paludisme 2026 ; l'édition précédente alertait déjà sur la résistance partielle aux dérivés de l'artémisinine en Afrique, une autre facette de la résistance aux antimicrobiens.",
-   "details": [
-    "La RDC fait partie des pays qui portent la plus lourde charge de paludisme au monde ; l'édition 2025 estimait que moustiquaires de nouvelle génération et vaccins avaient évité environ 170 millions de cas et un million de décès en 2024",
-    "Le rapport 2025 mettait en avant la résistance partielle à l'artémisinine confirmée ou suspectée dans plusieurs pays africains, qui menace l'efficacité des combinaisons thérapeutiques (CTA)",
-    "En pratique : confirmer toute fièvre par TDR ou goutte épaisse avant de traiter, traiter le paludisme simple par CTA à dose complète pendant 3 jours et vérifier l'observance",
-    "Rechercher les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, anémie sévère, incapacité de boire) : artésunate injectable sans délai puis relais oral",
-    "Signaler tout échec thérapeutique (fièvre ou parasitémie persistante après un traitement bien pris) et promouvoir moustiquaires imprégnées, TPI chez la femme enceinte, CPS et vaccination antipaludique de l'enfant"
+    "Selon le rapport publié aujourd'hui, le paludisme a causé environ 287 millions de cas et 634 000 décès dans le monde en 2025 ; l'édition précédente estimait 282 millions de cas et 610 000 décès pour 2024, dont environ 95 % dans la Région africaine",
+    "Le rapport dresse le bilan de dix ans de Stratégie technique mondiale 2016-2030 : les étapes de 2025 ont été manquées au niveau mondial ; seuls 25 des 93 pays concernés ont atteint l'objectif de réduction de l'incidence et 36 celui de la mortalité ; il fait aussi le point sur le financement et sur les menaces biologiques, dont la résistance aux antipaludiques et aux insecticides",
+    "La RDC fait partie des pays qui portent la plus lourde charge mondiale ; dans la Région africaine, les enfants de moins de 5 ans représentaient environ trois quarts des décès (rapport 2025) : toute fièvre de l'enfant est une urgence diagnostique",
+    "En pratique : confirmer toute fièvre par TDR ou goutte épaisse avant de traiter ; paludisme simple = CTA à dose complète pendant 3 jours, première dose prise devant le soignant, et vérification de l'observance",
+    "Rechercher les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, prostration, anémie sévère, incapacité de boire, ictère) : artésunate injectable sans délai (ou artésunate rectal avant transfert chez l'enfant), puis relais par CTA ; signaler tout échec thérapeutique (fièvre ou parasitémie persistante malgré un traitement bien pris)",
+    "Prévenir : moustiquaires imprégnées pour toute la famille, TPI à la SP chez la femme enceinte dès le 2e trimestre, chimioprévention saisonnière là où elle est prévue et vaccination antipaludique de l'enfant selon le calendrier national"
    ],
    "couleur": "#4E342E",
    "icone": "🦟",
    "pathologie": 1,
-   "source": "OMS, page du Rapport mondial sur le paludisme 2026 (sortie annoncée le 09/12/2026) ; OMS, Rapport mondial sur le paludisme 2025 et communiqué du 04/12/2025",
+   "source": "OMS, World malaria report 2026: ten years of progress and challenges towards the targets of the global technical strategy, 09/12/2026 (notice IRIS) ; OMS, Rapport mondial sur le paludisme 2025, 04/12/2025",
    "pictogramme": "moustique"
   },
   {
@@ -48,7 +29,7 @@
    "chiffre": "12 758 cas confirmés et 6 332 décès (INSP, bulletin n°205, 05/12/2026)",
    "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, dépasse 12 700 cas confirmés et 6 300 décès ; le 5 décembre, l'INSP a encore notifié 90 nouveaux cas confirmés et 43 décès en 24 heures, tandis que les combats freinent la riposte.",
    "details": [
-    "Bilan au 5 décembre (INSP, bulletin n°205 ; CDC) : 12 758 cas confirmés, dont 90 nouveaux cas et 43 nouveaux décès en 24 heures, et 6 332 décès ; au 2 décembre (OMS, bulletin du 04/12/2026), 69 zones de santé de 8 provinces étaient touchées, avec une létalité de 49,5 % et un suivi des contacts à 80,3 % ; l'Ituri reste l'épicentre, suivi du Nord-Kivu ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
+    "Bilan au 5 décembre (INSP, bulletin n°205 ; CDC) : 12 758 cas confirmés, dont 90 nouveaux cas et 43 nouveaux décès en 24 heures, et 6 332 décès ; au 2 décembre (OMS, bulletin du 04/12/2026), 69 zones de santé de 8 provinces étaient touchées, avec une létalité de 49,5 % et un suivi des contacts à 80,3 % ; l'Ituri reste l'épicentre, suivi du Nord-Kivu : selon les données communiquées le 7 décembre, ces deux provinces concentrent 94,1 % des cas notifiés au cours des 21 derniers jours ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
     "Le 6 décembre, le directeur général de l'OMS a annoncé que deux hommes qui transportaient du matériel de riposte avaient été tués dans une attaque armée, et que les combats en Ituri, dans le Haut-Uele et au Nord-Kivu, où se concentrent la plupart des nouveaux cas, font dérailler la riposte ; la semaine précédente, l'OMS avait dû évacuer ou réaffecter 31 membres de son personnel coupés de sept zones de santé de l'Ituri ; l'INSP a encore notifié 51 nouveaux cas confirmés et 31 décès le 4 décembre",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
     "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
@@ -58,7 +39,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bulletin n°205 du 05/12/2026 ; CDC, Ebola Outbreak: Current Situation (données au 05/12/2026) ; OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026",
+   "source": "INSP, bulletin n°205 du 05/12/2026 ; CDC, Ebola Outbreak: Current Situation (données au 05/12/2026) ; OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026 ; données communiquées le 07/12/2026 (Benin Web TV, 12/2026)",
    "pictogramme": "virus"
   },
   {
