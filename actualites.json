@@ -1,45 +1,62 @@
 {
- "dateActualites": "9 décembre 2026",
- "dateIsoActualites": "2026-12-09",
+ "dateActualites": "10 décembre 2026",
+ "dateIsoActualites": "2026-12-10",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · RAPPORT MONDIAL OMS",
-   "titre": "Paludisme : 10 ans après",
-   "lieu": "Monde · Afrique · RDC parmi les plus touchés",
-   "chiffre": "287 millions de cas et 634 000 décès en 2025 (Rapport mondial sur le paludisme 2026, OMS, 09/12/2026)",
-   "texte": "L'OMS publie ce 9 décembre son Rapport mondial sur le paludisme 2026, bilan de dix ans de Stratégie technique mondiale : les étapes fixées pour 2025 n'ont pas été atteintes à l'échelle mondiale, et le nombre estimé de décès continue d'augmenter.",
+   "etiquette": "SUJET DU JOUR · ESSAI DE PHASE 3 (CONGRÈS ASH 2026)",
+   "titre": "Drépanocytose : HIBISCUS",
+   "lieu": "Monde · RDC parmi les 3 pays les plus touchés",
+   "chiffre": "−27 % de crises vaso-occlusives sous étavopivat (essai HIBISCUS, ASH 2026, résumé LBA-2 publié le 07/12/2026)",
+   "texte": "L'essai de phase 3 HIBISCUS, retenu parmi les six résumés de dernière minute du congrès de l'American Society of Hematology (12-15 décembre), montre qu'un comprimé quotidien d'étavopivat réduit les crises douloureuses et augmente l'hémoglobine dans la drépanocytose ; ce médicament n'est pas encore homologué, mais l'hydroxyurée, disponible et peu coûteuse, reste sous-utilisée en RDC.",
    "details": [
-    "Selon le rapport publié aujourd'hui, le paludisme a causé environ 287 millions de cas et 634 000 décès dans le monde en 2025 ; l'édition précédente estimait 282 millions de cas et 610 000 décès pour 2024, dont environ 95 % dans la Région africaine",
-    "Le rapport dresse le bilan de dix ans de Stratégie technique mondiale 2016-2030 : les étapes de 2025 ont été manquées au niveau mondial ; seuls 25 des 93 pays concernés ont atteint l'objectif de réduction de l'incidence et 36 celui de la mortalité ; il fait aussi le point sur le financement et sur les menaces biologiques, dont la résistance aux antipaludiques et aux insecticides",
-    "La RDC fait partie des pays qui portent la plus lourde charge mondiale ; dans la Région africaine, les enfants de moins de 5 ans représentaient environ trois quarts des décès (rapport 2025) : toute fièvre de l'enfant est une urgence diagnostique",
-    "En pratique : confirmer toute fièvre par TDR ou goutte épaisse avant de traiter ; paludisme simple = CTA à dose complète pendant 3 jours, première dose prise devant le soignant, et vérification de l'observance",
-    "Rechercher les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, prostration, anémie sévère, incapacité de boire, ictère) : artésunate injectable sans délai (ou artésunate rectal avant transfert chez l'enfant), puis relais par CTA ; signaler tout échec thérapeutique (fièvre ou parasitémie persistante malgré un traitement bien pris)",
-    "Prévenir : moustiquaires imprégnées pour toute la famille, TPI à la SP chez la femme enceinte dès le 2e trimestre, chimioprévention saisonnière là où elle est prévue et vaccination antipaludique de l'enfant selon le calendrier national"
+    "HIBISCUS a randomisé 385 patients de 12 à 65 ans entre étavopivat 400 mg par jour et placebo : sur 52 semaines, le taux annuel de crises vaso-occlusives a baissé de 27 % (rapport de taux 0,73) et le délai médian avant la première crise est passé de 20,9 à 38,4 semaines ; à 24 semaines, 48,7 % des patients traités contre 7,2 % sous placebo ont gagné plus de 1 g/dl d'hémoglobine, avec un bénéfice que les patients prennent ou non de l'hydroxyurée",
+    "L'étavopivat, activateur de la pyruvate kinase érythrocytaire (nouvelle classe), fera l'objet d'une demande d'homologation ; il n'est pas disponible en RDC et ne remplace pas les traitements validés",
+    "La drépanocytose touchait 7,74 millions de personnes dans le monde en 2021, avec environ 515 000 naissances d'enfants atteints par an ; la plupart naissent au Nigeria, en RDC et en Inde, et le nombre total de décès liés à la maladie est estimé à 376 000 par an (GBD 2021, The Lancet Haematology)",
+    "En pratique : dépister tôt (électrophorèse ou test rapide dès 6 semaines), puis pénicilline V jusqu'à au moins 5 ans, vaccins (pneumocoque, Hib, méningocoque), acide folique et prévention du paludisme (moustiquaire, chimioprévention selon le protocole national)",
+    "Proposer l'hydroxyurée à tous les enfants dès 9 mois et aux adultes symptomatiques (15 à 20 mg/kg par jour, augmentée par paliers, NFS tous les 1 à 3 mois, contraception) : elle est sûre et efficace en Afrique (essai REACH)",
+    "Urgences : fièvre ≥ 38,5 °C (ceftriaxone sans attendre), pâleur brutale ou grosse rate (séquestration), douleur thoracique ou SpO₂ basse (syndrome thoracique), déficit neurologique (AVC) ; crise douloureuse : antalgie dans les 30 minutes, hydratation et réchauffement"
    ],
-   "couleur": "#4E342E",
-   "icone": "🦟",
-   "pathologie": 1,
-   "source": "OMS, World malaria report 2026: ten years of progress and challenges towards the targets of the global technical strategy, 09/12/2026 (notice IRIS) ; OMS, Rapport mondial sur le paludisme 2025, 04/12/2025",
-   "pictogramme": "moustique"
+   "couleur": "#880E4F",
+   "icone": "🩸",
+   "pathologie": 32,
+   "source": "ASH 2026, résumé de dernière minute LBA-2 (HIBISCUS) publié le 07/12/2026 (Targeted Oncology, HCPLive, Hematology Advisor, 12/2026) ; Novo Nordisk, communiqué du 20/04/2026 ; GBD 2021 Sickle Cell Disease Collaborators, The Lancet Haematology, 06/2023 ; Commission du Lancet Haematology sur la drépanocytose, 2023",
+   "pictogramme": "goutte"
+  },
+  {
+   "etiquette": "DANS LE MONDE · JOURNÉE DE LA CSU (12 DÉCEMBRE)",
+   "titre": "Couverture santé",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "4,6 milliards de personnes sans accès complet aux services essentiels en 2023 (OMS et Banque mondiale, 06/12/2025)",
+   "texte": "La Journée de la couverture sanitaire universelle, le 12 décembre, rappelle que plus de la moitié de l'humanité n'a pas accès à tous les soins essentiels et que 2,1 milliards de personnes subissent des difficultés financières pour se soigner ; l'OMS doit publier ce jour-là un rapport sur le financement de la santé.",
+   "details": [
+    "Rapport mondial de suivi 2025 (OMS et Banque mondiale) : l'indice de couverture des services est passé de 54 à 71 sur 100 entre 2000 et 2023, mais 4,6 milliards de personnes restent sans couverture complète et 2,1 milliards font face à des difficultés financières pour se soigner, dont 1,6 milliard vivant dans la pauvreté ou poussées plus profondément dans la pauvreté",
+    "Les paiements directs restent le principal obstacle : un traitement interrompu faute d'argent (insuline, antihypertenseurs, antirétroviraux, CTA) coûte plus cher ensuite au patient et au système",
+    "En pratique : prescrire en DCI les médicaments de la liste nationale des médicaments essentiels, éviter les examens et produits non indispensables, et appliquer les protocoles de soins de santé primaires (PCIME, CPN, vaccination) qui traitent l'essentiel à faible coût",
+    "Orienter les patients vers les programmes gratuits (VIH, tuberculose, paludisme, vaccination, malnutrition) et vers les mutuelles de santé là où elles existent"
+   ],
+   "couleur": "#1A237E",
+   "icone": "🏥",
+   "pathologie": 77,
+   "source": "OMS et Banque mondiale, Tracking Universal Health Coverage: 2025 Global Monitoring Report, 06/12/2025 ; OMS, calendrier de la Journée de la couverture sanitaire universelle du 12/12/2026",
+   "pictogramme": "stethoscope"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : riposte attaquée",
-   "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "12 758 cas confirmés et 6 332 décès (INSP, bulletin n°205, 05/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante jamais enregistrée en RDC, dépasse 12 700 cas confirmés et 6 300 décès ; le 5 décembre, l'INSP a encore notifié 90 nouveaux cas confirmés et 43 décès en 24 heures, tandis que les combats freinent la riposte.",
+   "titre": "Ebola : appel à la trêve",
+   "lieu": "RDC · 69 zones de santé · 8 provinces · Ituri épicentre",
+   "chiffre": "12 888 cas confirmés et 6 416 décès (INSP, rapport de situation du 07/12/2026)",
+   "texte": "Devant le Conseil de sécurité le 9 décembre, le directeur général de l'OMS a réclamé des trêves d'au moins six mois dans les provinces touchées : la violence armée risque de rendre l'épidémie due au virus Bundibugyo presque impossible à contenir ; le chef de la MONUSCO a averti qu'elle pourrait dépasser celle d'Afrique de l'Ouest (2013-2016).",
    "details": [
-    "Bilan au 5 décembre (INSP, bulletin n°205 ; CDC) : 12 758 cas confirmés, dont 90 nouveaux cas et 43 nouveaux décès en 24 heures, et 6 332 décès ; au 2 décembre (OMS, bulletin du 04/12/2026), 69 zones de santé de 8 provinces étaient touchées, avec une létalité de 49,5 % et un suivi des contacts à 80,3 % ; l'Ituri reste l'épicentre, suivi du Nord-Kivu : selon les données communiquées le 7 décembre, ces deux provinces concentrent 94,1 % des cas notifiés au cours des 21 derniers jours ; l'OMS maintient l'urgence de santé publique de portée internationale (comité du 18/11/2026)",
-    "Le 6 décembre, le directeur général de l'OMS a annoncé que deux hommes qui transportaient du matériel de riposte avaient été tués dans une attaque armée, et que les combats en Ituri, dans le Haut-Uele et au Nord-Kivu, où se concentrent la plupart des nouveaux cas, font dérailler la riposte ; la semaine précédente, l'OMS avait dû évacuer ou réaffecter 31 membres de son personnel coupés de sept zones de santé de l'Ituri ; l'INSP a encore notifié 51 nouveaux cas confirmés et 31 décès le 4 décembre",
-    "Le vaccin ChAdOx1 BDBV est évalué dans l'essai de phase 2/3 TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo",
-    "L'insécurité en Ituri et au Nord-Kivu freine la riposte ; selon Oxfam (rapport du 02/12/2026), la dégradation des infrastructures d'eau et d'assainissement et la baisse des financements ont laissé deux mois d'avance à l'épidémie, et MSF a recensé 29 infections, dont 3 décès, parmi les personnes qu'elle a déployées ou soutenues",
+    "Bilan au 7 décembre (INSP) : 12 888 cas confirmés et 6 416 décès, létalité 49,8 %, 69 zones de santé de 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; l'Ituri (environ 8 460 cas) et le Nord-Kivu (environ 3 680 cas) concentrent l'essentiel des cas ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Le 9 décembre au Conseil de sécurité, le Dr Tedros a demandé des trêves d'au moins six mois entre les parties au conflit dans toutes les provinces concernées ; James Swan, chef de la MONUSCO, a dénoncé les attaques contre les équipes de riposte et les structures de santé et estimé que l'épidémie « ne montre aucun signe de ralentissement » ; le 6 décembre, deux transporteurs de matériel de riposte ont été tués et sept zones de santé de l'Ituri restent pratiquement coupées de la riposte",
+    "Le vaccin ChAdOx1 BDBV est évalué dans l'essai TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo ; les capacités de prise en charge sont en cours d'extension",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
-    "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), triage à l'entrée de chaque structure, enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
+    "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bulletin n°205 du 05/12/2026 ; CDC, Ebola Outbreak: Current Situation (données au 05/12/2026) ; OMS, bulletin du 04/12/2026 (données au 02/12/2026) ; OMS, déclaration du directeur général du 06/12/2026 (STAT, Reuters/US News du 06/12/2026) ; CEPI, communiqué du 30/11/2026 ; OMS, comité d'urgence du 18/11/2026 ; Oxfam, rapport du 02/12/2026 ; données communiquées le 07/12/2026 (Benin Web TV, 12/2026)",
+   "source": "INSP, rapport de situation du 07/12/2026 (Xinhua, 10/12/2026) ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; Reporter.cd et Mediacongo du 09/12/2026 (James Swan) ; OMS, déclaration du directeur général du 06/12/2026 ; CDC, Ebola Outbreak: Current Situation (06/12/2026) ; CEPI, communiqué du 30/11/2026",
    "pictogramme": "virus"
   },
   {
