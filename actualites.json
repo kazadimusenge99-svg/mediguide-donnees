@@ -1,53 +1,34 @@
 {
- "dateActualites": "11 décembre 2026",
- "dateIsoActualites": "2026-12-11",
+ "dateActualites": "12 décembre 2026",
+ "dateIsoActualites": "2026-12-12",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · NOUVEAU RAPPORT DE L'OMS",
-   "titre": "Eau et hygiène : vital",
-   "lieu": "Monde · 183 pays · moitié des décès en contexte fragile",
-   "chiffre": "1,2 million de décès liés à l'eau, à l'assainissement et à l'hygiène insalubres en 2023 ; 3,8 millions de vies sauvées depuis 2000 (OMS, 08/12/2026)",
-   "texte": "Le nouveau rapport de l'OMS sur la charge de morbidité liée à l'eau, à l'assainissement et à l'hygiène (2000-2023) montre que les progrès ont presque divisé par deux ces décès, mais qu'ils ralentissent depuis 2015 ; la diarrhée en représente plus des deux tiers, et les enfants de moins de 5 ans un tiers.",
+   "etiquette": "SUJET DU JOUR · JOURNÉE DE LA COUVERTURE SANITAIRE UNIVERSELLE",
+   "titre": "Santé : l'écart x300",
+   "lieu": "Monde · pays à faible revenu dont la RDC",
+   "chiffre": "9 dollars de dépenses publiques de santé par habitant dans les pays à faible revenu contre 2 814 dans les pays riches en 2024 (OMS, 11/12/2026)",
+   "texte": "Pour la Journée de la couverture sanitaire universelle, ce 12 décembre, l'OMS publie son rapport « State of Health Financing Globally 2026 » : les gouvernements des pays riches dépensent plus de 300 fois plus pour la santé par habitant que ceux des pays à faible revenu, alors que l'aide extérieure recule.",
    "details": [
-    "Rapport « Burden of disease from unsafe drinking-water, sanitation and hygiene: levels and trends, 2000–2023 » (183 pays), publié le 8 décembre avant la conférence des Nations unies sur l'eau d'Abou Dhabi : l'amélioration de l'eau, de l'assainissement et de l'hygiène a évité environ 3,8 millions de décès depuis 2000, dont 285 000 en 2023, et les décès associés ont baissé de 49 %",
-    "En 2023, l'eau, l'assainissement et l'hygiène insalubres ont encore causé environ 1,2 million de décès : 69 % par diarrhée et 29 % par infections respiratoires ; un décès sur trois concerne un enfant de moins de 5 ans et environ la moitié survient dans des contextes fragiles (conflits, épidémies, urgences), comme l'est de la RDC",
-    "Ce qui est nouveau : l'OMS alerte sur le ralentissement des progrès depuis 2015 et rappelle qu'ils résultent d'investissements et de choix politiques ; en RDC, ces conditions alimentent à la fois la diarrhée de l'enfant, le choléra, la fièvre typhoïde et les infections associées aux soins",
-    "En pratique devant une diarrhée aiguë : évaluer la déshydratation (plans A, B, C), SRO à faible osmolarité, zinc 10 à 14 jours chez l'enfant, poursuite de l'allaitement et de l'alimentation ; antibiotique seulement en cas de dysenterie, de choléra grave ou de parasite confirmé ; dépister la malnutrition",
-    "Prévention à chaque consultation : lavage des mains au savon (après les toilettes, avant de cuisiner et de nourrir l'enfant), traitement de l'eau à domicile (chloration ou ébullition), stockage dans un récipient couvert, latrines, allaitement exclusif jusqu'à 6 mois et vaccination contre le rotavirus et la rougeole",
-    "Dans la structure de santé : points d'eau et de lavage des mains fonctionnels, solutions chlorées (0,05 % et 0,5 %), gestion des déchets et des excrétas ; notifier sans délai toute diarrhée aqueuse aiguë sévère de l'adulte (suspicion de choléra)"
-   ],
-   "couleur": "#01579B",
-   "icone": "🚰",
-   "pathologie": 18,
-   "source": "OMS, rapport « Burden of disease from unsafe drinking-water, sanitation and hygiene: levels and trends, 2000–2023 » et communiqué du 08/12/2026 (Health Policy Watch, News Agency of Nigeria, Democrata, Cameroun24, 08/12/2026)",
-   "pictogramme": "savon"
-  },
-  {
-   "etiquette": "DANS LE MONDE · JOURNÉE DE LA CSU (DEMAIN)",
-   "titre": "Couverture santé",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "4,6 milliards de personnes sans accès complet aux services essentiels en 2023 (OMS et Banque mondiale, 06/12/2025)",
-   "texte": "La Journée de la couverture sanitaire universelle, demain 12 décembre, rappelle que plus de la moitié de l'humanité n'a pas accès à tous les soins essentiels et que 2,1 milliards de personnes subissent des difficultés financières pour se soigner ; l'OMS doit publier ce jour-là son rapport sur le financement de la santé dans le monde (State of Health Financing Globally 2026).",
-   "details": [
-    "Rapport mondial de suivi 2025 (OMS et Banque mondiale) : l'indice de couverture des services est passé de 54 à 71 sur 100 entre 2000 et 2023, mais 4,6 milliards de personnes restent sans couverture complète et 2,1 milliards font face à des difficultés financières pour se soigner, dont 1,6 milliard vivant dans la pauvreté ou poussées plus profondément dans la pauvreté",
-    "Les paiements directs restent le principal obstacle : un traitement interrompu faute d'argent (insuline, antihypertenseurs, antirétroviraux, CTA) coûte plus cher ensuite au patient et au système",
-    "En pratique : prescrire en DCI les médicaments de la liste nationale des médicaments essentiels, éviter les examens et produits non indispensables, et appliquer les protocoles de soins de santé primaires (PCIME, CPN, vaccination) qui traitent l'essentiel à faible coût",
-    "Orienter les patients vers les programmes gratuits (VIH, tuberculose, paludisme, vaccination, malnutrition) et vers les mutuelles de santé là où elles existent"
+    "Rapport « State of Health Financing Globally 2026 : Divergence in health financing — UHC in the balance », présenté au Forum de haut niveau sur la couverture sanitaire universelle de Tokyo (OMS, Banque mondiale et Japon) : en 2024, les dépenses publiques de santé atteignaient en moyenne 2 814 dollars par habitant dans les pays à revenu élevé contre 9 dollars dans les pays à faible revenu",
+    "Ce qui est nouveau : l'OMS alerte sur une divergence croissante, aggravée par les coupes récentes de l'aide au développement, et rappelle que l'allocation et l'utilisation efficaces de budgets limités deviennent décisives ; plus de la moitié de la population mondiale n'a pas accès aux services essentiels et plus de 2,1 milliards de personnes subissent des difficultés financières dues aux paiements directs",
+    "Thème de la journée 2026 : « des soins abordables, ici et maintenant » ; en RDC, où une grande partie des soins est payée directement par les ménages, un traitement interrompu faute d'argent (antihypertenseurs, insuline, antirétroviraux, CTA, antituberculeux) entraîne des complications plus coûteuses",
+    "En pratique : prescrire en DCI les médicaments de la liste nationale des médicaments essentiels, éviter examens et produits non indispensables, privilégier les associations à dose fixe et les traitements de longue durée pour les maladies chroniques, et appliquer les protocoles de soins primaires (PCIME, CPN, vaccination, TDR avant tout antipaludique)",
+    "Orienter systématiquement vers les programmes gratuits (VIH, tuberculose, paludisme, vaccination, malnutrition, planification familiale) et vers les mutuelles de santé ou la gratuité de la maternité et du nouveau-né là où elles s'appliquent ; demander au patient s'il peut payer son traitement avant qu'il ne l'abandonne"
    ],
    "couleur": "#1A237E",
    "icone": "🏥",
    "pathologie": 77,
-   "source": "OMS et Banque mondiale, Tracking Universal Health Coverage: 2025 Global Monitoring Report, 06/12/2025 ; OMS, calendrier de la Journée de la couverture sanitaire universelle du 12/12/2026",
+   "source": "OMS, rapport « State of Health Financing Globally 2026 » et communiqué du 11/12/2026 ; OMS, Forum de haut niveau sur la couverture sanitaire universelle 2026 (Tokyo, 12/12/2026)",
    "pictogramme": "stethoscope"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : appel à la trêve",
+   "titre": "Ebola : 13 000 cas",
    "lieu": "RDC · 69 zones de santé · 8 provinces · Ituri épicentre",
-   "chiffre": "12 888 cas confirmés et 6 416 décès (INSP, rapport de situation du 07/12/2026)",
-   "texte": "Devant le Conseil de sécurité le 9 décembre, le directeur général de l'OMS a réclamé des trêves d'au moins six mois dans les provinces touchées : la violence armée risque de rendre l'épidémie due au virus Bundibugyo presque impossible à contenir ; le chef de la MONUSCO a averti qu'elle pourrait dépasser celle d'Afrique de l'Ouest (2013-2016).",
+   "chiffre": "Plus de 13 000 cas confirmés et plus de 6 400 décès (autorités congolaises, AFP, 11/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, a franchi le cap des 13 000 cas confirmés ; le 9 décembre, le directeur général de l'OMS a réclamé au Conseil de sécurité des trêves d'au moins six mois dans les provinces touchées.",
    "details": [
-    "Bilan au 7 décembre (INSP) : 12 888 cas confirmés et 6 416 décès, létalité 49,8 %, 69 zones de santé de 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; l'Ituri (environ 8 460 cas) et le Nord-Kivu (environ 3 680 cas) concentrent l'essentiel des cas ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Bilan : plus de 13 000 cas confirmés et plus de 6 400 décès selon les autorités congolaises (AFP, 11/12/2026) ; l'ECDC compte 12 956 cas confirmés et 6 445 décès au 8 décembre, létalité proche de 50 % ; 69 zones de santé sur 178 dans 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; l'Ituri reste l'épicentre (8 341 cas confirmés, 66 % des cas) ; l'OMS maintient l'urgence de santé publique de portée internationale",
     "Le 9 décembre au Conseil de sécurité, le Dr Tedros a demandé des trêves d'au moins six mois entre les parties au conflit dans toutes les provinces concernées ; James Swan, chef de la MONUSCO, a dénoncé les attaques contre les équipes de riposte et les structures de santé et estimé que l'épidémie « ne montre aucun signe de ralentissement » ; le 6 décembre, deux transporteurs de matériel de riposte ont été tués et sept zones de santé de l'Ituri restent pratiquement coupées de la riposte",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo ; les capacités de prise en charge sont en cours d'extension",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -56,7 +37,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, rapport de situation du 07/12/2026 (Xinhua, 10/12/2026) ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; Reporter.cd et Mediacongo du 09/12/2026 (James Swan) ; OMS, déclaration du directeur général du 06/12/2026 ; CDC, Ebola Outbreak: Current Situation (06/12/2026) ; CEPI, communiqué du 30/11/2026",
+   "source": "Autorités congolaises (AFP/Boursorama, 11/12/2026) ; ECDC, point épidémiologique (données au 08/12/2026) ; Africa CDC, point de situation (données au 07/12/2026) ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; CEPI, communiqué du 30/11/2026",
    "pictogramme": "virus"
   },
   {
