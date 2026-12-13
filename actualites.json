@@ -1,34 +1,34 @@
 {
- "dateActualites": "12 décembre 2026",
- "dateIsoActualites": "2026-12-12",
+ "dateActualites": "13 décembre 2026",
+ "dateIsoActualites": "2026-12-13",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · JOURNÉE DE LA COUVERTURE SANITAIRE UNIVERSELLE",
-   "titre": "Santé : l'écart x300",
-   "lieu": "Monde · pays à faible revenu dont la RDC",
-   "chiffre": "9 dollars de dépenses publiques de santé par habitant dans les pays à faible revenu contre 2 814 dans les pays riches en 2024 (OMS, 11/12/2026)",
-   "texte": "Pour la Journée de la couverture sanitaire universelle, ce 12 décembre, l'OMS publie son rapport « State of Health Financing Globally 2026 » : les gouvernements des pays riches dépensent plus de 300 fois plus pour la santé par habitant que ceux des pays à faible revenu, alors que l'aide extérieure recule.",
+   "etiquette": "SUJET DU JOUR · NOUVELLE ÉTUDE DU LANCET",
+   "titre": "Mal de dos : 635 M",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "635 millions de personnes atteintes de lombalgie en 2023 (GBD, The Lancet Rheumatology, Euronews, 08/12/2026)",
+   "texte": "Une nouvelle analyse de la charge mondiale de morbidité publiée dans The Lancet Rheumatology confirme que la lombalgie reste la première cause d'incapacité dans le monde, avec environ 635 millions de personnes touchées, davantage de femmes que d'hommes.",
    "details": [
-    "Rapport « State of Health Financing Globally 2026 : Divergence in health financing — UHC in the balance », présenté au Forum de haut niveau sur la couverture sanitaire universelle de Tokyo (OMS, Banque mondiale et Japon) : en 2024, les dépenses publiques de santé atteignaient en moyenne 2 814 dollars par habitant dans les pays à revenu élevé contre 9 dollars dans les pays à faible revenu",
-    "Ce qui est nouveau : l'OMS alerte sur une divergence croissante, aggravée par les coupes récentes de l'aide au développement, et rappelle que l'allocation et l'utilisation efficaces de budgets limités deviennent décisives ; plus de la moitié de la population mondiale n'a pas accès aux services essentiels et plus de 2,1 milliards de personnes subissent des difficultés financières dues aux paiements directs",
-    "Thème de la journée 2026 : « des soins abordables, ici et maintenant » ; en RDC, où une grande partie des soins est payée directement par les ménages, un traitement interrompu faute d'argent (antihypertenseurs, insuline, antirétroviraux, CTA, antituberculeux) entraîne des complications plus coûteuses",
-    "En pratique : prescrire en DCI les médicaments de la liste nationale des médicaments essentiels, éviter examens et produits non indispensables, privilégier les associations à dose fixe et les traitements de longue durée pour les maladies chroniques, et appliquer les protocoles de soins primaires (PCIME, CPN, vaccination, TDR avant tout antipaludique)",
-    "Orienter systématiquement vers les programmes gratuits (VIH, tuberculose, paludisme, vaccination, malnutrition, planification familiale) et vers les mutuelles de santé ou la gratuité de la maternité et du nouveau-né là où elles s'appliquent ; demander au patient s'il peut payer son traitement avant qu'il ne l'abandonne"
+    "Selon l'étude Global Burden of Disease publiée dans The Lancet Rheumatology, environ 635 millions de personnes souffraient de lombalgie en 2023, soit près de 8 % de la population mondiale ; la lombalgie représente 70,4 millions d'années vécues avec une incapacité, soit 7,1 % du total mondial, et le nombre de personnes atteintes pourrait atteindre 843 millions en 2050 avec le vieillissement et la croissance démographique",
+    "Les femmes sont les plus touchées (990 années vécues avec une incapacité pour 100 000 femmes contre 616 pour 100 000 hommes) ; environ un tiers de la charge est attribuable à trois facteurs modifiables : travail physiquement pénible (environ 16 %), surpoids et obésité (environ 12 %) et tabagisme (environ 12 %)",
+    "En pratique : chercher d'abord les drapeaux rouges (âge < 20 ans ou > 50 ans au premier épisode, douleur nocturne ou permanente, fièvre, amaigrissement, antécédent de cancer, VIH, tuberculose, gibbosité, faiblesse des jambes, troubles urinaires ou anesthésie en selle) : en RDC, penser au mal de Pott, à la brucellose, aux métastases (prostate, sein), au myélome et à la drépanocytose",
+    "Lombalgie commune sans drapeau rouge : pas d'examen complémentaire, rassurer (évolution favorable en 4 à 6 semaines), rester actif et éviter le repos au lit prolongé ; AINS de courte durée (ibuprofène 400 mg 3 fois par jour pendant 5 à 7 jours, avec les précautions habituelles), tramadol seulement quelques jours en cas de douleur sévère, pas de corticoïdes ni d'opioïdes au long cours",
+    "Lombalgie chronique (> 3 mois) : exercices structurés, marche, kinésithérapie quand elle est disponible, éducation et prise en compte du stress et des conditions de travail ; conseiller la perte de poids, l'arrêt du tabac et les bonnes postures pour porter les charges (agriculteurs, porteurs, creuseurs)"
    ],
-   "couleur": "#1A237E",
-   "icone": "🏥",
-   "pathologie": 77,
-   "source": "OMS, rapport « State of Health Financing Globally 2026 » et communiqué du 11/12/2026 ; OMS, Forum de haut niveau sur la couverture sanitaire universelle 2026 (Tokyo, 12/12/2026)",
-   "pictogramme": "stethoscope"
+   "couleur": "#4E342E",
+   "icone": "🦴",
+   "pathologie": 115,
+   "source": "The Lancet Rheumatology, analyse Global Burden of Disease sur la lombalgie (Euronews du 08/12/2026 ; ScienceAlert et ZME Science, décembre 2026 ; allAfrica du 12/12/2026)",
+   "pictogramme": "os"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
    "titre": "Ebola : 13 000 cas",
    "lieu": "RDC · 69 zones de santé · 8 provinces · Ituri épicentre",
-   "chiffre": "Plus de 13 000 cas confirmés et plus de 6 400 décès (autorités congolaises, AFP, 11/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, a franchi le cap des 13 000 cas confirmés ; le 9 décembre, le directeur général de l'OMS a réclamé au Conseil de sécurité des trêves d'au moins six mois dans les provinces touchées.",
+   "chiffre": "Plus de 13 000 cas confirmés et 6 495 décès (autorités congolaises, 11/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 13 000 cas confirmés et près de 6 500 décès ; plus de 80 nouveaux cas ont été notifiés en 24 heures et les violences freinent la riposte.",
    "details": [
-    "Bilan : plus de 13 000 cas confirmés et plus de 6 400 décès selon les autorités congolaises (AFP, 11/12/2026) ; l'ECDC compte 12 956 cas confirmés et 6 445 décès au 8 décembre, létalité proche de 50 % ; 69 zones de santé sur 178 dans 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; l'Ituri reste l'épicentre (8 341 cas confirmés, 66 % des cas) ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Bilan : plus de 13 000 cas confirmés et 6 495 décès selon les autorités sanitaires congolaises (11/12/2026), létalité proche de 50 % ; au 8 décembre, 12 957 cas confirmés, 3 584 guérisons et 1 073 patients en cours de prise en charge dans 69 zones de santé de 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; plus de 80 nouveaux cas et 50 décès en 24 heures selon ONU Info ; l'Ituri reste l'épicentre ; l'OMS maintient l'urgence de santé publique de portée internationale",
     "Le 9 décembre au Conseil de sécurité, le Dr Tedros a demandé des trêves d'au moins six mois entre les parties au conflit dans toutes les provinces concernées ; James Swan, chef de la MONUSCO, a dénoncé les attaques contre les équipes de riposte et les structures de santé et estimé que l'épidémie « ne montre aucun signe de ralentissement » ; le 6 décembre, deux transporteurs de matériel de riposte ont été tués et sept zones de santé de l'Ituri restent pratiquement coupées de la riposte",
     "Le vaccin ChAdOx1 BDBV est évalué dans l'essai TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo ; les capacités de prise en charge sont en cours d'extension",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -37,7 +37,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Autorités congolaises (AFP/Boursorama, 11/12/2026) ; ECDC, point épidémiologique (données au 08/12/2026) ; Africa CDC, point de situation (données au 07/12/2026) ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; CEPI, communiqué du 30/11/2026",
+   "source": "Autorités congolaises (AFP/Boursorama et Africa Radio, 11/12/2026) ; RTNC, bilan au 08/12/2026 ; ONU Info, décembre 2026 ; ECDC, point épidémiologique (données au 08/12/2026) ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; CEPI, communiqué du 30/11/2026",
    "pictogramme": "virus"
   },
   {
