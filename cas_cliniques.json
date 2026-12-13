@@ -1,449 +1,461 @@
 {
- "dateIsoCas": "2026-12-06",
+ "dateIsoCas": "2026-12-13",
  "casCliniques": [
   {
-   "id": "2026-12-06-palu-grave-anemie-severe-enfant",
-   "titre": "Pâleur extrême et respiration rapide chez une fillette de 2 ans fébrile",
-   "theme": "paludisme",
-   "niveau": "Niveau 2",
-   "presentation": "Fille de 2 ans, 10 kg, transférée d'un centre de santé du Sud-Ubangi pour une fièvre depuis 4 jours. Elle est très fatiguée et n'arrive plus à s'asseoir seule. Température 39,4 °C, FR 58/min avec respiration ample, FC 168/min, temps de recoloration 2 secondes, pâleur palmaire et conjonctivale intense, foie à 3 cm, rate à 2 cm. Pas de convulsions, elle répond à la voix. Périmètre brachial 13,6 cm, pas d'œdèmes. TDR paludisme positif.",
-   "etapes": [
-    {
-     "info": "Hémoglobine 3,8 g/dl, glycémie capillaire 4,8 mmol/l (87 mg/dl). Un donneur compatible est disponible.",
-     "question": "Quelle prise en charge débuter immédiatement ?",
-     "options": [
-      "Quinine en dose de charge 20 mg/kg dans du glucosé 5 %, sans transfusion tant que l'enfant est consciente",
-      "Artésunate 30 mg IV (3 mg/kg) à H0, H12 et H24 puis une fois par jour, et transfusion de sang total 20 ml/kg (200 ml) ou de culot globulaire 10 ml/kg (100 ml) en 3 à 4 h",
-      "Artésunate 24 mg IV (2,4 mg/kg) et remplissage rapide par Ringer lactate 20 ml/kg pour corriger la respiration rapide",
-      "Artésunate-amodiaquine par voie orale pendant 3 jours et fer à forte dose"
-     ],
-     "bonne": 1,
-     "explication": "Paludisme grave (prostration, anémie sévère, détresse respiratoire par acidose). L'artésunate est le traitement de référence ; chez l'enfant de moins de 20 kg, la dose est de 3 mg/kg (et non 2,4 mg/kg), soit 30 mg à 10 kg, à H0, H12, H24 puis une fois par jour. Une hémoglobine inférieure à 4 g/dl impose une transfusion (de même qu'une Hb < 6 g/dl avec détresse respiratoire, choc ou forte parasitémie) : sang total 20 ml/kg ou culot 10 ml/kg. La respiration ample traduit l'acidose liée à l'anémie, pas une déshydratation : le remplissage rapide est dangereux. La quinine n'est plus qu'un dernier recours."
-    },
-    {
-     "info": "La transfusion est en cours. Une infirmière propose d'ajouter une perfusion de sérum physiologique 20 ml/kg « pour soutenir le cœur ».",
-     "question": "Comment conduire les liquides et la surveillance ?",
-     "options": [
-      "Accepter : un bolus de 20 ml/kg améliore la perfusion des organes dans le paludisme grave",
-      "Donner du furosémide systématiquement avant toute transfusion, puis un bolus de sérum physiologique",
-      "Perfuser du glucosé 5 % à 150 ml/kg par jour pour prévenir l'hypoglycémie",
-      "Refuser le bolus : pas de remplissage rapide en dehors d'un choc ; après la transfusion, liquides d'entretien seulement (environ 3 à 4 ml/kg/h, alimentation dès que possible), surveillance de la FR, de la FC, des crépitants et du foie toutes les 15 minutes pendant la transfusion, glycémie toutes les 4 h"
-     ],
-     "bonne": 3,
-     "explication": "Dans le paludisme grave de l'enfant, le remplissage rapide augmente la mortalité (œdème pulmonaire, insuffisance cardiaque), sauf choc avéré. Les apports se limitent aux besoins d'entretien. Pendant la transfusion, on recherche les signes de surcharge (FR et FC qui montent, crépitants, foie qui grossit) : ralentir et donner alors du furosémide 1 mg/kg IV. Le furosémide n'est pas systématique. La glycémie est surveillée toutes les 4 h car l'hypoglycémie est fréquente."
-    },
-    {
-     "info": "Après 24 heures et 3 doses d'artésunate, l'enfant est consciente, s'assoit, mange et boit. Hb 7,6 g/dl.",
-     "question": "Que prescrire maintenant ?",
-     "options": [
-      "Relais par une CTA complète de 3 jours : artéméther-luméfantrine 20/120 mg, 1 comprimé par prise (5 à 14 kg), 6 prises (H0, H8, puis matin et soir les jours 2 et 3), avec du lait ou un aliment gras",
-      "Arrêter tout antipaludique : 3 doses d'artésunate suffisent",
-      "Artésunate par voie orale seul pendant 7 jours",
-      "Sulfadoxine-pyriméthamine en dose unique"
-     ],
-     "bonne": 0,
-     "explication": "Après au moins 24 h d'artésunate parentéral, dès que la voie orale est possible, le relais par une CTA complète de 3 jours est obligatoire pour éliminer les parasites et éviter la recrudescence. L'artésunate seul (monothérapie) favorise les résistances. À 10 kg : artéméther-luméfantrine 1 comprimé par prise, 6 prises au total. La sulfadoxine-pyriméthamine n'est pas un traitement curatif du paludisme en RDC."
-    },
-    {
-     "info": "La fillette sort à J4. Hb 7,9 g/dl, pas de fièvre.",
-     "question": "Quel suivi organiser ?",
-     "options": [
-      "Transfuser de nouveau avant la sortie pour atteindre 10 g/dl",
-      "Aucun contrôle nécessaire si l'enfant est apyrétique",
-      "Contrôler l'hémoglobine à J7, J14 et J28 (hémolyse retardée possible après artésunate), consulter en urgence en cas de pâleur, d'urines foncées ou de fièvre, dormir sous moustiquaire imprégnée ; supplémentation en fer et acide folique et déparasitage selon le protocole national une fois l'épisode traité",
-      "Fer injectable immédiatement pour accélérer la correction de l'anémie"
-     ],
-     "bonne": 2,
-     "explication": "Une hémolyse retardée peut survenir 1 à 4 semaines après l'artésunate injectable : l'hémoglobine est contrôlée à J7, J14 et J28. Une nouvelle transfusion n'est pas indiquée chez un enfant stable avec Hb à 7,9 g/dl. L'anémie post-palustre se corrige avec une supplémentation orale et la prévention des réinfections (moustiquaire, chimioprévention selon le programme national). Le fer injectable n'a pas sa place ici."
-    }
-   ],
-   "conclusion": "L'anémie sévère est une forme fréquente et mortelle de paludisme grave chez le jeune enfant en RDC. Artésunate 3 mg/kg chez l'enfant de moins de 20 kg, transfusion si Hb < 4 g/dl (ou < 6 g/dl avec signes de gravité), pas de remplissage rapide, relais par une CTA complète et contrôle de l'hémoglobine jusqu'à J28.",
-   "pathologie": 2,
-   "source": "OMS, Lignes directrices sur le paludisme (2025) ; OMS, Prise en charge du paludisme grave, manuel pratique ; Soins hospitaliers pédiatriques, OMS (Pocket book) ; PNLP RDC"
-  },
-  {
-   "id": "2026-12-06-mpox-enfant-kasai-contacts",
-   "titre": "Éruption pustuleuse et ganglions chez un enfant de 6 ans au Kasaï",
+   "id": "2026-12-13-ebola-survivant-uveite-sperme",
+   "titre": "Œil rouge et douloureux chez un survivant d'Ebola sorti du centre de traitement il y a 7 semaines",
    "theme": "epidemies",
    "niveau": "Niveau 1",
-   "presentation": "Garçon de 6 ans, 18 kg, amené au centre de santé de Tshikapa (Kasaï) pour une fièvre depuis 5 jours suivie d'une éruption. Il a des ganglions cervicaux et inguinaux douloureux. Environ 60 lésions vésiculo-pustuleuses ombiliquées, toutes au même stade, sur le visage, le tronc, les paumes et les plantes, et quelques ulcérations dans la bouche. Température 38,3 °C, FR 24/min, il boit mais mange peu à cause de la douleur buccale. Yeux normaux. Son grand frère a eu une éruption semblable il y a 2 semaines.",
+   "presentation": "Homme de 31 ans, 68 kg, habitant Bunia (Ituri). Il est sorti guéri d'un centre de traitement Ebola (maladie à virus Bundibugyo) il y a 7 semaines, avec son certificat de sortie. Il consulte au centre de santé pour des douleurs des genoux et des chevilles, une grande fatigue et, depuis 3 jours, un œil droit rouge et douloureux, une vision trouble et une gêne à la lumière. Température 36,9 °C, PA 122/78 mmHg, FC 76/min. Pas de saignement, pas de diarrhée. L'infirmier de garde hésite à le recevoir.",
    "etapes": [
     {
      "info": "",
-     "question": "Quelle est l'hypothèse principale et la conduite immédiate ?",
+     "question": "Comment l'accueillir au centre de santé ?",
      "options": [
-      "Varicelle : retour à domicile avec de l'aciclovir, sans autre mesure",
-      "Gale surinfectée : benzoate de benzyle et amoxicilline",
-      "Rougeole : vitamine A et vaccination des contacts",
-      "Cas suspect de mpox : isoler l'enfant, couvrir les lésions, notifier le cas, prélever 2 à 3 lésions pour PCR mpox, proposer un test VIH"
-     ],
-     "bonne": 3,
-     "explication": "Fièvre et adénopathies précédant une éruption vésiculo-pustuleuse au même stade, atteignant les paumes et les plantes, avec un contact intrafamilial : c'est la définition d'un cas suspect de mpox, endémique au Kasaï (clade I). Dans la varicelle, les lésions sont à des stades différents, plus centrales, avec peu de ganglions. Tout cas suspect est isolé, notifié et prélevé (écouvillon du liquide, du toit de la vésicule ou de la croûte) pour PCR. Le dépistage du VIH fait partie du bilan."
-    },
-    {
-     "info": "La PCR confirme un mpox de clade I. L'enfant boit, n'a pas de signe de déshydratation ni d'atteinte oculaire, son périmètre brachial est à 15 cm. La famille peut lui réserver une pièce.",
-     "question": "Quel traitement proposer ?",
-     "options": [
-      "Técovirimat pendant 14 jours pour raccourcir la maladie",
-      "Isolement à domicile jusqu'à la chute de toutes les croûtes ; paracétamol 15 mg/kg (250 mg) toutes les 6 h, bains de bouche à l'eau salée, aliments mous, SRO, lésions lavées à l'eau et au savon et gardées sèches sans les percer ; retour immédiat si l'enfant ne boit plus, si les lésions s'étendent ou s'infectent, ou si un œil devient rouge ou douloureux",
-      "Amoxicilline systématique pendant 7 jours pour prévenir la surinfection",
-      "Prednisolone 1 mg/kg par jour pour diminuer l'inflammation des lésions"
+      "Le renvoyer au centre de traitement Ebola et l'isoler comme un cas suspect",
+      "L'examiner normalement avec les précautions standard : un survivant sans fièvre ni nouveau symptôme évocateur n'est pas contagieux par les contacts ordinaires ; gants pour tout contact avec le sperme, le liquide oculaire ou d'autres liquides biologiques",
+      "Porter l'équipement de protection individuelle complet pour tout examen pendant 6 mois",
+      "Refuser la consultation tant que le certificat de sortie a moins de 3 mois"
      ],
      "bonne": 1,
-     "explication": "Le traitement du mpox repose sur les soins de support. Les essais PALM007 (en RDC) et STOMP n'ont pas montré de bénéfice du técovirimat sur la guérison des lésions : il n'est pas utilisé en routine. Les antibiotiques sont réservés aux surinfections avérées (cloxacilline ou amoxicilline-acide clavulanique), les corticoïdes sont à éviter. Un enfant qui boit, sans plus de 100 lésions, sans atteinte oculaire ni malnutrition, peut être isolé à domicile si une pièce séparée est possible, avec des signes de retour clairs. Il faut hospitaliser en cas de forme grave, d'enfant de moins de 5 ans fragile, de malnutrition ou d'isolement impossible."
+     "explication": "Un survivant muni de son certificat, sans fièvre ni signe de rechute, n'est pas un cas suspect et ne transmet pas le virus par les contacts de la vie courante. Le virus peut en revanche persister plusieurs mois dans des sites protégés du système immunitaire (testicules et sperme, œil, système nerveux central, lait maternel) : précautions standard et gants pour tout contact avec ces liquides. La stigmatisation et le refus de soins sont fréquents et dangereux. Une fièvre nouvelle ou des signes neurologiques imposeraient en revanche d'alerter l'équipe de riposte (rechute rare, par exemple une méningo-encéphalite)."
     },
     {
-     "info": "La mère, enceinte de 24 semaines, et une petite sœur de 8 mois vivent dans la même maison. Elles n'ont aucune lésion.",
-     "question": "Quelle conduite pour ces contacts ?",
+     "info": "Examen : rougeur autour de la cornée, pupille droite petite et peu réactive, acuité visuelle 3/10 à droite et 10/10 à gauche. Pas d'écoulement purulent.",
+     "question": "Quelle conduite tenir ?",
      "options": [
-      "Mettre toute la famille en quarantaine stricte pendant 40 jours",
-      "Donner du técovirimat préventif à la mère et au nourrisson",
-      "Les enregistrer comme contacts et les surveiller pendant 21 jours (température, apparition de lésions), limiter les contacts rapprochés avec le malade (un seul adulte soignant, lavage des mains, linge séparé), proposer la vaccination post-exposition selon la disponibilité et le protocole national, idéalement dans les 4 jours suivant le contact, et adresser la mère à un suivi prénatal rapproché",
-      "Attendre l'apparition de lésions avant toute mesure, la vaccination étant inutile après un contact"
+      "Collyre antibiotique et contrôle dans une semaine : c'est une conjonctivite",
+      "Collyre corticoïde prescrit sans examen spécialisé et sans contrôle",
+      "Évoquer une uvéite, complication fréquente chez les survivants : référer en urgence (dans les 24 h) vers un ophtalmologue informé du statut de survivant, qui confirmera le diagnostic et traitera (collyre corticoïde et collyre cycloplégique, par exemple atropine) ; tout geste intraoculaire se fait avec des précautions, car le virus peut persister dans l'humeur aqueuse",
+      "Atropine collyre seule et repos au lit à domicile"
      ],
      "bonne": 2,
-     "explication": "L'incubation du mpox peut aller jusqu'à 21 jours : les contacts sont suivis pendant cette période. La vaccination post-exposition (MVA-BN, utilisable chez la femme enceinte et, en situation d'épidémie, chez l'enfant selon l'OMS ; LC16m8 dès 1 an hors immunodépression) est plus efficace dans les 4 jours suivant le contact, mais reste utile jusqu'à 14 jours. La femme enceinte et le nourrisson sont à risque de forme grave et la grossesse expose à des pertes fœtales : il faut les éloigner autant que possible des soins au malade et assurer un suivi obstétrical. Il n'existe pas de quarantaine de 40 jours ni de traitement préventif par técovirimat."
-    }
-   ],
-   "conclusion": "Au Kasaï, toute fièvre avec adénopathies et éruption vésiculo-pustuleuse au même stade doit faire suspecter un mpox : isolement, notification, PCR et test VIH. Le traitement est symptomatique (sans técovirimat en routine), les contacts sont suivis 21 jours et vaccinés selon la disponibilité, avec une attention particulière à la femme enceinte et au jeune enfant.",
-   "pathologie": 64,
-   "source": "OMS, Prise en charge clinique et prévention et contrôle des infections pour le mpox (2025) ; OMS, position sur les vaccins contre le mpox (2024) ; essai PALM007 (NEJM, 2025) ; Programme national de lutte contre le mpox, RDC"
-  },
-  {
-   "id": "2026-12-06-vih-avance-tb-lam-iris",
-   "titre": "Toux, amaigrissement et VIH découvert chez un homme de 34 ans",
-   "theme": "vihtb",
-   "niveau": "Niveau 2",
-   "presentation": "Homme de 34 ans, 48 kg (60 kg il y a 3 mois), chauffeur à Kisangani, hospitalisé pour une toux depuis 6 semaines, des sueurs nocturnes et un amaigrissement. Le test VIH réalisé à l'admission est positif. Il marche seul. Température 38,2 °C, FR 24/min, FC 104/min, SpO₂ 95 %, PA 110/70. Muguet buccal, pas de céphalées ni de raideur de nuque. Il n'a jamais pris d'ARV.",
-   "etapes": [
+     "explication": "Œil rouge douloureux avec baisse de la vision, photophobie et petite pupille : uvéite antérieure jusqu'à preuve du contraire, et non conjonctivite (pas d'écoulement, baisse d'acuité). L'uvéite touche une part importante des survivants d'Ebola dans les mois suivant la sortie et peut mener à la cécité (synéchies, glaucome, cataracte) si elle n'est pas traitée rapidement. Le traitement (corticoïde local et cycloplégique) relève d'un examen à la lampe à fente qui élimine notamment une infection ; un corticoïde sans examen peut aggraver une kératite. Le virus a été retrouvé dans l'humeur aqueuse de survivants : précautions lors de toute ponction ou chirurgie de l'œil."
+    },
     {
-     "info": "Le taux de CD4 est de 85/mm³.",
-     "question": "Quels examens demander en priorité ?",
+     "info": "Il souhaite reprendre les rapports sexuels avec son épouse et demande si c'est sans risque.",
+     "question": "Que lui conseiller ?",
      "options": [
-      "TB-LAM urinaire et Xpert MTB/RIF Ultra sur crachat, antigène cryptococcique sérique (CD4 < 200)",
-      "Microscopie des crachats seule, et attendre le résultat avant tout autre bilan",
-      "Radiographie du thorax seule : elle suffit à poser le diagnostic de tuberculose",
-      "Culture des crachats et attendre 6 semaines le résultat avant de traiter"
+      "Aucune précaution : la PCR sanguine négative à la sortie prouve l'absence de virus",
+      "Préservatif pendant les 21 jours qui suivent la sortie seulement",
+      "Abstinence définitive",
+      "Préservatif à chaque rapport (et hygiène des mains après tout contact avec le sperme) jusqu'à 2 tests PCR du sperme consécutifs négatifs, à au moins une semaine d'intervalle, dans le programme de suivi des survivants ; sans test disponible, pendant au moins 12 mois après le début des symptômes"
+     ],
+     "bonne": 3,
+     "explication": "Le virus persiste dans le sperme bien après la guérison (plusieurs mois, parfois plus d'un an) et des transmissions sexuelles à l'origine de nouvelles chaînes ont été documentées. L'OMS recommande de proposer le dépistage du sperme dans le cadre du programme des survivants (premier test environ 3 mois après le début des symptômes, puis chaque mois) et les préservatifs jusqu'à 2 tests négatifs consécutifs, ou pendant au moins 12 mois à défaut de test. La période de 21 jours correspond au suivi des contacts, pas aux survivants. Le conseil se donne au couple, avec respect et sans stigmatiser."
+    },
+    {
+     "info": "Ses douleurs articulaires le gênent pour reprendre le travail aux champs ; il a perdu 7 kg et dort mal.",
+     "question": "Comment organiser son suivi ?",
+     "options": [
+      "Suivi d'au moins 12 mois dans le programme des survivants : antalgique pour les arthralgies (paracétamol 1 g toutes les 6 h, maximum 4 g par jour ; un AINS en cure courte est possible chez le survivant, l'interdiction concernant la phase aiguë de la maladie), contrôle ophtalmologique, recherche d'une baisse de l'audition, soutien nutritionnel, dépistage de la dépression et du stress post-traumatique, aide à la réinsertion",
+      "Aucun suivi : le certificat de guérison clôt la prise en charge",
+      "Corticothérapie orale systématique pour les douleurs articulaires",
+      "Vaccin rVSV-ZEBOV (Ervebo) pour prévenir une réinfection"
      ],
      "bonne": 0,
-     "explication": "Avec moins de 200 CD4, le patient a une maladie à VIH avancée. L'OMS recommande le TB-LAM urinaire (performant justement chez les patients très immunodéprimés) associé à un test moléculaire rapide (Xpert MTB/RIF Ultra) qui détecte aussi la résistance à la rifampicine. L'antigène cryptococcique sérique est systématique si CD4 < 200 : un résultat positif sans méningite impose un traitement préventif par fluconazole, et un résultat positif avec céphalées impose une ponction lombaire. La microscopie seule manque beaucoup de tuberculoses chez les patients VIH+."
-    },
-    {
-     "info": "TB-LAM positif ; Xpert : M. tuberculosis détecté, résistance à la rifampicine non détectée. Antigène cryptococcique négatif.",
-     "question": "Quel traitement antituberculeux prescrire ?",
-     "options": [
-      "RHZE 4 comprimés par jour pendant 2 mois puis RH 4 comprimés pendant 4 mois",
-      "Streptomycine injectable associée à RHZE pendant 2 mois",
-      "RHZE 3 comprimés par jour à jeun pendant 2 mois, puis RH 3 comprimés pendant 4 mois, avec pyridoxine 10 à 25 mg par jour",
-      "RHZE pendant 2 mois puis RH pendant 10 mois"
-     ],
-     "bonne": 2,
-     "explication": "Tuberculose pulmonaire sensible : 2 mois de RHZE puis 4 mois de RH, en comprimés à doses fixes selon le poids. De 40 à 54 kg : 3 comprimés par jour. La pyridoxine prévient la neuropathie liée à l'isoniazide chez le patient VIH+ et dénutri. La streptomycine n'a plus sa place dans le schéma de première ligne et la phase de continuation de 10 mois est réservée aux tuberculoses méningées et ostéo-articulaires."
-    },
-    {
-     "info": "Le traitement antituberculeux est bien toléré depuis 5 jours.",
-     "question": "Quand et comment débuter les antirétroviraux ?",
-     "options": [
-      "Attendre la fin des 6 mois de traitement antituberculeux pour éviter les interactions",
-      "Attendre 8 semaines comme pour une méningite tuberculeuse",
-      "Débuter le TLD seul, 1 comprimé par jour, le même jour que les antituberculeux",
-      "Dans les 2 semaines suivant le début du traitement antituberculeux : TLD 1 comprimé par jour + dolutégravir 50 mg 12 h plus tard (dolutégravir 2 fois par jour) pendant toute la durée de la rifampicine et 2 semaines après, avec cotrimoxazole 800/160 mg une fois par jour"
-     ],
-     "bonne": 3,
-     "explication": "En cas de tuberculose, l'OMS recommande de débuter les ARV dans les 2 semaines suivant le début du traitement antituberculeux, quel que soit le taux de CD4 (sauf méningite tuberculeuse : différer de 4 à 8 semaines). La rifampicine, inducteur enzymatique, diminue les concentrations de dolutégravir : on ajoute une dose de 50 mg de dolutégravir 12 h après le TLD, jusqu'à 2 semaines après l'arrêt de la rifampicine. Le cotrimoxazole prophylactique fait partie du paquet de soins de la maladie à VIH avancée."
-    },
-    {
-     "info": "Trois semaines après le début des ARV, alors qu'il allait mieux, il présente une nouvelle fièvre, des ganglions cervicaux augmentés de volume et une toux plus importante. Il prend tous ses médicaments.",
-     "question": "Quelle est la conduite à tenir ?",
-     "options": [
-      "Arrêter les ARV jusqu'à la fin du traitement antituberculeux",
-      "Penser à un syndrome inflammatoire de restauration immunitaire (IRIS) paradoxal : poursuivre ARV et antituberculeux, rechercher une autre cause (tuberculose résistante, autre infection, mauvaise observance) et, si les symptômes sont modérés à sévères, prednisolone 1,5 mg/kg par jour pendant 2 semaines puis 0,75 mg/kg par jour pendant 2 semaines",
-      "Conclure à un échec du traitement antituberculeux et ajouter deux nouveaux antituberculeux",
-      "Passer immédiatement à un traitement antirétroviral de deuxième ligne"
-     ],
-     "bonne": 1,
-     "explication": "L'IRIS tuberculeux paradoxal survient typiquement 1 à 4 semaines après le début des ARV chez un patient très immunodéprimé dont la tuberculose s'améliorait. Il ne faut arrêter ni les ARV ni les antituberculeux (sauf menace vitale). Le diagnostic est un diagnostic d'élimination : on vérifie la sensibilité de la tuberculose et on recherche une autre infection. La prednisolone (1,5 mg/kg/jour puis 0,75 mg/kg/jour, 2 semaines chacun) réduit les symptômes et les hospitalisations. Un échec virologique ne se juge qu'après au moins 6 mois d'ARV."
+     "explication": "Le syndrome post-Ebola associe arthralgies, fatigue, troubles oculaires (uvéite), auditifs et neurologiques, troubles du sommeil, dépression et stress post-traumatique ; un suivi structuré d'au moins 12 mois est recommandé. La corticothérapie générale n'a pas d'indication systématique. Le vaccin Ervebo est dirigé contre le virus Zaïre et ne protège pas contre le virus Bundibugyo ; le vaccin ChAdOx1 BDBV n'est évalué que dans le cadre de l'essai TUMAINI. Les survivants peuvent aussi devenir des relais précieux de la riposte auprès de leur communauté."
     }
    ],
-   "conclusion": "Chez un patient VIH+ avec moins de 200 CD4, on recherche systématiquement la tuberculose (TB-LAM + test moléculaire) et la cryptococcose (CrAg). La tuberculose est traitée sans délai, les ARV débutés dans les 2 semaines avec un double dosage du dolutégravir sous rifampicine, et un IRIS paradoxal se traite sans interrompre les traitements.",
-   "pathologie": 178,
-   "source": "OMS, Lignes directrices consolidées sur le VIH (2021, mises à jour 2024) ; OMS, Lignes directrices consolidées sur la tuberculose, modules 3 et 4 (2024-2025) ; MSF, Guide clinique et thérapeutique ; PNLS et PNLT RDC"
+   "conclusion": "Avec plus de 3 500 guérisons dans l'épidémie actuelle à virus Bundibugyo, les centres de santé recevront de nombreux survivants. Ils ne sont pas contagieux par les contacts ordinaires, mais le virus peut persister dans l'œil et le sperme : référer sans délai toute baisse de vision (uvéite), conseiller le préservatif jusqu'à 2 tests du sperme négatifs ou pendant 12 mois, et assurer un suivi médical et psychosocial d'au moins un an sans stigmatisation.",
+   "pathologie": 63,
+   "source": "OMS, Clinical care for survivors of Ebola virus disease, interim guidance (2016) ; OMS, Optimized supportive care for Ebola virus disease (2019) ; ministère de la Santé de la RDC, riposte Ebola Bundibugyo 2026 ; fiche MédiGuide Maladie à virus Ebola"
   },
   {
-   "id": "2026-12-06-envenimation-vipere-garrot",
-   "titre": "Pied enflé et gencives qui saignent après une morsure de serpent au champ",
-   "theme": "urgences",
-   "niveau": "Niveau 2",
-   "presentation": "Cultivateur de 28 ans, 60 kg, amené à l'hôpital de référence 3 heures après une morsure au pied droit par un serpent brun et trapu dans un champ de manioc. Un garrot a été posé à la cuisse et des scarifications ont été faites autour de la morsure par un tradipraticien. Œdème du pied jusqu'au genou, saignement continu des scarifications, gencives qui saignent. PA 110/70, FC 108/min, FR 20/min, conscient, pas de ptosis ni de trouble de la déglutition.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quelles sont les premières mesures ?",
-     "options": [
-      "Inciser davantage la plaie et aspirer le venin, puis appliquer de la glace",
-      "Serrer le garrot plus fort pour limiter la diffusion du venin jusqu'à l'arrivée du sérum",
-      "Poser une voie veineuse, retirer le garrot progressivement sous surveillance (sérum antivenimeux et adrénaline à portée de main), immobiliser le membre, réaliser un test de coagulation sur tube sec à 20 minutes (TCST20), marquer la limite de l'œdème, aucune injection IM",
-      "Injecter du diclofénac IM contre la douleur et attendre l'évolution"
-     ],
-     "bonne": 2,
-     "explication": "Garrot, incision, succion et glace sont inutiles et dangereux (ischémie, infection, saignement). Le garrot posé depuis longtemps est retiré, de préférence après avoir posé une voie veineuse et préparé le sérum, car sa levée peut libérer brutalement du venin. Le membre est immobilisé. Le TCST20 (2 ml de sang dans un tube en verre sec, lu à 20 minutes) est l'examen clé de l'envenimation vipérine. Les AINS, l'aspirine et les injections IM sont proscrits en cas de trouble de la coagulation."
-    },
-    {
-     "info": "À 20 minutes, le sang du tube est toujours liquide.",
-     "question": "Que faire ?",
-     "options": [
-      "Administrer le sérum antivenimeux polyvalent adapté à l'Afrique à la dose initiale recommandée par le fabricant (la même chez l'enfant et l'adulte), en perfusion IV lente de 30 à 60 minutes, sous surveillance rapprochée, adrénaline 0,5 mg prête",
-      "Attendre l'apparition d'une nécrose avant de donner le sérum",
-      "Donner de la vitamine K et de l'acide tranexamique, sans sérum antivenimeux",
-      "Transfuser du plasma frais congelé seul pour corriger les troubles de la coagulation"
-     ],
-     "bonne": 0,
-     "explication": "Un sang incoagulable au TCST20 et des saignements spontanés sont des indications formelles du sérum antivenimeux, seul traitement efficace de la coagulopathie vipérine. La dose dépend du produit et non du poids : l'enfant reçoit la même dose que l'adulte. Vitamine K, acide tranexamique et plasma seul ne neutralisent pas le venin ; le plasma ou le sang ne sont indiqués que pour une hémorragie grave persistante après le sérum."
-    },
-    {
-     "info": "Vingt minutes après le début de la perfusion apparaissent une urticaire généralisée, des sifflements et une PA à 85/50.",
-     "question": "Quelle conduite adopter ?",
-     "options": [
-      "Arrêter définitivement le sérum antivenimeux et ne plus jamais le reprendre",
-      "Arrêter la perfusion, injecter de l'adrénaline 0,5 mg IM dans la face antérolatérale de la cuisse, remplir par sérum physiologique, oxygène ; une fois l'état stabilisé, reprendre le sérum plus lentement sous surveillance",
-      "Donner de l'hydrocortisone IV seule et poursuivre la perfusion au même débit",
-      "Poursuivre la perfusion et ajouter de la prométhazine IM"
-     ],
-     "bonne": 1,
-     "explication": "Les réactions précoces au sérum (urticaire, bronchospasme, hypotension) sont fréquentes. Elles se traitent comme une anaphylaxie : arrêt de la perfusion, adrénaline IM 0,5 mg chez l'adulte (0,01 mg/kg chez l'enfant), remplissage et oxygène. L'adrénaline IM peut être donnée malgré la coagulopathie car elle est vitale. Les corticoïdes et les antihistaminiques ne sont que des traitements d'appoint et ne remplacent pas l'adrénaline. Le sérum reste indispensable : il est repris lentement après stabilisation."
-    },
-    {
-     "info": "La dose initiale a été terminée. Six heures après la fin de la perfusion, le TCST20 montre encore un sang liquide et les gencives saignent toujours.",
-     "question": "Quelle est la suite ?",
-     "options": [
-      "Transfuser du plasma et ne plus donner de sérum",
-      "Débuter de l'héparine pour éviter une coagulation intravasculaire",
-      "Réaliser une aponévrotomie de la jambe en urgence",
-      "Répéter la dose initiale de sérum antivenimeux, refaire le TCST20 6 h plus tard et ainsi de suite jusqu'à normalisation, surveiller l'œdème, la diurèse et la fonction rénale, et faire la prévention du tétanos une fois la coagulation corrigée"
-     ],
-     "bonne": 3,
-     "explication": "Si le sang reste incoagulable 6 h après la dose ou si les saignements persistent, on répète la dose de sérum. Le TCST20 est refait toutes les 6 h pendant au moins 24 h. L'héparine est contre-indiquée. L'aponévrotomie n'est indiquée qu'en cas de syndrome des loges prouvé, et seulement après correction de la coagulopathie. L'insuffisance rénale est une complication fréquente : surveiller la diurèse et la créatinine. La prévention du tétanos est indispensable, mais l'injection IM attend la correction des troubles de la coagulation."
-    }
-   ],
-   "conclusion": "Devant une morsure de serpent, pas de garrot, d'incision ni de remède traditionnel ; immobilisation et TCST20. Un sang incoagulable impose le sérum antivenimeux polyvalent IV (même dose chez l'enfant et l'adulte), avec de l'adrénaline prête, et une nouvelle dose si le TCST20 reste anormal 6 h après.",
-   "pathologie": 40,
-   "source": "OMS, Guidelines for the prevention and clinical management of snakebite in Africa (Bureau régional de l'Afrique) ; OMS, Stratégie de lutte contre les envenimations par morsure de serpent ; MSF, Guide clinique et thérapeutique"
-  },
-  {
-   "id": "2026-12-06-pre-eclampsie-severe-eclampsie-mgso4",
-   "titre": "Céphalées et troubles visuels chez une primigeste de 19 ans à 36 semaines",
-   "theme": "obstetrique",
-   "niveau": "Niveau 2",
-   "presentation": "Primigeste de 19 ans, 62 kg, enceinte de 36 semaines, adressée par le centre de santé pour des céphalées intenses depuis la veille et une vision trouble. PA 168/114 mmHg contrôlée à 15 minutes d'intervalle, protéinurie +++ à la bandelette, œdèmes des membres inférieurs et du visage, réflexes ostéotendineux vifs. Bruits du cœur fœtal à 140/min, pas de contractions. Elle est consciente et orientée.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quelle est la priorité thérapeutique ?",
-     "options": [
-      "Diazépam 10 mg IV pour prévenir les convulsions et furosémide pour les œdèmes",
-      "Sulfate de magnésium : dose de charge de 4 g IV en 20 minutes puis entretien (1 g/h en perfusion, ou 10 g IM répartis dans les deux fesses puis 5 g IM toutes les 4 h), et nifédipine orale à libération immédiate 10 mg, à répéter après 30 minutes si la PA reste ≥ 160/110",
-      "Nifédipine 10 mg en sublingual et retour à domicile avec du méthyldopa",
-      "Césarienne immédiate avant toute stabilisation"
-     ],
-     "bonne": 1,
-     "explication": "Pré-éclampsie sévère (PA ≥ 160/110, céphalées, troubles visuels) : le sulfate de magnésium prévient l'éclampsie, mieux que le diazépam. Protocole de Zuspan (4 g IV en 20 min puis 1 g/h) ou de Pritchard (4 g IV + 10 g IM, puis 5 g IM toutes les 4 h). La PA ≥ 160/110 doit être abaissée (nifédipine orale 10 mg, hydralazine IV ou labétalol IV) pour viser 140-150/90-100, sans baisse brutale. La voie sublinguale est proscrite (hypotension et souffrance fœtale). Le furosémide est contre-indiqué hors OAP. L'accouchement se fait après stabilisation."
-    },
-    {
-     "info": "Quarante minutes après la dose de charge, sous perfusion de 1 g/h, elle présente une crise convulsive tonico-clonique généralisée.",
-     "question": "Que faire ?",
-     "options": [
-      "Diazépam 10 mg IV puis phénobarbital en association avec le magnésium",
-      "Porter le débit de sulfate de magnésium à 4 g/h jusqu'à la fin de la crise",
-      "Césarienne en urgence pendant la crise",
-      "Position latérale gauche, protéger la patiente des chutes, libérer les voies aériennes, oxygène, et 2 g de sulfate de magnésium IV supplémentaires en 5 minutes ; ne jamais la laisser seule"
-     ],
-     "bonne": 3,
-     "explication": "Une convulsion sous sulfate de magnésium se traite par un bolus supplémentaire de 2 g IV en 5 minutes, sans augmenter le débit d'entretien. Les mesures de base (position latérale gauche, voies aériennes, oxygène, protection) sont essentielles. Associer diazépam et magnésium augmente le risque de dépression respiratoire ; le diazépam n'est utilisé que si le magnésium est indisponible. On ne réalise jamais une césarienne pendant une crise : la mère est d'abord stabilisée."
-    },
-    {
-     "info": "Quatre heures plus tard, la patiente est somnolente, sa FR est à 11/min, les réflexes rotuliens sont abolis et la diurèse est de 60 ml en 4 heures.",
-     "question": "Quelle est la conduite à tenir ?",
-     "options": [
-      "Poursuivre le magnésium : la somnolence est due à l'éclampsie",
-      "Injecter de la naloxone et poursuivre le magnésium",
-      "Arrêter le sulfate de magnésium, injecter du gluconate de calcium 10 %, 10 ml (1 g) IV lente en 10 minutes, oxygène et ventilation au ballon si besoin ; ne reprendre le magnésium qu'au retour des réflexes, à dose réduite si l'oligurie persiste",
-      "Furosémide 40 mg IV et poursuivre la perfusion au même débit"
-     ],
-     "bonne": 2,
-     "explication": "Réflexes abolis et FR < 16/min signent un surdosage en magnésium, favorisé ici par l'oligurie (diurèse < 30 ml/h, soit < 100 ml en 4 h), car le magnésium est éliminé par le rein. Avant chaque dose et toutes les heures, on contrôle réflexes rotuliens, FR et diurèse. L'antidote est le gluconate de calcium 1 g IV lent. La naloxone n'a aucun effet sur le magnésium."
-    },
-    {
-     "info": "Elle est stabilisée : PA 148/96, réflexes présents, FR 18/min. Le col est perméable à 2 cm, mi-long, mou. Le fœtus va bien.",
-     "question": "Comment organiser l'accouchement ?",
-     "options": [
-      "Accoucher dans les 12 heures suivant la crise : déclenchement (voie basse possible) avec une césarienne selon l'indication obstétricale, ocytocine pour la délivrance (pas d'ergométrine), sulfate de magnésium jusqu'à 24 h après l'accouchement, surveillance de la PA toutes les 4 h pendant au moins 72 h",
-      "Attendre le début spontané du travail pour éviter une césarienne",
-      "Césarienne systématique car l'éclampsie contre-indique la voie basse",
-      "Ergométrine pour la délivrance afin de prévenir l'hémorragie du post-partum"
-     ],
-     "bonne": 0,
-     "explication": "L'accouchement est le seul traitement curatif : après une éclampsie, il doit avoir lieu dans les 12 heures, une fois la mère stabilisée. La voie basse par déclenchement est possible si les conditions le permettent ; la césarienne suit les indications obstétricales habituelles. L'ergométrine est contre-indiquée (poussée hypertensive). Le magnésium est poursuivi 24 h après l'accouchement ou la dernière crise, car une éclampsie peut survenir dans le post-partum. Lors des grossesses suivantes : aspirine à faible dose dès 12 semaines et calcium si l'apport est faible."
-    }
-   ],
-   "conclusion": "Pré-éclampsie sévère : sulfate de magnésium (Zuspan ou Pritchard) et antihypertenseur si PA ≥ 160/110, jamais de nifédipine sublinguale. Une nouvelle crise appelle 2 g IV supplémentaires, un surdosage du gluconate de calcium. Après une éclampsie, l'accouchement doit avoir lieu dans les 12 heures, et la surveillance se poursuit au moins 72 heures après.",
-   "pathologie": 34,
-   "source": "OMS, Recommandations pour la prévention et le traitement de la pré-éclampsie et de l'éclampsie (2011, mises à jour 2018 et 2020) ; OMS, Prise en charge des complications de la grossesse et de l'accouchement (PCPNN) ; MSF, Soins obstétricaux et néonatals essentiels"
-  },
-  {
-   "id": "2026-12-06-drepanocytose-cvo-sta-enfant",
-   "titre": "Douleurs des membres chez un enfant drépanocytaire de 7 ans, puis toux et fièvre",
-   "theme": "pediatrie",
+   "id": "2026-12-13-palu-simple-premier-trimestre-al",
+   "titre": "Fièvre et TDR positif chez une femme enceinte de 9 semaines",
+   "theme": "paludisme",
    "niveau": "Niveau 1",
-   "presentation": "Garçon de 7 ans, 20 kg, drépanocytaire SS connu, amené pour des douleurs intenses des bras et des jambes depuis 12 heures, apparues après une baignade dans la rivière. Il pleure et cote sa douleur à 7/10. Température 37,8 °C, FR 22/min, SpO₂ 97 %, FC 110/min. Pâleur habituelle selon la mère, rate non palpable, pas de signe neurologique. Il ne prend pas d'hydroxyurée.",
+   "presentation": "Femme de 24 ans, 56 kg, deuxième grossesse, dernières règles il y a 9 semaines (test de grossesse positif). Fièvre à 38,8 °C, frissons et céphalées depuis 2 jours. Elle est consciente, marche seule, boit et mange, ne vomit pas. Pas de saignement vaginal, pas d'ictère, pas de difficulté respiratoire. Pâleur conjonctivale modérée, Hb 10,8 g/dl. TDR paludisme (HRP2) positif. Elle n'a encore fait aucune consultation prénatale.",
    "etapes": [
     {
      "info": "",
-     "question": "Quel traitement débuter dans les 30 minutes ?",
+     "question": "Quel traitement antipaludique prescrire ?",
      "options": [
-      "Attendre le résultat de l'hémoglobine avant de donner un antalgique",
-      "Aspirine 500 mg et repos à domicile",
-      "Paracétamol à la demande seulement si l'enfant le réclame",
-      "Paracétamol 15 mg/kg (300 mg) toutes les 6 h et ibuprofène 10 mg/kg (200 mg) toutes les 8 h à heures fixes, hydratation orale abondante, réchauffement, puis réévaluation de la douleur après 30 à 60 minutes"
+      "Quinine orale + clindamycine pendant 7 jours, seul traitement autorisé au 1er trimestre",
+      "Primaquine en plus de la CTA pour bloquer la transmission",
+      "Artéméther-luméfantrine 20/120 mg : 4 comprimés par prise, 6 prises (H0, H8, puis matin et soir les jours 2 et 3), avec un aliment gras ou du lait ; paracétamol 1 g toutes les 6 h si besoin",
+      "Paracétamol seul en attendant le 2e trimestre, puis CTA"
      ],
-     "bonne": 3,
-     "explication": "La crise vaso-occlusive est une urgence antalgique : l'antalgie débute dans les 30 minutes, à heures fixes et par paliers. Paracétamol et ibuprofène s'associent en l'absence d'atteinte rénale, de déshydratation ou d'ulcère. L'hydratation (1 à 1,5 fois les besoins, sans surcharge) et le réchauffement limitent la falciformation (le froid de la rivière a été le déclencheur). L'aspirine est à éviter chez l'enfant. La douleur est réévaluée avec une échelle adaptée."
+     "bonne": 2,
+     "explication": "Paludisme simple (pas de signe de gravité). Depuis 2022, l'OMS recommande l'artéméther-luméfantrine pour le paludisme simple au 1er trimestre : les données n'ont pas montré d'excès de malformations ni de fausses couches, et cette CTA est mieux tolérée et plus efficace que la quinine + clindamycine (7 jours, mauvaise observance). Aux 2e et 3e trimestres, les autres CTA sont aussi possibles. La primaquine est contre-indiquée pendant la grossesse. Ne jamais différer le traitement : le paludisme expose la mère à l'anémie et au paludisme grave, et la grossesse à la fausse couche."
     },
     {
-     "info": "Une heure plus tard, la douleur reste à 8/10 malgré le paracétamol et l'ibuprofène.",
+     "info": "Elle demande si elle doit aussi prendre aujourd'hui « les 3 comprimés de la grossesse » (SP) que sa voisine a reçus.",
+     "question": "Que lui répondre ?",
+     "options": [
+      "Oui, la SP doit être donnée dès aujourd'hui en même temps que la CTA",
+      "Pas de SP avant 13 semaines : l'inscrire en consultation prénatale, lui remettre une moustiquaire imprégnée, et donner la première dose de SP (3 comprimés de 500/25 mg en prise supervisée) à partir de 13 semaines, puis une dose chaque mois jusqu'à l'accouchement ; fer et acide folique 0,4 mg par jour (pas d'acide folique à 5 mg)",
+      "Jamais de SP pendant la grossesse",
+      "SP seulement en 2 doses au 3e trimestre"
+     ],
+     "bonne": 1,
+     "explication": "Le traitement préventif intermittent par SP (TPIg) débute au 2e trimestre, dès 13 semaines, et se donne chaque mois sous observation directe jusqu'à l'accouchement, en visant au moins 3 doses (OMS). Au 1er trimestre, on se limite à la moustiquaire imprégnée et au traitement des accès confirmés. L'acide folique à forte dose (5 mg) diminue l'efficacité de la SP : utiliser la dose de 0,4 mg recommandée, avec le fer. La femme vivant avec le VIH sous cotrimoxazole ne reçoit pas de SP."
+    },
+    {
+     "info": "Elle revient au 3e jour : elle a pris toutes les doses devant l'infirmier, mais elle est désormais prostrée (ne peut plus se lever) et vomit tout ce qu'elle avale. Température 39,5 °C, glycémie 3,1 mmol/l (56 mg/dl).",
+     "question": "Que faire ?",
+     "options": [
+      "Paludisme grave : artésunate 2,4 mg/kg, soit environ 135 mg IV (ou IM) à H0, H12 et H24, puis une fois par jour jusqu'à la reprise de la voie orale, y compris au 1er trimestre ; perfusion de glucosé 10 % et contrôle de la glycémie ; transfert vers l'hôpital ; relais par une CTA complète de 3 jours",
+      "Recommencer l'artéméther-luméfantrine depuis le début",
+      "Quinine IV obligatoirement, l'artésunate étant interdit au 1er trimestre",
+      "Attendre le 7e jour pour juger de l'efficacité de la CTA"
+     ],
+     "bonne": 0,
+     "explication": "La prostration et les vomissements incoercibles sont des signes de gravité. L'artésunate injectable est le traitement du paludisme grave à tous les trimestres de la grossesse : le bénéfice pour la mère et le fœtus l'emporte sur tout risque théorique, et il réduit la mortalité par rapport à la quinine. Dose : 2,4 mg/kg (56 kg : 134 mg). La femme enceinte est particulièrement exposée à l'hypoglycémie (glycémie à surveiller toutes les 4 h). Un échec ou une aggravation malgré une CTA bien prise doit aussi faire rechercher une autre cause de fièvre et faire contrôler la parasitémie."
+    }
+   ],
+   "conclusion": "Au 1er trimestre, le paludisme simple se traite par artéméther-luméfantrine (OMS 2022) et le paludisme grave par artésunate injectable, comme à tous les stades de la grossesse. Le TPIg par SP commence à 13 semaines, chaque mois sous observation directe, avec moustiquaire imprégnée et acide folique à 0,4 mg.",
+   "pathologie": 1,
+   "source": "OMS, WHO guidelines for malaria (version 2026) ; PNLP RDC, directives de prise en charge du paludisme ; MSF, Guide clinique et thérapeutique (chapitre Paludisme, novembre 2026)"
+  },
+  {
+   "id": "2026-12-13-mas-compliquee-oedemes-f75",
+   "titre": "Enfant gonflé et apathique qui refuse l'aliment thérapeutique dans un site de déplacés",
+   "theme": "pediatrie",
+   "niveau": "Niveau 2",
+   "presentation": "Garçon de 18 mois, 7,2 kg (avec ses œdèmes), d'une famille déplacée à Kalehe (Sud-Kivu), transféré par le programme ambulatoire. Œdèmes bilatéraux prenant le godet aux pieds, aux jambes, aux mains et au visage (œdèmes sévères), peau desquamée par plaques, cheveux clairsemés. Il est apathique et refuse l'aliment thérapeutique prêt à l'emploi (ATPE) au test de l'appétit. Périmètre brachial 112 mm. Température axillaire 35,2 °C, FC 120/min, FR 34/min, temps de recoloration inférieur à 2 secondes, pas de diarrhée ni de vomissements. Glycémie 2,7 mmol/l (49 mg/dl). TDR paludisme négatif.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quelles sont les mesures immédiates ?",
+     "options": [
+      "Perfusion rapide de glucosé 5 % 20 ml/kg et furosémide pour faire fondre les œdèmes",
+      "Le forcer à manger l'ATPE et le renvoyer en ambulatoire",
+      "Corriger l'hypoglycémie : glucose 10 % 5 ml/kg IV (36 ml), ou 50 ml de glucose 10 % (ou d'eau sucrée) par la bouche ou la sonde, puis premier repas de F-75 tout de suite et toutes les 2 h jour et nuit ; réchauffer (peau à peau avec la mère, couvertures, bonnet, pièce chaude) ; recontrôler glycémie et température",
+      "Bain chaud prolongé pour le réchauffer, puis repas le lendemain matin"
+     ],
+     "bonne": 2,
+     "explication": "Malnutrition aiguë sévère compliquée (œdèmes sévères, apathie, échec du test de l'appétit, hypothermie, hypoglycémie < 3 mmol/l) : hospitalisation en unité nutritionnelle. L'hypoglycémie et l'hypothermie se traitent ensemble, par des repas fréquents de F-75 et le réchauffement (méthode kangourou). Pas de perfusion en l'absence de choc (risque de surcharge et d'insuffisance cardiaque) ; les diurétiques sont contre-indiqués pour les œdèmes nutritionnels. Le bain prolongé aggrave l'hypothermie."
+    },
+    {
+     "info": "L'enfant n'a pas de fièvre. Sa mère demande pourquoi lui donner des antibiotiques alors qu'il « n'est pas chaud ».",
+     "question": "Quelle antibiothérapie prescrire ?",
+     "options": [
+      "Aucune : pas de fièvre, donc pas d'infection",
+      "Amoxicilline orale pendant 7 jours, comme en ambulatoire",
+      "Ceftriaxone + ciprofloxacine d'emblée pour 14 jours",
+      "Ampicilline 50 mg/kg toutes les 6 h (360 mg IV ou IM) + gentamicine 7,5 mg/kg une fois par jour (54 mg) pendant 7 jours ; ceftriaxone si pas d'amélioration en 48 h ou méningite"
+     ],
+     "bonne": 3,
+     "explication": "Chez l'enfant sévèrement malnutri, l'infection est fréquente et souvent sans fièvre : l'hypothermie et l'hypoglycémie en sont souvent les seuls signes. Tout enfant hospitalisé pour MAS compliquée reçoit une antibiothérapie systématique à large spectre (ampicilline + gentamicine). Le relais oral par amoxicilline peut être pris selon le protocole national quand l'enfant s'améliore. L'amoxicilline orale seule est réservée à la MAS non compliquée traitée en ambulatoire."
+    },
+    {
+     "info": "",
+     "question": "Quelle quantité de F-75 prescrire pour la phase de stabilisation ?",
+     "options": [
+      "130 ml/kg par jour, soit 936 ml, comme pour un enfant sans œdèmes",
+      "100 ml/kg par jour du fait des œdèmes sévères, soit environ 720 ml par jour : 60 ml toutes les 2 h (12 repas) au début, à la tasse ou par sonde gastrique s'il ne boit pas assez ; pas de fer pendant cette phase",
+      "F-100 à volonté dès le premier jour pour accélérer la prise de poids",
+      "200 ml/kg par jour pour compenser la perte de poids"
+     ],
+     "bonne": 1,
+     "explication": "La phase de stabilisation vise à corriger les troubles métaboliques avec un lait pauvre en protéines et en sodium (F-75) : 130 ml/kg par jour en 8 à 12 repas, réduits à 100 ml/kg par jour en cas d'œdèmes sévères. Des apports plus riches ou plus abondants à ce stade exposent au syndrome de renutrition et à l'insuffisance cardiaque. Le fer est différé (il favorise les infections et le stress oxydatif) et sera apporté par l'ATPE ou ajouté au F-100 en réhabilitation."
+    },
+    {
+     "info": "Au 5e jour, l'enfant est éveillé, sourit, réclame à manger ; les œdèmes ont nettement diminué (restent aux pieds), la température et la glycémie sont normales.",
      "question": "Quelle est l'étape suivante ?",
      "options": [
-      "Morphine orale à libération immédiate 0,2 mg/kg (4 mg), à répéter toutes les 4 h et à augmenter jusqu'à 0,4 mg/kg selon la douleur, avec surveillance de la FR et de la sédation, un laxatif, et la naloxone disponible",
-      "Codéine 1 mg/kg toutes les 6 h",
-      "Morphine orale 1 mg/kg en une prise pour soulager rapidement",
-      "Injections IM répétées de péthidine"
-     ],
-     "bonne": 0,
-     "explication": "Une douleur non contrôlée par le palier 1 justifie la morphine : par voie orale 0,2 à 0,4 mg/kg toutes les 4 h chez l'enfant de plus d'un an, ou IV 0,1 mg/kg titrée. La codéine est contre-indiquée avant 12 ans (métabolisme imprévisible, décès par dépression respiratoire). La péthidine et les injections IM répétées sont déconseillées. Une dose de 1 mg/kg est une surdose. Surveiller la FR et la sédation et prescrire un laxatif."
-    },
-    {
-     "info": "Au 2e jour d'hospitalisation, il présente une toux, une douleur thoracique, une température à 38,9 °C, une FR à 36/min et une SpO₂ à 91 %, avec des crépitants à la base droite. La radiographie montre une opacité nouvelle. Hb 6,8 g/dl (8,2 à l'entrée).",
-     "question": "Quel est le diagnostic et la prise en charge ?",
-     "options": [
-      "Pneumonie simple : amoxicilline orale et retour à domicile",
-      "Œdème pulmonaire : furosémide et arrêt des liquides",
-      "Syndrome thoracique aigu : oxygène (objectif SpO₂ ≥ 95 %), ceftriaxone 50 à 75 mg/kg par jour (1 à 1,5 g) et azithromycine 10 mg/kg (200 mg) à J1 puis 5 mg/kg (100 mg) de J2 à J5, spirométrie incitative, antalgie, hydratation prudente, transfusion de culot globulaire en raison de la baisse de l'hémoglobine, surveillance rapprochée",
-      "Hydratation massive à 3 fois les besoins pour fluidifier le sang"
+      "Sortie immédiate sans suivi",
+      "Poursuivre le F-75 seul pendant encore 2 semaines",
+      "Phase de transition : introduire progressivement l'ATPE (ou le F-100), surveiller l'appétit, le poids et les signes de surcharge ; poursuivre l'antibiothérapie jusqu'à 7 jours ; stimulation par le jeu ; puis relais vers le programme ambulatoire jusqu'à la guérison (PB ≥ 125 mm et pas d'œdèmes depuis au moins 2 semaines)",
+      "Ajouter du fer et de l'acide folique à forte dose dès aujourd'hui en plus de l'ATPE"
      ],
      "bonne": 2,
-     "explication": "Fièvre, signes respiratoires, hypoxie et opacité nouvelle chez un drépanocytaire : syndrome thoracique aigu, première cause de décès. Il complique souvent une crise vaso-occlusive des membres ou du thorax (hypoventilation par la douleur ou excès de morphine). Le traitement associe oxygène, antibiotiques couvrant le pneumocoque et les germes atypiques (ceftriaxone + macrolide), antalgie suffisante, spirométrie incitative et hydratation sans excès (risque d'œdème). Une transfusion simple est indiquée si l'Hb baisse ; un échange transfusionnel en cas de forme grave."
-    },
-    {
-     "info": "L'enfant guérit et sort au 8e jour.",
-     "question": "Quelle mesure de prévention à long terme est la plus importante ?",
-     "options": [
-      "Programme de transfusions mensuelles systématiques",
-      "Hydroxyurée 15 à 20 mg/kg par jour (300 à 400 mg), augmentée progressivement selon la tolérance avec une NFS tous les 1 à 3 mois, en plus de l'acide folique, des vaccinations à jour (pneumocoque), de la prévention du paludisme et de l'éducation de la famille",
-      "Splénectomie préventive",
-      "Interdire toute scolarisation pour éviter les infections"
-     ],
-     "bonne": 1,
-     "explication": "L'hydroxyurée est recommandée chez tous les enfants drépanocytaires dès 9 mois : elle réduit les crises douloureuses, les syndromes thoraciques, les transfusions et la mortalité. Dose initiale de 15 à 20 mg/kg/jour, augmentée de 5 mg/kg toutes les 8 semaines jusqu'à la dose maximale tolérée (maximum 35 mg/kg), avec une surveillance de la NFS (neutrophiles, plaquettes). La famille apprend à éviter le froid et la déshydratation et à consulter en urgence en cas de fièvre, de pâleur, de douleur thoracique ou de déficit."
+     "explication": "Le retour de l'appétit et la fonte des œdèmes marquent la fin de la stabilisation. L'ATPE est introduit progressivement (risque de surcharge), puis l'enfant poursuit sa réhabilitation en ambulatoire dès que l'appétit est bon et qu'il est cliniquement stable. L'ATPE contient déjà du fer : pas de supplémentation supplémentaire. La stimulation affective, le soutien à la mère et l'albendazole en ambulatoire font partie du traitement. Les vaccinations (rougeole) sont mises à jour."
     }
    ],
-   "conclusion": "La crise vaso-occlusive se traite vite et à heures fixes (paracétamol + ibuprofène, puis morphine orale ; jamais de codéine chez l'enfant), avec hydratation et réchauffement. Toute fièvre avec signes respiratoires fait rechercher un syndrome thoracique aigu. L'hydroxyurée est la prévention de fond pour tous les enfants dès 9 mois.",
-   "pathologie": 32,
-   "source": "OMS, Lignes directrices sur la prise en charge de la douleur persistante chez l'enfant (2020) ; Programme national de lutte contre la drépanocytose, RDC ; MSF, Guide clinique et thérapeutique ; essai REACH (hydroxyurée en Afrique subsaharienne, NEJM 2019)"
+   "conclusion": "Dans l'Est de la RDC, où l'insécurité alimentaire atteint des niveaux records, la MAS compliquée reste une cause majeure de décès de l'enfant. Les priorités sont de prévenir et traiter l'hypoglycémie, l'hypothermie et l'infection (antibiotiques systématiques), d'alimenter prudemment par F-75 (100 ml/kg par jour si œdèmes sévères), sans perfusion ni diurétique, puis de passer à l'ATPE dès le retour de l'appétit.",
+   "pathologie": 30,
+   "source": "OMS, WHO guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years (2023) ; OMS, prise en charge de la malnutrition sévère (10 étapes) ; protocole national PCIMA RDC ; MSF, Guide clinique et thérapeutique"
   },
   {
-   "id": "2026-12-06-pneumonie-tirage-amoxicilline-pcime",
-   "titre": "Toux et tirage chez un nourrisson de 14 mois : traiter à domicile ou hospitaliser ?",
-   "theme": "antibiotiques",
+   "id": "2026-12-13-ptme-vih-decouvert-accouchement",
+   "titre": "Test VIH positif en salle d'accouchement chez une femme jamais suivie en consultation prénatale",
+   "theme": "vihtb",
    "niveau": "Niveau 1",
-   "presentation": "Fille de 14 mois, 9 kg, amenée au centre de santé pour une toux et une fièvre depuis 3 jours. Elle tète et boit bien, ne vomit pas, n'a pas convulsé et est éveillée. FR 54/min (comptée sur une minute, enfant calme), tirage sous-costal, pas de sifflement ni de stridor, SpO₂ 94 % à l'air. Température 38,6 °C. TDR paludisme négatif. Périmètre brachial 13,8 cm, pas d'œdèmes. Mère séronégative pour le VIH, vaccinations à jour.",
+   "presentation": "Femme de 22 ans, arrivée en travail à terme dans un centre de santé de Kisangani, sans aucune consultation prénatale. Le test VIH proposé en salle de travail est positif et confirmé selon l'algorithme national. Elle accouche par voie basse d'un garçon de 3,1 kg, qui crie, tète bien, Apgar 9 à 5 minutes. Elle souhaite allaiter. Elle n'a jamais reçu d'antirétroviraux.",
    "etapes": [
     {
      "info": "",
-     "question": "Comment classer et traiter cette enfant selon la PCIME ?",
+     "question": "Que proposer à la mère ?",
      "options": [
-      "Pneumonie (respiration rapide et tirage, sans signe de danger) : amoxicilline orale 40 mg/kg 2 fois par jour (360 mg, soit 1 comprimé et demi dispersible de 250 mg) pendant 5 jours à domicile, paracétamol si fièvre, revoir dans 2 à 3 jours ou plus tôt si elle s'aggrave",
-      "Pneumonie sévère : hospitalisation et ampicilline + gentamicine injectables",
-      "Toux simple : sirop antitussif et pas d'antibiotique",
-      "Pneumonie : amoxicilline 40 mg/kg 2 fois par jour pendant 3 jours seulement"
+      "Attendre le résultat des CD4 et de la charge virale avant tout traitement",
+      "Débuter le TLD (ténofovir 300 mg + lamivudine 300 mg + dolutégravir 50 mg), 1 comprimé par jour dès aujourd'hui, avec un conseil adapté ; cotrimoxazole, dépistage de la tuberculose, proposition de dépistage au partenaire et aux autres enfants",
+      "Névirapine en dose unique, comme autrefois",
+      "Débuter les antirétroviraux seulement après le sevrage de l'enfant"
+     ],
+     "bonne": 1,
+     "explication": "Toute femme enceinte, en travail ou allaitante dépistée positive commence le TLD le jour même, à vie, quel que soit le taux de CD4. Le dolutégravir fait baisser rapidement la charge virale, ce qui réduit la transmission pendant l'allaitement. La névirapine en dose unique n'est plus utilisée (efficacité insuffisante, résistances). Le conseil, l'annonce au partenaire et le dépistage de la famille se font avec le consentement de la femme."
+    },
+    {
+     "info": "",
+     "question": "Quelle prophylaxie pour le nouveau-né ?",
+     "options": [
+      "Névirapine seule 15 mg une fois par jour pendant 6 semaines, comme pour un enfant à faible risque",
+      "Aucune prophylaxie si l'enfant est nourri au lait artificiel",
+      "Enfant à risque élevé (mère découverte au travail et non traitée) : trithérapie renforcée débutée dans les 6 à 12 h selon les formulations du programme (à titre indicatif chez le nouveau-né à terme : zidovudine 4 mg/kg, lamivudine 2 mg/kg et névirapine 6 mg/kg, chacune 2 fois par jour) pendant 6 semaines, puis névirapine seule s'il est allaité jusqu'à la suppression virale maternelle confirmée ou la fin de l'allaitement ; PCR VIH à la naissance",
+      "Un quart de comprimé de TLD écrasé par jour"
+     ],
+     "bonne": 2,
+     "explication": "Une mère non traitée à l'accouchement a une charge virale élevée : le risque de transmission en fin de grossesse, à l'accouchement et pendant l'allaitement est maximal. L'OMS recommande alors une prophylaxie renforcée de l'enfant, débutée le plus tôt possible, et un test PCR dès la naissance pour traiter sans délai un enfant infecté in utero. Les comprimés adultes ne doivent pas être fractionnés pour un nouveau-né (doses inadaptées) : utiliser les formulations pédiatriques du programme."
+    },
+    {
+     "info": "La mère demande si elle doit arrêter d'allaiter pour protéger son bébé.",
+     "question": "Quel conseil d'alimentation donner ?",
+     "options": [
+      "Allaitement maternel exclusif pendant 6 mois (ni eau, ni tisane, ni autre lait), la mère prenant son TLD chaque jour ; puis aliments de complément avec poursuite de l'allaitement jusqu'à 12 à 24 mois",
+      "Lait artificiel obligatoire dès la naissance",
+      "Allaitement mixte (sein et biberon) pour diminuer l'exposition",
+      "Allaiter 3 mois puis arrêt brutal"
      ],
      "bonne": 0,
-     "explication": "De 12 mois à 5 ans, une FR ≥ 40/min est rapide. Depuis la révision OMS de la PCIME, le tirage sous-costal sans signe général de danger et avec une SpO₂ ≥ 90 % est classé « pneumonie » et se traite à domicile par amoxicilline orale 40 mg/kg 2 fois par jour pendant 5 jours. La durée de 3 jours est réservée à la respiration rapide seule (sans tirage) chez l'enfant non infecté par le VIH. Les antitussifs sont inutiles et déconseillés chez le jeune enfant."
+     "explication": "Dans le contexte de la RDC, l'allaitement maternel exclusif sous traitement antirétroviral maternel offre la meilleure survie à l'enfant : le lait artificiel expose à la diarrhée, à la pneumonie et à la malnutrition. L'allaitement mixte avant 6 mois augmente le risque de transmission (lésions de la muqueuse intestinale). Le sevrage ne doit pas être brutal. Une charge virale maternelle contrôlée rend le risque de transmission par le lait très faible."
     },
     {
-     "info": "La mère revient au 2e jour : l'enfant ne peut plus téter, elle geint, sa FR est à 64/min et sa SpO₂ à 87 %.",
-     "question": "Quelle est la conduite à tenir ?",
+     "info": "À 6 semaines, l'enfant pèse 4,6 kg et va bien ; la PCR de naissance est négative. La mère prend son TLD.",
+     "question": "Que faire lors de cette visite ?",
      "options": [
-      "Doubler la dose d'amoxicilline et la revoir le lendemain",
-      "Passer à la ciprofloxacine orale",
-      "Pneumonie sévère : oxygène par lunettes nasales 1 à 2 l/min (objectif SpO₂ ≥ 90 %), première dose d'ampicilline 50 mg/kg (450 mg) IM ou IV et de gentamicine 7,5 mg/kg (68 mg) IM, puis hospitalisation ou transfert en urgence",
-      "Injection de ceftriaxone et retour à domicile avec l'amoxicilline"
-     ],
-     "bonne": 2,
-     "explication": "L'incapacité de téter est un signe général de danger ; le geignement et la SpO₂ < 90 % signent une pneumonie sévère. Le traitement associe oxygène (lunettes nasales 1 à 2 l/min après 2 mois) et antibiotiques injectables : ampicilline 50 mg/kg toutes les 6 h (ou benzylpénicilline) + gentamicine 7,5 mg/kg une fois par jour. La première dose est donnée avant le transfert. La ceftriaxone est un traitement de 2e intention. La ciprofloxacine n'est pas indiquée."
-    },
-    {
-     "info": "Après 5 jours de traitement injectable à l'hôpital, l'enfant tète bien, est apyrétique, sa FR est à 38/min et sa SpO₂ reste à 95 % à l'air depuis plusieurs heures.",
-     "question": "Comment poursuivre ?",
-     "options": [
-      "Poursuivre l'oxygène jusqu'à obtenir une SpO₂ de 100 %",
-      "Arrêter l'oxygène, relais par amoxicilline orale 40 mg/kg 2 fois par jour pour compléter 7 à 10 jours de traitement au total, poursuivre l'allaitement et l'alimentation, et revoir l'enfant après la sortie",
-      "Ajouter systématiquement de la cloxacilline pour couvrir le staphylocoque",
-      "Arrêter tout antibiotique et faire une radiographie de contrôle obligatoire avant la sortie"
-     ],
-     "bonne": 1,
-     "explication": "L'oxygène est arrêté quand la SpO₂ reste ≥ 90 % à l'air pendant au moins 15 minutes. Une fois l'enfant amélioré, le relais par amoxicilline orale permet de compléter 7 à 10 jours de traitement. La cloxacilline n'est ajoutée qu'en cas de suspicion de staphylocoque (pustules, rougeole récente, pneumatocèles, épanchement). Une radiographie de contrôle n'est pas nécessaire si l'évolution est favorable."
-    }
-   ],
-   "conclusion": "Chez l'enfant de 2 mois à 5 ans, la pneumonie avec respiration rapide et/ou tirage, sans signe de danger et avec une SpO₂ ≥ 90 %, se traite à domicile par amoxicilline 40 mg/kg 2 fois par jour (5 jours en cas de tirage). Un signe de danger ou une SpO₂ < 90 % imposent oxygène, ampicilline + gentamicine et hospitalisation.",
-   "pathologie": 13,
-   "source": "OMS, Revised WHO classification and treatment of pneumonia in children at health facilities (2014) ; OMS, Lignes directrices sur la prise en charge de la pneumonie et de la diarrhée chez l'enfant (2024) ; PCIME (OMS/UNICEF) ; Soins hospitaliers pédiatriques, OMS (Pocket book)"
-  },
-  {
-   "id": "2026-12-06-glasgow-trauma-cranien-moto",
-   "titre": "Chute de moto-taxi sans casque : calculer et suivre le score de Glasgow",
-   "theme": "scores",
-   "niveau": "Niveau 2",
-   "presentation": "Homme de 24 ans, 70 kg, conducteur de moto-taxi à Kinshasa, amené aux urgences 1 heure après une chute sans casque. Il ouvre les yeux uniquement à la stimulation douloureuse, prononce des mots inappropriés sans faire de phrases, et retire le bras pour éviter la stimulation douloureuse. Plaie du cuir chevelu temporal droit. PA 132/80, FC 88/min, FR 18/min, SpO₂ 93 % à l'air, glycémie 6,1 mmol/l. Pupilles égales et réactives.",
-   "etapes": [
-    {
-     "info": "",
-     "question": "Quel est son score de Glasgow ?",
-     "options": [
-      "7",
-      "8",
-      "9",
-      "11"
-     ],
-     "bonne": 2,
-     "explication": "Yeux : ouverture à la douleur = 2 (spontanée 4, à la voix 3, à la douleur 2, aucune 1). Verbal : mots inappropriés = 3 (orienté 5, confus 4, mots inappropriés 3, sons incompréhensibles 2, aucun 1). Moteur : retrait (évitement) à la douleur = 4 (obéit 6, localise 5, retrait 4, flexion anormale 3, extension 2, aucune 1). Total : 2 + 3 + 4 = 9. Il faut décrire les trois composantes (Y2 V3 M4) et pas seulement le total, et distinguer le retrait (M4) de la flexion anormale ou décortication (M3)."
-    },
-    {
-     "info": "Le traumatisme crânien est classé modéré (Glasgow 9 à 12). Le scanner le plus proche est dans un autre hôpital.",
-     "question": "Quelle prise en charge initiale ?",
-     "options": [
-      "Dexaméthasone IV pour prévenir l'œdème cérébral et glucosé 5 % en perfusion",
-      "Oxygène pour une SpO₂ ≥ 94 %, immobilisation du rachis cervical, tête surélevée à 30°, PA systolique ≥ 110 mmHg avec du sérum physiologique, acide tranexamique 1 g IV en 10 minutes puis 1 g en 8 heures (dans les 3 heures suivant le traumatisme), suture de la plaie et prévention du tétanos, Glasgow et pupilles toutes les 15 minutes, organisation du transfert pour un scanner",
-      "Diazépam IV pour le calmer, puis surveillance toutes les 4 heures",
-      "Radiographie du crâne puis retour à domicile si elle est normale"
-     ],
-     "bonne": 1,
-     "explication": "Il faut prévenir les agressions cérébrales secondaires : hypoxie, hypotension, hypoglycémie, hyperthermie. Le sérum physiologique est le soluté de choix ; le glucosé hypotonique aggrave l'œdème cérébral. Les corticoïdes augmentent la mortalité (essai CRASH). L'acide tranexamique réduit la mortalité dans le traumatisme crânien léger à modéré s'il est donné dans les 3 heures (CRASH-3). Les sédatifs masquent l'évolution neurologique. La radiographie du crâne a peu d'intérêt ; un Glasgow < 15 justifie un scanner."
-    },
-    {
-     "info": "Quarante-cinq minutes plus tard, il n'ouvre plus les yeux, émet des sons incompréhensibles et présente une flexion anormale des membres à la douleur. La pupille droite est dilatée et aréactive. PA 172/60, FC 52/min, respiration irrégulière.",
-     "question": "Comment interpréter et que faire ?",
-     "options": [
-      "Baisser la PA avec un antihypertenseur IV, puis refaire un Glasgow dans 4 heures",
-      "Réaliser une ponction lombaire pour rechercher une méningite",
-      "Glasgow à 9 inchangé : poursuivre la même surveillance",
-      "Glasgow à 6 (Y1 V2 M3) avec mydriase unilatérale et réflexe de Cushing (HTA, bradycardie, respiration irrégulière) : engagement cérébral ; protéger les voies aériennes (intubation, Glasgow ≤ 8), mannitol 20 % 0,5 à 1 g/kg (35 à 70 g, soit 175 à 350 ml) IV en 15 à 20 minutes ou sérum salé hypertonique à 3 % 250 ml, brève hyperventilation en attendant la chirurgie, et neurochirurgie en urgence (hématome extradural probable du côté de la pupille dilatée)"
+      "Arrêter tout suivi puisque la PCR de naissance est négative",
+      "Arrêter l'allaitement puisque l'enfant n'est pas infecté",
+      "Faire un BCG de rattrapage et arrêter la prophylaxie",
+      "Nouvelle PCR selon le calendrier national, début du cotrimoxazole 100/20 mg une fois par jour (moins de 5 kg) jusqu'à l'exclusion de l'infection après la fin de l'allaitement, vaccins de 6 semaines, suivi de la croissance, poursuite de la prophylaxie ; charge virale de la mère"
      ],
      "bonne": 3,
-     "explication": "Une baisse de 2 points ou plus du Glasgow, une mydriase unilatérale et la triade de Cushing signent un engagement cérébral, le plus souvent par un hématome (extradural après un intervalle libre, sous-dural). Il faut protéger les voies aériennes (Glasgow ≤ 8), faire baisser la pression intracrânienne (mannitol ou sérum salé hypertonique, hyperventilation brève seulement en attendant la chirurgie) et organiser une évacuation chirurgicale urgente. L'HTA est un réflexe protecteur de la perfusion cérébrale : il ne faut pas la traiter. La ponction lombaire est contre-indiquée (risque d'engagement)."
+     "explication": "Une PCR négative à la naissance n'exclut pas une infection pendant l'accouchement ou l'allaitement : les tests sont répétés selon le calendrier national (6 semaines, 9 mois, puis après la fin de l'allaitement). Le cotrimoxazole débute à 6 semaines chez tout enfant exposé et se poursuit jusqu'à ce que l'infection soit exclue ; la dose est adaptée au poids (5 à 14,9 kg : 200/40 mg). Le suivi mensuel du couple mère-enfant inclut l'observance et la charge virale de la mère (contrôle rapproché après une découverte tardive)."
     }
    ],
-   "conclusion": "Le score de Glasgow se décrit composante par composante (Y, V, M) et se répète toutes les 15 minutes. Dans le traumatisme crânien, on prévient l'hypoxie, l'hypotension et l'hypoglycémie, on donne l'acide tranexamique dans les 3 heures et jamais de corticoïdes. Une baisse du Glasgow avec mydriase unilatérale impose un traitement de l'hypertension intracrânienne et une chirurgie urgente.",
-   "pathologie": 97,
-   "source": "Teasdale et Jennett, Glasgow Coma Scale ; OMS, Soins chirurgicaux à l'hôpital de district et Basic Emergency Care (OMS/CICR, 2018) ; essais CRASH (Lancet 2004) et CRASH-3 (Lancet 2019) ; Brain Trauma Foundation (2016)"
+   "conclusion": "Le dépistage en salle de travail rattrape les femmes jamais suivies. Mère : TLD le jour même. Enfant : prophylaxie renforcée dans les 6 à 12 h, PCR à la naissance et répétée, cotrimoxazole dès 6 semaines. Allaitement maternel exclusif 6 mois sous ARV maternel. Chaque occasion manquée en consultation prénatale augmente le risque de transmission : le dépistage doit être proposé dès la première visite.",
+   "pathologie": 179,
+   "source": "OMS, Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring (2021) et recommandations de janvier 2026 ; PNLS RDC, normes de PTME ; fiche MédiGuide PTME"
+  },
+  {
+   "id": "2026-12-13-morsure-chien-visage-rage-cat3",
+   "titre": "Enfant mordu au visage par un chien errant à Kinshasa",
+   "theme": "urgences",
+   "niveau": "Niveau 2",
+   "presentation": "Garçon de 7 ans, 22 kg, amené à l'hôpital de référence 2 heures après avoir été mordu par un chien errant qui s'est enfui (Masina, Kinshasa). Deux plaies profondes de la joue gauche qui saignent, une morsure transfixiante du dos de la main droite. Aucun vaccin antirabique antérieur. Carnet de vaccination : vaccins du PEV complets jusqu'à 9 mois (3 doses de pentavalent), aucun rappel depuis. Enfant conscient, hémodynamique stable.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quelle catégorie d'exposition et quel premier geste ?",
+     "options": [
+      "Catégorie II : pansement occlusif serré et vaccin seul",
+      "Catégorie III (morsures transdermiques) : laver immédiatement et longuement (15 minutes) toutes les plaies à l'eau et au savon, rincer abondamment, puis appliquer de la polyvidone iodée",
+      "Cautériser les plaies au fer chaud",
+      "Suturer immédiatement et serré pour limiter la cicatrice"
+     ],
+     "bonne": 1,
+     "explication": "Toute morsure qui traverse la peau est une exposition de catégorie III. Les morsures du visage et de la main sont particulièrement dangereuses (zones riches en terminaisons nerveuses, incubation plus courte). Le lavage immédiat et prolongé à l'eau et au savon réduit fortement la quantité de virus : c'est le geste le plus important et le plus simple, à faire avant tout autre soin."
+    },
+    {
+     "info": "",
+     "question": "Quelle prophylaxie antirabique ?",
+     "options": [
+      "Vaccin seulement, et attendre 10 jours d'observation du chien",
+      "Immunoglobuline antirabique en totalité en IM dans la fesse",
+      "Vaccin antirabique (voie intradermique 0,1 ml en 2 points à J0, J3 et J7, ou IM à J0, J3, J7 et entre J14 et J28) + immunoglobuline antirabique : humaine 20 UI/kg (440 UI) ou équine 40 UI/kg (880 UI), infiltrée au maximum dans et autour de toutes les plaies, diluée dans du sérum physiologique si le volume ne suffit pas pour toutes les plaies",
+      "Vaccination seulement si des signes de rage apparaissent"
+     ],
+     "bonne": 2,
+     "explication": "Catégorie III : vaccin et immunoglobuline. L'animal s'est enfui et ne peut pas être observé : la prophylaxie complète est obligatoire. Depuis 2018, l'OMS recommande d'infiltrer l'immunoglobuline uniquement dans et autour des plaies et de ne plus injecter le reste à distance. La rage déclarée est mortelle dans presque 100 % des cas : la prophylaxie ne se discute pas, quel que soit le délai depuis la morsure."
+    },
+    {
+     "info": "L'hôpital n'a pas d'immunoglobuline aujourd'hui ; une livraison est attendue dans 4 jours. Le vaccin est disponible.",
+     "question": "Que faire ?",
+     "options": [
+      "Commencer le vaccin aujourd'hui et infiltrer l'immunoglobuline dès son arrivée : elle peut encore être donnée jusqu'à 7 jours après la première dose de vaccin",
+      "Attendre l'immunoglobuline pour commencer le vaccin",
+      "Donner l'immunoglobuline seule à son arrivée, sans vaccin",
+      "Renoncer à l'immunoglobuline : c'est trop tard après 24 heures"
+     ],
+     "bonne": 0,
+     "explication": "Le vaccin ne doit jamais être retardé. L'immunoglobuline apporte une protection immédiate en attendant que le vaccin induise des anticorps ; elle reste utile jusqu'au 7e jour après la première dose de vaccin. Au-delà, elle n'est plus indiquée car elle pourrait gêner la réponse vaccinale. Chercher activement une autre structure qui en dispose si l'attente se prolonge."
+    },
+    {
+     "info": "La plaie de la joue est béante (2,5 cm).",
+     "question": "Comment traiter les plaies et prévenir le tétanos ?",
+     "options": [
+      "Suture serrée immédiate, sans antibiotique",
+      "Antibiotique seulement si la plaie s'infecte",
+      "Sérum antitétanique et vaccin antitétanique systématiques dans tous les cas",
+      "Pas de suture serrée d'emblée : rapprochement lâche de la plaie du visage seulement après l'infiltration d'immunoglobuline ; amoxicilline + acide clavulanique 50 mg/kg par jour d'amoxicilline en 2 prises (environ 550 mg 2 fois par jour) pendant 3 à 5 jours (morsures du visage et de la main) ; rappel de vaccin antitétanique (Td), sans immunoglobuline antitétanique puisqu'il a reçu 3 doses"
+     ],
+     "bonne": 3,
+     "explication": "Les morsures sont des plaies contaminées : on évite la suture serrée. Au visage, pour des raisons esthétiques, une suture lâche est possible après l'infiltration d'immunoglobuline (et après son arrivée si elle est différée). Une antibioprophylaxie courte est indiquée pour les morsures profondes, de la main ou du visage. Tétanos : primovaccination de 3 doses, dernière dose il y a plus de 5 ans et plaie à risque : une dose de rappel suffit, l'immunoglobuline antitétanique est réservée aux sujets non ou mal vaccinés. Déclarer la morsure au service de surveillance."
+    }
+   ],
+   "conclusion": "Morsure transdermique par un chien non observable = catégorie III : lavage immédiat 15 minutes, vaccin sans délai et immunoglobuline infiltrée dans les plaies (jusqu'à J7 après la 1re dose si elle manque), pas de suture serrée, antibioprophylaxie pour le visage et la main, rappel antitétanique. La vaccination des chiens reste la mesure la plus efficace pour éliminer la rage.",
+   "pathologie": 8,
+   "source": "OMS, Rabies vaccines: WHO position paper (avril 2018) ; OMS, Expert Consultation on Rabies, 3rd report (2018) ; MSF, Guide clinique et thérapeutique ; fiche MédiGuide Exposition à la rage"
+  },
+  {
+   "id": "2026-12-13-typhoide-azithromycine-perforation",
+   "titre": "Fièvre depuis 8 jours et Widal positif chez un étudiant de Kinshasa",
+   "theme": "antibiotiques",
+   "niveau": "Niveau 1",
+   "presentation": "Étudiant de 23 ans, 60 kg, Kinshasa, consulte au centre de santé pour une fièvre progressive depuis 8 jours, des céphalées, des douleurs abdominales diffuses, une constipation puis quelques selles liquides. Il a déjà pris de l'amoxicilline et de l'artéméther achetés en pharmacie. Température 39,6 °C, FC 88/min, PA 110/70 mmHg, langue saburrale, abdomen sensible sans défense, rate à peine palpable, conscience normale. TDR paludisme négatif. Il apporte un test de Widal « positif » fait dans un laboratoire privé.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Comment interpréter la situation ?",
+     "options": [
+      "Le Widal positif confirme la typhoïde : aucun autre examen n'est utile",
+      "Le TDR est négatif mais il faut quand même traiter un paludisme",
+      "Tableau évocateur de fièvre typhoïde (fièvre prolongée, pouls relativement lent, troubles digestifs) ; le Widal est peu fiable et ne doit pas fonder seul le diagnostic : hémoculture si disponible, NFS, et traitement sur des arguments cliniques en éliminant les autres causes de fièvre",
+      "Attendre le résultat d'une coproculture avant de décider"
+     ],
+     "bonne": 2,
+     "explication": "Le diagnostic de typhoïde est souvent clinique en RDC. Le Widal manque de sensibilité et de spécificité (réactions croisées, infections anciennes, vaccinations) : il conduit à des surdiagnostics et à des traitements inutiles. L'hémoculture est l'examen de référence (positive surtout la 1re semaine). Un TDR négatif chez un patient non traité récemment par un antipaludique rend le paludisme peu probable ; ne pas traiter un paludisme non confirmé. Les automédications antérieures doivent être notées."
+    },
+    {
+     "info": "Pas de signe de gravité ; il peut boire et manger.",
+     "question": "Quel traitement ambulatoire prescrire ?",
+     "options": [
+      "Ciprofloxacine 500 mg 2 fois par jour pendant 3 jours",
+      "Azithromycine 1 g une fois par jour pendant 7 jours ; paracétamol, hydratation, alimentation légère ; revoir à 72 h et revenir immédiatement en cas de douleur abdominale brutale, de sang dans les selles ou de confusion",
+      "Amoxicilline 1 g 3 fois par jour pendant 5 jours",
+      "Chloramphénicol pendant 3 jours"
+     ],
+     "bonne": 1,
+     "explication": "L'azithromycine (1 g par jour pendant 7 jours chez l'adulte) est un traitement oral de première intention de la typhoïde non compliquée, notamment là où la sensibilité aux fluoroquinolones est diminuée, ce qui est fréquent en Afrique. La ciprofloxacine (500 mg 2 fois par jour, 7 jours) n'est utilisable que si la souche est sensible. L'amoxicilline et le chloramphénicol sont limités par les résistances. La fièvre peut mettre 4 à 6 jours à disparaître sous traitement efficace : prévenir le patient."
+    },
+    {
+     "info": "Au 12e jour de la maladie (4e jour d'azithromycine), il revient en urgence pour une douleur abdominale brutale apparue il y a 3 heures. Abdomen dur, défense généralisée, PA 85/50 mmHg, FC 128/min, extrémités froides.",
+     "question": "Quelle conduite tenir ?",
+     "options": [
+      "Remplacer l'azithromycine par la ceftriaxone et observer 48 h",
+      "Antispasmodique et antalgique, puis retour à domicile",
+      "Lavement évacuateur pour la constipation",
+      "Perforation intestinale typhique avec choc : 2 voies veineuses, remplissage par Ringer lactate (500 ml à 1 l rapidement, à répéter selon la réponse), à jeun, sonde gastrique, ceftriaxone 2 g IV + métronidazole 500 mg IV toutes les 8 h, antalgique, et transfert immédiat vers un hôpital pour chirurgie"
+     ],
+     "bonne": 3,
+     "explication": "La perforation iléale survient typiquement entre la 2e et la 3e semaine de la maladie, même sous antibiotique. C'est une urgence chirurgicale : réanimation, antibiothérapie couvrant aussi les anaérobies (ceftriaxone + métronidazole) et laparotomie le plus tôt possible (suture, résection ou iléostomie). Le délai opératoire conditionne la survie. Les cas groupés de typhoïde et de perforations doivent être notifiés."
+    }
+   ],
+   "conclusion": "Le diagnostic de typhoïde repose sur la clinique et l'hémoculture, pas sur le Widal. L'azithromycine 1 g par jour pendant 7 jours est un bon traitement oral de la forme non compliquée. Toute douleur abdominale brutale avec défense ou choc au cours d'une typhoïde est une perforation à opérer en urgence. Prévention : eau potable, hygiène des mains et des aliments, vaccin typhoïdique conjugué.",
+   "pathologie": 3,
+   "source": "OMS, Typhoid and other invasive salmonellosis, surveillance standards et position sur les vaccins typhoïdiques conjugués (2018) ; MSF, Guide clinique et thérapeutique ; fiche MédiGuide Fièvre typhoïde"
+  },
+  {
+   "id": "2026-12-13-tb-vih-rifampicine-dtg-implant",
+   "titre": "Tuberculose chez une femme vivant avec le VIH sous TLD et porteuse d'un implant contraceptif",
+   "theme": "pharmaco",
+   "niveau": "Niveau 1",
+   "presentation": "Femme de 29 ans, 52 kg, vivant avec le VIH, sous TLD depuis 3 ans (charge virale indétectable il y a 6 mois) et cotrimoxazole 960 mg par jour. Implant à l'étonogestrel posé il y a 14 mois ; elle ne souhaite pas de grossesse. Toux depuis 4 semaines, sueurs nocturnes, perte de 4 kg. GeneXpert sur crachat : M. tuberculosis détecté, résistance à la rifampicine non détectée. Pas d'ictère, transaminases normales.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quel traitement antituberculeux prescrire ?",
+     "options": [
+      "RHZE (150/75/400/275 mg) 3 comprimés par jour pendant 2 mois, puis RH (150/75 mg) 3 comprimés par jour pendant 4 mois, sous observation directe, avec pyridoxine 10 à 25 mg par jour",
+      "RHZE 4 comprimés par jour pendant 2 mois puis RH 4 mois",
+      "RHZE pendant 9 mois à cause du VIH",
+      "Arrêter le TLD pendant 2 semaines, puis commencer le traitement antituberculeux"
+     ],
+     "bonne": 0,
+     "explication": "Tuberculose pulmonaire sensible : 6 mois (2 RHZE / 4 RH) en comprimés à doses fixes, selon le poids (40 à 54 kg : 3 comprimés). La durée est la même chez la personne vivant avec le VIH. La pyridoxine prévient la neuropathie liée à l'isoniazide. On n'arrête jamais les antirétroviraux chez une patiente déjà traitée ; le cotrimoxazole est poursuivi."
+    },
+    {
+     "info": "",
+     "question": "Faut-il modifier son traitement antirétroviral ?",
+     "options": [
+      "Aucune modification n'est nécessaire",
+      "Remplacer le TLD par un schéma à base d'éfavirenz",
+      "Arrêter les antirétroviraux pendant toute la phase intensive",
+      "Ajouter un comprimé de dolutégravir 50 mg 12 h après le TLD (soit dolutégravir 50 mg 2 fois par jour) pendant toute la durée du traitement par rifampicine et 2 semaines après son arrêt"
+     ],
+     "bonne": 3,
+     "explication": "La rifampicine est un puissant inducteur enzymatique (UGT1A1, CYP3A) qui diminue fortement les concentrations de dolutégravir : la dose doit être doublée (50 mg 2 fois par jour), ce qui maintient l'efficacité. L'effet inducteur persiste environ 2 semaines après l'arrêt de la rifampicine. Le ténofovir et la lamivudine ne nécessitent pas d'adaptation. Revenir à l'éfavirenz exposerait à plus d'effets indésirables sans bénéfice."
+    },
+    {
+     "info": "",
+     "question": "Que lui dire au sujet de sa contraception ?",
+     "options": [
+      "L'implant reste totalement efficace, rien ne change",
+      "La rifampicine diminue l'efficacité de l'implant : proposer une méthode non affectée, médroxyprogestérone injectable (DMPA 150 mg IM toutes les 12 semaines) ou DIU au cuivre ou au lévonorgestrel, ou à défaut des préservatifs à chaque rapport en plus de l'implant, pendant le traitement et 4 semaines après l'arrêt de la rifampicine",
+      "Ajouter une pilule combinée à l'implant",
+      "Poser un deuxième implant pour doubler la dose"
+     ],
+     "bonne": 1,
+     "explication": "Par induction enzymatique, la rifampicine réduit les concentrations des progestatifs de l'implant et des pilules (combinées ou progestatives), avec un risque de grossesse non désirée. Le DMPA et les DIU ne sont pas concernés. L'effet inducteur persiste environ 4 semaines après l'arrêt. Le dolutégravir n'interagit pas avec les contraceptifs hormonaux. Le préservatif apporte en plus la protection contre les IST."
+    },
+    {
+     "info": "Au 20e jour, elle signale des nausées, des vomissements et des urines foncées ; les conjonctives sont jaunes. ALAT à 6 fois la normale.",
+     "question": "Quelle conduite tenir ?",
+     "options": [
+      "Poursuivre le traitement en ajoutant un antiémétique",
+      "Arrêter seulement le pyrazinamide et continuer le reste",
+      "Hépatite médicamenteuse : arrêter tous les antituberculeux, rechercher d'autres causes (hépatites virales A, B, E, alcool, plantes, cotrimoxazole), surveiller la bilirubine et les transaminases, puis réintroduire les médicaments un à un après normalisation, sous surveillance biologique",
+      "Arrêter définitivement tout traitement antituberculeux"
+     ],
+     "bonne": 2,
+     "explication": "Ictère ou transaminases supérieures à 5 fois la normale (ou à 3 fois avec symptômes) : arrêt de tous les antituberculeux hépatotoxiques (isoniazide, rifampicine, pyrazinamide). Si la tuberculose est grave, un schéma temporaire non hépatotoxique peut être donné en attendant (avis spécialisé). Après normalisation, les médicaments sont réintroduits un à un (souvent rifampicine, puis isoniazide), le pyrazinamide étant souvent abandonné avec allongement de la durée du traitement. Penser aussi aux autres médicaments hépatotoxiques et aux interactions lors de chaque reprise."
+    }
+   ],
+   "conclusion": "La rifampicine impose deux adaptations chez la femme vivant avec le VIH : dolutégravir 50 mg 2 fois par jour pendant le traitement et 2 semaines après, et une contraception non affectée (DMPA, DIU ou préservatif) pendant le traitement et 4 semaines après. Surveiller l'hépatotoxicité, surtout dans les 2 premiers mois.",
+   "pathologie": 5,
+   "source": "OMS, Consolidated guidelines on tuberculosis, Module 4: treatment and care (2025) ; OMS, Consolidated HIV guidelines (2021) et recommandations de janvier 2026 ; OMS, Medical eligibility criteria for contraceptive use (6e édition, 2025) ; PNLT et PNLS RDC"
+  },
+  {
+   "id": "2026-12-13-silverman-premature-32-sa-ppc",
+   "titre": "Prématuré de 32 semaines qui geint : calculer le score de Silverman",
+   "theme": "scores",
+   "niveau": "Niveau 2",
+   "presentation": "Nouveau-né de sexe féminin, né à 32 semaines d'aménorrhée à l'hôpital général de référence de Mbandaka, 1 600 g. La mère est arrivée à dilatation complète et n'a reçu ni corticoïde anténatal ni sulfate de magnésium. Elle a crié à la naissance. À 30 minutes de vie : FR 72/min, SpO₂ 86 % en air ambiant, température 36,4 °C en peau à peau. À l'examen : le thorax est immobile et seul l'abdomen se soulève, tirage intercostal modéré, entonnoir xiphoïdien modéré, battement des ailes du nez modéré, geignement expiratoire audible à l'oreille.",
+   "etapes": [
+    {
+     "info": "",
+     "question": "Quel est le score de Silverman et que signifie-t-il ?",
+     "options": [
+      "8 : détresse respiratoire sévère",
+      "6 : détresse respiratoire modérée",
+      "4 : détresse respiratoire légère",
+      "3 : détresse respiratoire légère"
+     ],
+     "bonne": 1,
+     "explication": "Calcul : balancement thoraco-abdominal (thorax immobile, seul l'abdomen bouge) 1 + tirage intercostal modéré 1 + entonnoir xiphoïdien modéré 1 + battement des ailes du nez modéré 1 + geignement audible à l'oreille 2 = 6. Un score de 4 à 6 traduit une détresse modérée (oxygène, PPC, rechercher une infection) ; de 7 à 10, une détresse sévère. Chez un prématuré de 32 semaines non exposé aux corticoïdes, une détresse dès la naissance évoque d'abord une maladie des membranes hyalines, sans exclure une infection."
+    },
+    {
+     "info": "",
+     "question": "Quelle prise en charge débuter ?",
+     "options": [
+      "Oxygène par lunettes 0,5 l/min seul et mise au sein",
+      "Intubation immédiate et ventilation au ballon pendant le transfert",
+      "PPC (CPAP) à bulles à 5 à 8 cm d'eau par canules nasales, oxygène avec une cible de SpO₂ de 90 à 95 % ; ampicilline 50 mg/kg (80 mg) toutes les 12 h + gentamicine 3 mg/kg (5 mg) une fois par jour ; glucosé 10 % 60 à 80 ml/kg le 1er jour (100 à 130 ml par jour, environ 4 à 5 ml/h) ; incubateur ou peau à peau, glycémie, sonde gastrique ouverte",
+      "Surfactant seul, sans PPC"
+     ],
+     "bonne": 2,
+     "explication": "La PPC précoce est le traitement de base de la maladie des membranes hyalines : elle maintient les alvéoles ouvertes et réduit le recours à la ventilation ; la PPC à bulles fonctionne avec une simple source d'oxygène ou d'air. La cible de SpO₂ (90 à 95 %) évite l'hyperoxie (rétinopathie du prématuré). L'infection ne pouvant être exclue, on donne ampicilline + gentamicine (dose de gentamicine réduite à 3 mg/kg chez le moins de 2 kg la 1re semaine), à arrêter à 48 h si l'évolution, la CRP et l'hémoculture le permettent. Le surfactant, s'il est disponible, se donne en complément de la PPC quand le besoin en oxygène dépasse 30 à 40 %."
+    },
+    {
+     "info": "Après 10 heures sous PPC à 6 cm d'eau, l'enfant allait mieux (Silverman 3). Brusquement, la SpO₂ chute à 70 %, le score de Silverman passe à 9, le thorax droit est distendu et le murmure vésiculaire est diminué à droite.",
+     "question": "Que suspecter et que faire ?",
+     "options": [
+      "Pneumothorax sous PPC : exsufflation à l'aiguille (cathéter court relié à un robinet et une seringue) dans le 2e espace intercostal sur la ligne médioclaviculaire, ou le 4e espace sur la ligne axillaire antérieure, du côté atteint, puis drainage si récidive ; transillumination ou radiographie si l'état le permet",
+      "Augmenter la pression de PPC à 12 cm d'eau",
+      "Furosémide IV pour un œdème pulmonaire",
+      "Arrêter définitivement la PPC"
+     ],
+     "bonne": 0,
+     "explication": "Une aggravation brutale et asymétrique sous PPC doit faire évoquer d'abord un pneumothorax, complication connue de la maladie des membranes hyalines et de la pression positive. L'exsufflation à l'aiguille sauve la vie en cas de pneumothorax compressif. Augmenter la pression l'aggraverait. Les autres causes d'aggravation brutale à vérifier : canules déplacées ou bouchées, distension abdominale, source d'oxygène vide."
+    },
+    {
+     "info": "Au 2e jour, l'enfant stabilisé sous PPC fait des apnées de plus de 20 secondes avec bradycardie, qui cèdent à la stimulation.",
+     "question": "Quel traitement ajouter ?",
+     "options": [
+      "Phénobarbital 20 mg/kg en dose de charge",
+      "Arrêter l'alimentation et augmenter l'oxygène à 100 %",
+      "Aminophylline IV continue à forte dose",
+      "Citrate de caféine : dose de charge 20 mg/kg (32 mg) IV lente ou par voie orale, puis 5 mg/kg par jour (8 mg, jusqu'à 10 mg/kg) à partir de 24 h après la charge ; vérifier la glycémie, la température et rechercher une infection"
+     ],
+     "bonne": 3,
+     "explication": "Les apnées du prématuré sont fréquentes avant 34 semaines ; le citrate de caféine réduit les apnées, facilite le sevrage de la PPC et améliore le pronostic neurologique. Toute apnée nouvelle impose aussi de rechercher une cause : hypoglycémie, hypothermie, infection, anémie. Le phénobarbital n'est indiqué qu'en cas de convulsions, et l'oxygène à 100 % expose à la rétinopathie."
+    }
+   ],
+   "conclusion": "Le score de Silverman se calcule en moins d'une minute et se répète pour suivre l'évolution : 4 à 6 = détresse modérée, 7 ou plus = détresse sévère. Chez le prématuré, PPC à bulles précoce, SpO₂ cible 90 à 95 %, antibiotiques si une infection n'est pas exclue et caféine pour les apnées. Prévention : corticoïdes anténatals (dexaméthasone 6 mg IM toutes les 12 h, 4 doses) entre 24 et 34 semaines et sulfate de magnésium avant 32 semaines.",
+   "pathologie": 217,
+   "source": "OMS, recommendations for care of the preterm or low-birth-weight infant (2022) ; OMS, recommendations on antenatal corticosteroids (2022) ; OMS, Pocket book of hospital care for children ; Silverman et Andersen, 1956"
   }
  ]
 }
