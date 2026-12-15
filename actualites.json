@@ -1,62 +1,62 @@
 {
- "dateActualites": "14 décembre 2026",
- "dateIsoActualites": "2026-12-14",
+ "dateActualites": "15 décembre 2026",
+ "dateIsoActualites": "2026-12-15",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · NOUVELLE RECOMMANDATION OMS",
-   "titre": "Sepsis : guide OMS",
+   "etiquette": "SUJET DU JOUR · PRÉQUALIFICATION OMS",
+   "titre": "Diabète : sémaglutide",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "11 millions de décès liés au sepsis par an, 1 décès sur 5 dans le monde (OMS, données 2017) ; lignes directrices publiées le 11/12/2026",
-   "texte": "L'OMS a publié le 11 décembre ses lignes directrices sur la prise en charge clinique du sepsis chez l'adulte et l'enfant, centrées sur les 48 premières heures d'hospitalisation et applicables aussi dans les hôpitaux sans service de réanimation.",
+   "chiffre": "589 millions d'adultes diabétiques dans le monde, dont environ 25 millions en Afrique (FID, Atlas 2025) ; préqualification OMS le 14/12/2026",
+   "texte": "L'OMS a préqualifié le 14 décembre le sémaglutide injectable de Novo Nordisk pour le diabète de type 2 : c'est le premier sémaglutide à obtenir ce label de qualité, qui facilite les achats par les agences internationales et les pays à revenu faible.",
    "details": [
-    "Le sepsis est une dysfonction d'organes menaçant la vie due à une réponse inadaptée à une infection ; selon l'OMS, il a touché 48,9 millions de personnes et causé 11 millions de décès en 2017 (environ 20 % des décès mondiaux), dont 2,9 millions chez les enfants de moins de 5 ans, et environ 85 % des cas surviennent dans les pays à ressources limitées",
-    "Les nouvelles lignes directrices de l'OMS (11/12/2026) couvrent le remplissage vasculaire, la surveillance de la circulation, les vasopresseurs, la transfusion, les hémocultures et certains traitements adjuvants, quel que soit le germe ; elles ne fixent pas de schéma antibiotique, qui reste à adapter au foyer et à l'écologie locale",
-    "Points clés : ne pas utiliser d'hydroxyéthylamidon ; chez l'adulte en choc septique qui ne répond pas au remplissage, préférer la noradrénaline à la dopamine ; corticoïdes seulement dans les indications appropriées",
-    "En pratique en RDC : repérer tôt (fièvre ou hypothermie, FR ≥ 22/min, confusion, PA systolique ≤ 100 mmHg, marbrures, TRC allongé, oligurie), faire hémocultures et TDR paludisme sans retarder l'antibiotique, puis antibiotique IV dans l'heure (sans foyer évident : ceftriaxone 2 g, + gentamicine 5 mg/kg si choc) et contrôler le foyer (abcès, péritonite, rétention utérine)",
-    "Remplissage prudent par Ringer lactate (500 à 1 000 ml chez l'adulte en hypotension) avec réévaluation après chaque bolus et arrêt devant crépitants, hypoxie ou turgescence jugulaire ; noradrénaline si l'hypotension persiste (possible au début sur une bonne voie périphérique), hydrocortisone 50 mg IV toutes les 6 h si les besoins restent élevés ; chez le nouveau-né et l'enfant, suivre les fiches pédiatriques",
-    "Prévenir : hygiène des mains et des soins, accouchement propre, vaccination, traitement précoce des infections et bon usage des antibiotiques pour limiter les sepsis à germes résistants"
+    "La préqualification OMS garantit qu'un médicament est sûr, efficace et de qualité contrôlée ; elle permet aux acheteurs internationaux et aux programmes nationaux de l'acheter en confiance ; le brevet du sémaglutide a expiré en 2026 en Inde, en Chine, au Brésil et au Canada, et des génériques moins chers arrivent (Reuters, 14/12/2026)",
+    "Le diabète touche 589 millions d'adultes dans le monde, dont environ 252 millions l'ignorent ; en Afrique, environ 25 millions d'adultes sont diabétiques, 73 % ne sont pas diagnostiqués (record mondial) et ce nombre pourrait atteindre 60 millions en 2050 (FID, Atlas 2025)",
+    "Le sémaglutide (agoniste du GLP-1, 1 injection sous-cutanée par semaine) fait baisser la glycémie et le poids et réduit les événements cardiovasculaires ; l'OMS a inscrit les agonistes du GLP-1 en 2025 sur sa liste des médicaments essentiels pour le diabète de type 2 avec maladie cardiovasculaire, maladie rénale chronique ou obésité",
+    "En pratique en RDC, rien ne change pour la base du traitement : mode de vie et metformine en 1re intention, gliclazide en 2e intention, insuline si échec ou glycémies très élevées ; réserver le sémaglutide, s'il est disponible, aux patients obèses ou avec maladie cardiovasculaire ou rénale (débuter à 0,25 mg par semaine pendant 4 semaines puis 0,5 mg, jusqu'à 1 mg)",
+    "Précautions : nausées et vomissements fréquents au début (augmenter lentement, bien boire) ; contre-indiqué pendant la grossesse et en cas d'antécédent de cancer médullaire de la thyroïde ; arrêter en cas de douleur abdominale évoquant une pancréatite ; réduire le sulfamide ou l'insuline associés pour éviter l'hypoglycémie",
+    "Dépister : glycémie chez tout adulte de plus de 40 ans, en surpoids, hypertendu, vivant avec le VIH ou tuberculeux ; à chaque visite, mesurer la PA, examiner les pieds et contrôler la fonction rénale"
    ],
-   "couleur": "#880E4F",
-   "icone": "🩺",
-   "pathologie": 186,
-   "source": "OMS, « WHO guidelines on the clinical management of sepsis » du 11/12/2026 ; OMS, aide-mémoire « Sepsis » (données Global Burden of Disease 2017, The Lancet, 2020)",
-   "pictogramme": "bacterie"
+   "couleur": "#1A237E",
+   "icone": "💉",
+   "pathologie": 44,
+   "source": "Reuters, « WHO prequalifies Novo Nordisk's injectable semaglutide for type 2 diabetes » du 14/12/2026 ; FID, Atlas du diabète, 11e édition (avril 2025) et fiche Afrique ; OMS, Liste modèle des médicaments essentiels 2025",
+   "pictogramme": "glucometre"
   },
   {
-   "etiquette": "NOUVELLE ÉTUDE · THE LANCET HIV",
-   "titre": "Vaccin Ebola et VIH",
-   "lieu": "Burkina Faso · Sénégal · Canada",
-   "chiffre": "251 personnes vivant avec le VIH sous ARV, dont 152 au Burkina Faso (The Lancet HIV, décembre 2026)",
-   "texte": "Un essai de phase 2 publié dans The Lancet HIV montre que le vaccin rVSVΔG-ZEBOV-GP est sûr et immunogène chez les adolescents et adultes vivant avec le VIH sous traitement antirétroviral.",
+   "etiquette": "AUJOURD'HUI · OMS",
+   "titre": "Ebola : avis du SAGE",
+   "lieu": "Genève · RDC",
+   "chiffre": "Réunion extraordinaire du SAGE le 15/12/2026, 12 h à 16 h UTC (OMS)",
+   "texte": "Le groupe d'experts de l'OMS sur la vaccination (SAGE) se réunit aujourd'hui pour examiner les nouvelles données sur la protection croisée que pourrait conférer le vaccin Ervebo contre le virus Bundibugyo.",
    "details": [
-    "Essai multicentrique, randomisé, en double aveugle contre placebo, mené au Burkina Faso, au Sénégal et au Canada chez 251 adolescents et adultes vivant avec le VIH sous ARV : une dose de vaccin a entraîné une réponse en anticorps nettement supérieure au placebo, sans problème de tolérance notable, et les paramètres liés au VIH influençaient peu la réponse",
-    "Ce vaccin (Ervebo) protège contre le virus Ebola Zaïre : il n'est pas homologué contre le virus Bundibugyo responsable de l'épidémie actuelle en RDC, pour laquelle le vaccin ChAdOx1 BDBV est en cours d'évaluation (essai TUMAINI)",
-    "En pratique : lors des futures campagnes contre Ebola Zaïre, les personnes vivant avec le VIH sous ARV ne doivent pas être écartées de la vaccination ; vérifier que le traitement ARV est bien suivi et que la charge virale est contrôlée",
-    "Profiter de chaque contact pour proposer le dépistage du VIH et la mise sous ARV, qui protège aussi la réponse aux vaccins"
+    "Le SAGE conseillera l'OMS sur l'usage éventuel d'Ervebo dans l'épidémie actuelle, en riposte programmatique ou dans le cadre de la recherche ; depuis août 2026, l'OMS estime les preuves insuffisantes et ne recommande Ervebo contre le Bundibugyo que dans un protocole de recherche",
+    "L'étude BRAVO (Epicentre) évalue l'efficacité d'Ervebo chez environ 20 000 travailleurs de première ligne en RDC ; le vaccin spécifique ChAdOx1 BDBV est évalué dans l'essai TUMAINI",
+    "En attendant l'avis : aucun vaccin ni traitement n'est homologué contre le virus Bundibugyo ; la protection des soignants repose sur le triage, l'hygiène des mains et l'EPI complet devant tout cas suspect",
+    "Suivre les consignes officielles du ministère de la Santé et de l'OMS qui seront publiées après la réunion"
    ],
    "couleur": "#4A148C",
    "icone": "💉",
    "pathologie": 63,
-   "source": "The Lancet HIV, essai de phase 2 rVSVΔG-ZEBOV-GP chez les personnes vivant avec le VIH (décembre 2026) ; APA News, 13/12/2026",
+   "source": "OMS, annonce de la réunion extraordinaire du SAGE du 15/12/2026 ; OMS, orientations d'urgence sur l'usage d'Ervebo du 31/08/2026 ; ClinicalTrials.gov NCT07903350 (BRAVO)",
    "pictogramme": "seringue"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
    "titre": "Ebola : 13 037 cas",
-   "lieu": "RDC · 69 zones de santé · 8 provinces · Ituri épicentre",
-   "chiffre": "13 037 cas confirmés et 6 495 décès, létalité 49,8 % (autorités congolaises, bilan au 09/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 13 000 cas confirmés ; l'OMS avertit que l'escalade des violences en Ituri rend la riposte « presque impossible ».",
+   "lieu": "RDC · 69 zones de santé · Ituri épicentre",
+   "chiffre": "13 037 cas confirmés et 6 495 décès, létalité 49,8 % (autorités congolaises, bilan au 09/12/2026, repris par les CDC le 12/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 000 cas confirmés ; la transmission reste active et l'insécurité en Ituri entrave la riposte.",
    "details": [
-    "Bilan au 9 décembre : 13 037 cas confirmés et 6 495 décès (létalité 49,8 %) selon les autorités sanitaires congolaises, avec de nouveaux cas surtout en Ituri et au Nord-Kivu (létalité de 57 % au Nord-Kivu) ; au 8 décembre, 3 584 guérisons et 1 073 patients en cours de prise en charge dans 69 zones de santé de 8 provinces (Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Tshopo) ; l'OMS maintient l'urgence de santé publique de portée internationale",
-    "Le 9 décembre au Conseil de sécurité, le Dr Tedros a demandé des trêves d'au moins six mois entre les parties au conflit dans toutes les provinces concernées ; James Swan, chef de la MONUSCO, a dénoncé les attaques contre les équipes de riposte et les structures de santé et estimé que l'épidémie « ne montre aucun signe de ralentissement » ; le 6 décembre, deux transporteurs de matériel de riposte ont été tués et sept zones de santé de l'Ituri restent pratiquement coupées de la riposte",
-    "Le vaccin ChAdOx1 BDBV est évalué dans l'essai TUMAINI par vaccination en anneau des contacts à haut risque ; aucun vaccin ni traitement n'est encore homologué contre le virus Bundibugyo ; les capacités de prise en charge sont en cours d'extension",
+    "Bilan au 9 décembre : 13 037 cas confirmés et 6 495 décès (létalité 49,8 %) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas et 4 032 décès (28 zones de santé sur 36), Nord-Kivu 3 716 cas et 2 116 décès (18 sur 34), Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; l'OMS maintient l'urgence de santé publique de portée internationale ; le Nigeria a été déclaré indemne le 7 décembre après 42 jours sans cas",
+    "Insécurité : le 11 décembre, des affrontements ont atteint le poste de santé de MSF au camp de déplacés de Plaine Savo (Djugu, Ituri), et MSF a suspendu temporairement ses activités ; le 9 décembre, le Dr Tedros a demandé au Conseil de sécurité des trêves d'au moins six mois",
+    "À Beni (Nord-Kivu), des agents de la riposte ont manifesté le 14 décembre pour réclamer des arriérés de primes, perturbant les activités ; des relais communautaires de l'aire de santé Madrandele sont en grève depuis le 8 décembre, ce qui fragilise la surveillance",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Autorités congolaises, bilan au 09/12/2026 (AFP/Boursorama et Africa Radio, 11/12/2026 ; APA, décembre 2026) ; ONU Info et Radio Okapi du 13/12/2026 ; RTNC, bilan au 08/12/2026 ; ONU Info et Radio Okapi du 10/12/2026 (Conseil de sécurité du 09/12/2026) ; CEPI, communiqué du 30/11/2026",
+   "source": "Autorités congolaises, bilan au 09/12/2026 (CDC, situation au 12/12/2026 ; Africa CDC) ; ECDC, point du 10/12/2026 ; Actualite.cd du 14/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 15/12/2026 (Beni) ; ACP, décembre 2026 (Madrandele) ; ONU Info du 10/12/2026 (Conseil de sécurité)",
    "pictogramme": "virus"
   },
   {
