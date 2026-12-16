@@ -1,62 +1,63 @@
 {
- "dateActualites": "15 décembre 2026",
- "dateIsoActualites": "2026-12-15",
+ "dateActualites": "16 décembre 2026",
+ "dateIsoActualites": "2026-12-16",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · PRÉQUALIFICATION OMS",
-   "titre": "Diabète : sémaglutide",
+   "etiquette": "SUJET DU JOUR · NOUVELLE RECOMMANDATION",
+   "titre": "Cœur : prévenir tôt",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "589 millions d'adultes diabétiques dans le monde, dont environ 25 millions en Afrique (FID, Atlas 2025) ; préqualification OMS le 14/12/2026",
-   "texte": "L'OMS a préqualifié le 14 décembre le sémaglutide injectable de Novo Nordisk pour le diabète de type 2 : c'est le premier sémaglutide à obtenir ce label de qualité, qui facilite les achats par les agences internationales et les pays à revenu faible.",
+   "chiffre": "19,8 millions de décès cardiovasculaires en 2022, dont 80 % dans les pays à revenu faible ou intermédiaire (OMS) ; recommandation ACC/AHA publiée le 10/12/2026",
+   "texte": "L'American College of Cardiology et l'American Heart Association ont publié le 10 décembre leur nouvelle recommandation de prévention primaire des maladies cardiovasculaires, qui remplace celle de 2019 : la prévention doit commencer dès l'enfance et se poursuivre toute la vie.",
    "details": [
-    "La préqualification OMS garantit qu'un médicament est sûr, efficace et de qualité contrôlée ; elle permet aux acheteurs internationaux et aux programmes nationaux de l'acheter en confiance ; le brevet du sémaglutide a expiré en 2026 en Inde, en Chine, au Brésil et au Canada, et des génériques moins chers arrivent (Reuters, 14/12/2026)",
-    "Le diabète touche 589 millions d'adultes dans le monde, dont environ 252 millions l'ignorent ; en Afrique, environ 25 millions d'adultes sont diabétiques, 73 % ne sont pas diagnostiqués (record mondial) et ce nombre pourrait atteindre 60 millions en 2050 (FID, Atlas 2025)",
-    "Le sémaglutide (agoniste du GLP-1, 1 injection sous-cutanée par semaine) fait baisser la glycémie et le poids et réduit les événements cardiovasculaires ; l'OMS a inscrit les agonistes du GLP-1 en 2025 sur sa liste des médicaments essentiels pour le diabète de type 2 avec maladie cardiovasculaire, maladie rénale chronique ou obésité",
-    "En pratique en RDC, rien ne change pour la base du traitement : mode de vie et metformine en 1re intention, gliclazide en 2e intention, insuline si échec ou glycémies très élevées ; réserver le sémaglutide, s'il est disponible, aux patients obèses ou avec maladie cardiovasculaire ou rénale (débuter à 0,25 mg par semaine pendant 4 semaines puis 0,5 mg, jusqu'à 1 mg)",
-    "Précautions : nausées et vomissements fréquents au début (augmenter lentement, bien boire) ; contre-indiqué pendant la grossesse et en cas d'antécédent de cancer médullaire de la thyroïde ; arrêter en cas de douleur abdominale évoquant une pancréatite ; réduire le sulfamide ou l'insuline associés pour éviter l'hypoglycémie",
-    "Dépister : glycémie chez tout adulte de plus de 40 ans, en surpoids, hypertendu, vivant avec le VIH ou tuberculeux ; à chaque visite, mesurer la PA, examiner les pieds et contrôler la fonction rénale"
+    "Les maladies cardiovasculaires sont la première cause de décès dans le monde : 19,8 millions de morts en 2022 (32 % des décès), dont 85 % par infarctus ou AVC et environ 80 % dans les pays à revenu faible ou intermédiaire (OMS)",
+    "Nouveau : premières recommandations dédiées à l'enfant, avec IMC chaque année dès 2 ans, mesure de la pression artérielle chaque année dès 3 ans et bilan lipidique entre 9 et 11 ans ; l'histoire obstétricale de la femme (complications de grossesse) est prise en compte dans l'évaluation du risque, et un trouble de l'érection chez l'homme peut annoncer une maladie vasculaire des années avant un accident",
+    "Mode de vie : tabac, vapotage, consommation excessive ou épisodique massive d'alcool et usage fréquent de cannabis nuisent au cœur ; l'activité physique régulière, y compris le renforcement musculaire, et une alimentation saine restent la base ; le traitement hormonal de la ménopause n'est pas recommandé dans le seul but de prévenir les maladies cardiovasculaires",
+    "Le seuil de traitement par statine est abaissé : recommandée si le risque à 10 ans (score PREVENT) atteint 5 % ou plus, à envisager entre 3 et 5 % ; cette recommandation complète celles de 2025-2026 sur l'HTA, la dyslipidémie et le syndrome cardio-rénal-métabolique",
+    "En pratique en RDC : mesurer la PA à chaque consultation d'adulte et chez l'enfant dès 3 ans, confirmer l'HTA (≥ 140/90 à 2 visites) puis traiter selon le protocole HEARTS (amlodipine 5 mg, puis 10 mg ou association) ; dépister le diabète et la maladie rénale ; évaluer le risque global avec les tableaux de l'OMS",
+    "Prévention pour tous : moins de 5 g de sel par jour (limiter cubes de bouillon et poisson salé), arrêt du tabac, alcool limité, 30 minutes d'activité par jour ; suivre chaque année la PA et la glycémie des femmes ayant eu une pré-éclampsie ou un diabète gestationnel"
    ],
-   "couleur": "#1A237E",
-   "icone": "💉",
-   "pathologie": 44,
-   "source": "Reuters, « WHO prequalifies Novo Nordisk's injectable semaglutide for type 2 diabetes » du 14/12/2026 ; FID, Atlas du diabète, 11e édition (avril 2025) et fiche Afrique ; OMS, Liste modèle des médicaments essentiels 2025",
-   "pictogramme": "glucometre"
+   "couleur": "#880E4F",
+   "icone": "❤️",
+   "pathologie": 42,
+   "source": "ACC/AHA, Guideline on the Primary Prevention of Cardiovascular Disease (JACC et Circulation) et communiqué du 10/12/2026 ; AHA, « Top Things to Know » du 10/12/2026 ; OMS, aide-mémoire Maladies cardiovasculaires (données 2022)",
+   "pictogramme": "coeur"
   },
   {
-   "etiquette": "AUJOURD'HUI · OMS",
-   "titre": "Ebola : avis du SAGE",
-   "lieu": "Genève · RDC",
-   "chiffre": "Réunion extraordinaire du SAGE le 15/12/2026, 12 h à 16 h UTC (OMS)",
-   "texte": "Le groupe d'experts de l'OMS sur la vaccination (SAGE) se réunit aujourd'hui pour examiner les nouvelles données sur la protection croisée que pourrait conférer le vaccin Ervebo contre le virus Bundibugyo.",
+   "etiquette": "DANS LE MONDE · CANCER",
+   "titre": "Cancer : test sanguin",
+   "lieu": "États-Unis · monde",
+   "chiffre": "Homologation par la FDA le 15/12/2026",
+   "texte": "La FDA américaine a homologué le 15 décembre le test Galleri (GRAIL), premier test approuvé pour dépister plusieurs types de cancer à partir d'une seule prise de sang.",
    "details": [
-    "Le SAGE conseillera l'OMS sur l'usage éventuel d'Ervebo dans l'épidémie actuelle, en riposte programmatique ou dans le cadre de la recherche ; depuis août 2026, l'OMS estime les preuves insuffisantes et ne recommande Ervebo contre le Bundibugyo que dans un protocole de recherche",
-    "L'étude BRAVO (Epicentre) évalue l'efficacité d'Ervebo chez environ 20 000 travailleurs de première ligne en RDC ; le vaccin spécifique ChAdOx1 BDBV est évalué dans l'essai TUMAINI",
-    "En attendant l'avis : aucun vaccin ni traitement n'est homologué contre le virus Bundibugyo ; la protection des soignants repose sur le triage, l'hygiène des mains et l'EPI complet devant tout cas suspect",
-    "Suivre les consignes officielles du ministère de la Santé et de l'OMS qui seront publiées après la réunion"
+    "Le test recherche dans le sang des fragments d'ADN libérés par les tumeurs ; le fabricant rappelle qu'il ne remplace pas les dépistages recommandés pour chaque cancer",
+    "Ce test reste coûteux et n'est pas disponible en RDC ; un résultat positif doit toujours être confirmé par des examens diagnostiques (imagerie, biopsie)",
+    "En pratique en RDC, les dépistages qui sauvent des vies restent simples : inspection visuelle à l'acide acétique (IVA) ou test HPV pour le col de l'utérus chez les femmes de 30 à 49 ans (dès 25 ans si VIH), examen clinique des seins, vaccination HPV des filles de 9 à 14 ans",
+    "Orienter sans délai toute femme présentant des saignements après les rapports ou après la ménopause, ou une masse du sein"
    ],
    "couleur": "#4A148C",
-   "icone": "💉",
-   "pathologie": 63,
-   "source": "OMS, annonce de la réunion extraordinaire du SAGE du 15/12/2026 ; OMS, orientations d'urgence sur l'usage d'Ervebo du 31/08/2026 ; ClinicalTrials.gov NCT07903350 (BRAVO)",
-   "pictogramme": "seringue"
+   "icone": "🧬",
+   "pathologie": 232,
+   "source": "GRAIL, communiqué « FDA approves GRAIL's Galleri » du 15/12/2026",
+   "pictogramme": "ruban"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 037 cas",
+   "titre": "Ebola : 13 210 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 037 cas confirmés et 6 495 décès, létalité 49,8 % (autorités congolaises, bilan au 09/12/2026, repris par les CDC le 12/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 000 cas confirmés ; la transmission reste active et l'insécurité en Ituri entrave la riposte.",
+   "chiffre": "13 210 cas confirmés et 6 598 décès, létalité 49,9 % (INSP, repris par l'Africa CDC, bilan au 12/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 200 cas confirmés et 1 082 patients sont hospitalisés ou isolés ; le groupe d'experts de l'OMS (SAGE) s'est réuni le 15 décembre sur l'usage du vaccin Ervebo, son avis est attendu.",
    "details": [
-    "Bilan au 9 décembre : 13 037 cas confirmés et 6 495 décès (létalité 49,8 %) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas et 4 032 décès (28 zones de santé sur 36), Nord-Kivu 3 716 cas et 2 116 décès (18 sur 34), Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; l'OMS maintient l'urgence de santé publique de portée internationale ; le Nigeria a été déclaré indemne le 7 décembre après 42 jours sans cas",
+    "Bilan au 12 décembre : 13 210 cas confirmés et 6 598 décès (létalité 49,9 %), 1 082 patients hospitalisés ou isolés (INSP) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas (28 zones de santé sur 36), Nord-Kivu 3 716 cas (18 sur 34), Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; le Nigeria a été déclaré indemne le 7 décembre ; l'OMS maintient l'urgence de santé publique de portée internationale",
     "Insécurité : le 11 décembre, des affrontements ont atteint le poste de santé de MSF au camp de déplacés de Plaine Savo (Djugu, Ituri), et MSF a suspendu temporairement ses activités ; le 9 décembre, le Dr Tedros a demandé au Conseil de sécurité des trêves d'au moins six mois",
     "À Beni (Nord-Kivu), des agents de la riposte ont manifesté le 14 décembre pour réclamer des arriérés de primes, perturbant les activités ; des relais communautaires de l'aire de santé Madrandele sont en grève depuis le 8 décembre, ce qui fragilise la surveillance",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
+    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est recommandé que dans un protocole de recherche (OMS, 31/08/2026), le SAGE a examiné le 15 décembre de nouvelles données de protection croisée ; les essais TUMAINI et BRAVO se poursuivent en Ituri ; suivre les consignes du ministère de la Santé",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Autorités congolaises, bilan au 09/12/2026 (CDC, situation au 12/12/2026 ; Africa CDC) ; ECDC, point du 10/12/2026 ; Actualite.cd du 14/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 15/12/2026 (Beni) ; ACP, décembre 2026 (Madrandele) ; ONU Info du 10/12/2026 (Conseil de sécurité)",
+   "source": "INSP, bilan au 12/12/2026 (Africa CDC, repris par Afreeque) ; CDC, situation au 12/12/2026 ; ECDC, point du 10/12/2026 ; OMS, réunion extraordinaire du SAGE du 15/12/2026 ; Actualite.cd du 13/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 15/12/2026 (Beni) ; ONU Info du 10/12/2026",
    "pictogramme": "virus"
   },
   {
