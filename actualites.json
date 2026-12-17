@@ -1,53 +1,51 @@
 {
- "dateActualites": "16 décembre 2026",
- "dateIsoActualites": "2026-12-16",
+ "dateActualites": "17 décembre 2026",
+ "dateIsoActualites": "2026-12-17",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · NOUVELLE RECOMMANDATION",
-   "titre": "Cœur : prévenir tôt",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "19,8 millions de décès cardiovasculaires en 2022, dont 80 % dans les pays à revenu faible ou intermédiaire (OMS) ; recommandation ACC/AHA publiée le 10/12/2026",
-   "texte": "L'American College of Cardiology et l'American Heart Association ont publié le 10 décembre leur nouvelle recommandation de prévention primaire des maladies cardiovasculaires, qui remplace celle de 2019 : la prévention doit commencer dès l'enfance et se poursuivre toute la vie.",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET",
+   "titre": "Drépanocytose et palu",
+   "lieu": "Ouganda · Afrique · RDC",
+   "chiffre": "1 795 enfants drépanocytaires : 55 % d'hospitalisations pour paludisme en moins sous DHA-PPQ hebdomadaire (essai H-PRIME, The Lancet, décembre 2026)",
+   "texte": "Publié ce mois-ci dans The Lancet, l'essai H-PRIME mené dans l'est de l'Ouganda montre que la dihydroartémisinine-pipéraquine (DHA-PPQ) prise chaque semaine protège mieux les enfants drépanocytaires du paludisme que la sulfadoxine-pyriméthamine (SP) mensuelle ; les auteurs demandent de revoir les recommandations.",
    "details": [
-    "Les maladies cardiovasculaires sont la première cause de décès dans le monde : 19,8 millions de morts en 2022 (32 % des décès), dont 85 % par infarctus ou AVC et environ 80 % dans les pays à revenu faible ou intermédiaire (OMS)",
-    "Nouveau : premières recommandations dédiées à l'enfant, avec IMC chaque année dès 2 ans, mesure de la pression artérielle chaque année dès 3 ans et bilan lipidique entre 9 et 11 ans ; l'histoire obstétricale de la femme (complications de grossesse) est prise en compte dans l'évaluation du risque, et un trouble de l'érection chez l'homme peut annoncer une maladie vasculaire des années avant un accident",
-    "Mode de vie : tabac, vapotage, consommation excessive ou épisodique massive d'alcool et usage fréquent de cannabis nuisent au cœur ; l'activité physique régulière, y compris le renforcement musculaire, et une alimentation saine restent la base ; le traitement hormonal de la ménopause n'est pas recommandé dans le seul but de prévenir les maladies cardiovasculaires",
-    "Le seuil de traitement par statine est abaissé : recommandée si le risque à 10 ans (score PREVENT) atteint 5 % ou plus, à envisager entre 3 et 5 % ; cette recommandation complète celles de 2025-2026 sur l'HTA, la dyslipidémie et le syndrome cardio-rénal-métabolique",
-    "En pratique en RDC : mesurer la PA à chaque consultation d'adulte et chez l'enfant dès 3 ans, confirmer l'HTA (≥ 140/90 à 2 visites) puis traiter selon le protocole HEARTS (amlodipine 5 mg, puis 10 mg ou association) ; dépister le diabète et la maladie rénale ; évaluer le risque global avec les tableaux de l'OMS",
-    "Prévention pour tous : moins de 5 g de sel par jour (limiter cubes de bouillon et poisson salé), arrêt du tabac, alcool limité, 30 minutes d'activité par jour ; suivre chaque année la PA et la glycémie des femmes ayant eu une pré-éclampsie ou un diabète gestationnel"
+    "Le paludisme est l'une des premières causes de crises, d'anémie aiguë et de décès chez l'enfant drépanocytaire en Afrique ; environ 515 000 enfants sont nés avec une drépanocytose dans le monde en 2021, en grande majorité en Afrique subsaharienne, et la RDC fait partie des pays les plus touchés (1 à 2 % des naissances)",
+    "Nouveau : chez 1 795 enfants de 1 à 10 ans atteints de drépanocytose SS, la DHA-PPQ hebdomadaire a réduit de 55 % les hospitalisations liées au paludisme par rapport à la SP mensuelle (traitement standard en Ouganda), et a aussi été supérieure au cotrimoxazole quotidien ; l'essai a été arrêté précocement pour efficacité, sans effet indésirable grave ou inattendu et avec des données rassurantes sur la tolérance cardiaque",
+    "Ces résultats confirment l'essai CHEMCHA (Ouganda et Malawi, 2025 : 80 % de paludisme clinique en moins), alors que la résistance à la SP est élevée en Afrique de l'Est ; les auteurs invitent les comités de recommandations à envisager de remplacer les médicaments actuels par la DHA-PPQ",
+    "En pratique en RDC, tant que le protocole national n'a pas changé : poursuivre la chimioprévention prévue par le programme national, avec moustiquaire imprégnée chaque nuit, pénicilline V jusqu'à au moins 5 ans, acide folique, vaccins à jour et hydroxyurée chez les enfants éligibles",
+    "Toute fièvre chez un enfant drépanocytaire est une urgence : TDR ou goutte épaisse, hémocultures si possible, ceftriaxone dès la suspicion d'infection, traitement immédiat d'un paludisme confirmé (artésunate injectable si signes de gravité) ; contrôler l'hémoglobine et palper la rate (séquestration splénique)"
    ],
-   "couleur": "#880E4F",
-   "icone": "❤️",
-   "pathologie": 42,
-   "source": "ACC/AHA, Guideline on the Primary Prevention of Cardiovascular Disease (JACC et Circulation) et communiqué du 10/12/2026 ; AHA, « Top Things to Know » du 10/12/2026 ; OMS, aide-mémoire Maladies cardiovasculaires (données 2022)",
-   "pictogramme": "coeur"
+   "couleur": "#6A1B9A",
+   "icone": "🩸",
+   "pathologie": 32,
+   "source": "The Lancet, essai H-PRIME (Williams et al.), décembre 2026 ; Imperial College London et Medical Xpress, décembre 2026 ; The Lancet Infectious Diseases, essai CHEMCHA, mars 2025 ; GBD 2021, The Lancet Haematology, juin 2023",
+   "pictogramme": "goutte"
   },
   {
-   "etiquette": "DANS LE MONDE · CANCER",
-   "titre": "Cancer : test sanguin",
-   "lieu": "États-Unis · monde",
-   "chiffre": "Homologation par la FDA le 15/12/2026",
-   "texte": "La FDA américaine a homologué le 15 décembre le test Galleri (GRAIL), premier test approuvé pour dépister plusieurs types de cancer à partir d'une seule prise de sang.",
+   "etiquette": "DANS LE MONDE · PALUDISME",
+   "titre": "Bhoutan sans paludisme",
+   "lieu": "Bhoutan · Asie du Sud-Est",
+   "chiffre": "Certifié par l'OMS le 16/12/2026 : 48 pays et 1 territoire exempts de paludisme",
+   "texte": "L'OMS a certifié le 16 décembre le Bhoutan exempt de paludisme : le pays, qui comptait près de 40 000 cas au pic de 1994, n'a plus de transmission locale depuis novembre 2021.",
    "details": [
-    "Le test recherche dans le sang des fragments d'ADN libérés par les tumeurs ; le fabricant rappelle qu'il ne remplace pas les dépistages recommandés pour chaque cancer",
-    "Ce test reste coûteux et n'est pas disponible en RDC ; un résultat positif doit toujours être confirmé par des examens diagnostiques (imagerie, biopsie)",
-    "En pratique en RDC, les dépistages qui sauvent des vies restent simples : inspection visuelle à l'acide acétique (IVA) ou test HPV pour le col de l'utérus chez les femmes de 30 à 49 ans (dès 25 ans si VIH), examen clinique des seins, vaccination HPV des filles de 9 à 14 ans",
-    "Orienter sans délai toute femme présentant des saignements après les rapports ou après la ménopause, ou une masse du sein"
+    "La certification exige l'interruption de la transmission locale sur tout le territoire pendant au moins trois années consécutives ; le Bhoutan est le 4e pays de la Région OMS de l'Asie du Sud-Est certifié, après les Maldives, Sri Lanka et le Timor-Leste",
+    "Les clés du succès : programme national continu depuis 1964, dépistage et traitement rapides de chaque cas, moustiquaires imprégnées et pulvérisations, surveillance aux frontières",
+    "En RDC, où le paludisme reste la première cause de consultation, ces mêmes bases sauvent des vies : TDR avant tout traitement, ACT pour le paludisme simple, artésunate injectable pour le paludisme grave, moustiquaire chaque nuit, TPIp chez la femme enceinte et vaccin antipaludique là où il est introduit"
    ],
-   "couleur": "#4A148C",
-   "icone": "🧬",
-   "pathologie": 232,
-   "source": "GRAIL, communiqué « FDA approves GRAIL's Galleri » du 15/12/2026",
-   "pictogramme": "ruban"
+   "couleur": "#1B5E20",
+   "icone": "🦟",
+   "pathologie": 1,
+   "source": "OMS, communiqué « Bhutan certified malaria-free by WHO » du 16/12/2026 ; ONU Info du 16/12/2026",
+   "pictogramme": "moustique"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 210 cas",
+   "titre": "Ebola : 13 278 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 210 cas confirmés et 6 598 décès, létalité 49,9 % (INSP, repris par l'Africa CDC, bilan au 12/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 200 cas confirmés et 1 082 patients sont hospitalisés ou isolés ; le groupe d'experts de l'OMS (SAGE) s'est réuni le 15 décembre sur l'usage du vaccin Ervebo, son avis est attendu.",
+   "chiffre": "13 278 cas confirmés et 6 635 décès, létalité environ 50 % (INSP, bilan au 13/12/2026 ; repris par le CDC le 16/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 270 cas confirmés ; le Nord-Kivu concentre désormais la majorité des nouveaux cas, devant l'Ituri, et les violences entravent la riposte.",
    "details": [
-    "Bilan au 12 décembre : 13 210 cas confirmés et 6 598 décès (létalité 49,9 %), 1 082 patients hospitalisés ou isolés (INSP) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas (28 zones de santé sur 36), Nord-Kivu 3 716 cas (18 sur 34), Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; le Nigeria a été déclaré indemne le 7 décembre ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Bilan au 13 décembre : 13 278 cas confirmés et 6 635 décès (létalité environ 50 %), dont 67 nouveaux cas en 24 heures, 51 d'entre eux au Nord-Kivu (INSP) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas (28 zones de santé sur 36), Nord-Kivu 3 716 cas, Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; le Nigeria a été déclaré indemne le 7 décembre ; l'OMS maintient l'urgence de santé publique de portée internationale",
     "Insécurité : le 11 décembre, des affrontements ont atteint le poste de santé de MSF au camp de déplacés de Plaine Savo (Djugu, Ituri), et MSF a suspendu temporairement ses activités ; le 9 décembre, le Dr Tedros a demandé au Conseil de sécurité des trêves d'au moins six mois",
     "À Beni (Nord-Kivu), des agents de la riposte ont manifesté le 14 décembre pour réclamer des arriérés de primes, perturbant les activités ; des relais communautaires de l'aire de santé Madrandele sont en grève depuis le 8 décembre, ce qui fragilise la surveillance",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -57,7 +55,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bilan au 12/12/2026 (Africa CDC, repris par Afreeque) ; CDC, situation au 12/12/2026 ; ECDC, point du 10/12/2026 ; OMS, réunion extraordinaire du SAGE du 15/12/2026 ; Actualite.cd du 13/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 15/12/2026 (Beni) ; ONU Info du 10/12/2026",
+   "source": "INSP, bilan au 13/12/2026 (Africa Radio ; Quartz Afrique) ; CDC, situation au 14/12/2026 (mise à jour du 16/12/2026) ; ECDC, point du 10/12/2026 ; OMS, réunion extraordinaire du SAGE du 15/12/2026 ; Actualite.cd du 13/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 13/12 et du 15/12/2026 ; ONU Info du 10/12/2026",
    "pictogramme": "virus"
   },
   {
