@@ -1,25 +1,25 @@
 {
- "dateActualites": "17 décembre 2026",
- "dateIsoActualites": "2026-12-17",
+ "dateActualites": "18 décembre 2026",
+ "dateIsoActualites": "2026-12-18",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET",
-   "titre": "Drépanocytose et palu",
-   "lieu": "Ouganda · Afrique · RDC",
-   "chiffre": "1 795 enfants drépanocytaires : 55 % d'hospitalisations pour paludisme en moins sous DHA-PPQ hebdomadaire (essai H-PRIME, The Lancet, décembre 2026)",
-   "texte": "Publié ce mois-ci dans The Lancet, l'essai H-PRIME mené dans l'est de l'Ouganda montre que la dihydroartémisinine-pipéraquine (DHA-PPQ) prise chaque semaine protège mieux les enfants drépanocytaires du paludisme que la sulfadoxine-pyriméthamine (SP) mensuelle ; les auteurs demandent de revoir les recommandations.",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DANS NATURE",
+   "titre": "TB : antibiotique inédit",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "10,6 millions de malades et 1,1 million de décès de tuberculose en 2025 ; RDC 3,9 % des cas mondiaux (OMS, rapport mondial 2026)",
+   "texte": "Une équipe de l'université McMaster (Canada) a publié cette semaine dans Nature la découverte de la saskémycine, une molécule d'un type entièrement nouveau, isolée d'une bactérie du sol, qui tue les mycobactéries de façon très sélective ; c'est une piste prometteuse, mais encore au stade du laboratoire.",
    "details": [
-    "Le paludisme est l'une des premières causes de crises, d'anémie aiguë et de décès chez l'enfant drépanocytaire en Afrique ; environ 515 000 enfants sont nés avec une drépanocytose dans le monde en 2021, en grande majorité en Afrique subsaharienne, et la RDC fait partie des pays les plus touchés (1 à 2 % des naissances)",
-    "Nouveau : chez 1 795 enfants de 1 à 10 ans atteints de drépanocytose SS, la DHA-PPQ hebdomadaire a réduit de 55 % les hospitalisations liées au paludisme par rapport à la SP mensuelle (traitement standard en Ouganda), et a aussi été supérieure au cotrimoxazole quotidien ; l'essai a été arrêté précocement pour efficacité, sans effet indésirable grave ou inattendu et avec des données rassurantes sur la tolérance cardiaque",
-    "Ces résultats confirment l'essai CHEMCHA (Ouganda et Malawi, 2025 : 80 % de paludisme clinique en moins), alors que la résistance à la SP est élevée en Afrique de l'Est ; les auteurs invitent les comités de recommandations à envisager de remplacer les médicaments actuels par la DHA-PPQ",
-    "En pratique en RDC, tant que le protocole national n'a pas changé : poursuivre la chimioprévention prévue par le programme national, avec moustiquaire imprégnée chaque nuit, pénicilline V jusqu'à au moins 5 ans, acide folique, vaccins à jour et hydroxyurée chez les enfants éligibles",
-    "Toute fièvre chez un enfant drépanocytaire est une urgence : TDR ou goutte épaisse, hémocultures si possible, ceftriaxone dès la suspicion d'infection, traitement immédiat d'un paludisme confirmé (artésunate injectable si signes de gravité) ; contrôler l'hémoglobine et palper la rate (séquestration splénique)"
+    "La tuberculose reste la maladie infectieuse la plus meurtrière : 10,6 millions de personnes l'ont développée et 1,1 million en sont mortes en 2025 ; les décès ont baissé de 35 % depuis 2015, mais l'incidence n'a reculé que de 14 %, loin de l'objectif ; la RDC fait partie des 8 pays qui concentrent environ deux tiers des cas (3,9 % des cas mondiaux)",
+    "Nouveau : la saskémycine, produite par une bactérie Streptomyces trouvée dans un champ de la Saskatchewan, se fixe sur un site du ribosome propre aux mycobactéries et bloque la synthèse des protéines ; elle agit à très faible concentration sur le bacille tuberculeux et épargne la plupart des bactéries de la flore intestinale, ce qui pourrait limiter l'antibiorésistance",
+    "Il faudra encore des années d'études chez l'animal puis chez l'homme avant un éventuel médicament ; en parallèle, l'OMS et ses partenaires préparent le financement et la distribution des futurs vaccins antituberculeux, dont les résultats des essais les plus avancés sont attendus (sommet de New Delhi, 7-8 décembre 2026)",
+    "En pratique en RDC aujourd'hui : rechercher la tuberculose chez tout patient qui tousse depuis plus de 2 semaines (toute toux chez la personne vivant avec le VIH), avec un test moléculaire rapide (GeneXpert) qui détecte aussi la résistance à la rifampicine ; test VIH et glycémie systématiques",
+    "Traiter selon le programme national (traitement gratuit et supervisé de 6 mois : 2 mois RHZE puis 4 mois RH chez l'adulte), soutenir l'observance jusqu'au bout, dépister les contacts du foyer et proposer le traitement préventif (TPT) aux contacts et aux personnes vivant avec le VIH ; orienter tout cas résistant à la rifampicine vers la prise en charge de la TB pharmacorésistante"
    ],
-   "couleur": "#6A1B9A",
-   "icone": "🩸",
-   "pathologie": 32,
-   "source": "The Lancet, essai H-PRIME (Williams et al.), décembre 2026 ; Imperial College London et Medical Xpress, décembre 2026 ; The Lancet Infectious Diseases, essai CHEMCHA, mars 2025 ; GBD 2021, The Lancet Haematology, juin 2023",
-   "pictogramme": "goutte"
+   "couleur": "#4E342E",
+   "icone": "🫁",
+   "pathologie": 5,
+   "source": "Nature, « A selective antimycobacterial agent targeting a unique site on the ribosome », 16/12/2026 ; Université McMaster et Medical Xpress, décembre 2026 ; OMS, rapport mondial sur la tuberculose 2026 (novembre 2026) ; OMS Asie du Sud-Est, communiqué du 14/12/2026 (vaccins antituberculeux)",
+   "pictogramme": "poumons"
   },
   {
    "etiquette": "DANS LE MONDE · PALUDISME",
@@ -40,41 +40,40 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 278 cas",
+   "titre": "Ebola : 13 392 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 278 cas confirmés et 6 635 décès, létalité environ 50 % (INSP, bilan au 13/12/2026 ; repris par le CDC le 16/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 270 cas confirmés ; le Nord-Kivu concentre désormais la majorité des nouveaux cas, devant l'Ituri, et les violences entravent la riposte.",
+   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP, bilan au 15/12/2026 publié le 17/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; le directeur général de l'OMS est revenu en RDC le 17 décembre pour plaider pour la paix, condition d'une riposte efficace.",
    "details": [
-    "Bilan au 13 décembre : 13 278 cas confirmés et 6 635 décès (létalité environ 50 %), dont 67 nouveaux cas en 24 heures, 51 d'entre eux au Nord-Kivu (INSP) ; selon l'ECDC (10/12/2026), Ituri 8 491 cas (28 zones de santé sur 36), Nord-Kivu 3 716 cas, Haut-Uele 601 cas, Tshopo 120 cas, Sud-Kivu 3 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; le Nigeria a été déclaré indemne le 7 décembre ; l'OMS maintient l'urgence de santé publique de portée internationale",
-    "Insécurité : le 11 décembre, des affrontements ont atteint le poste de santé de MSF au camp de déplacés de Plaine Savo (Djugu, Ituri), et MSF a suspendu temporairement ses activités ; le 9 décembre, le Dr Tedros a demandé au Conseil de sécurité des trêves d'au moins six mois",
-    "À Beni (Nord-Kivu), des agents de la riposte ont manifesté le 14 décembre pour réclamer des arriérés de primes, perturbant les activités ; des relais communautaires de l'aire de santé Madrandele sont en grève depuis le 8 décembre, ce qui fragilise la surveillance",
+    "Bilan au 15 décembre : 13 392 cas confirmés et 6 710 décès (létalité environ 50 %), dont 46 nouveaux cas confirmés ; Ituri 8 647 cas et 4 137 décès, Nord-Kivu 3 982 cas et 2 273 décès, Haut-Uele 613 cas ; environ 74 % des contacts suivis (INSP) ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Insécurité : l'OMS recense 138 attaques contre les soins de santé en RDC depuis le début de l'épidémie ; le 17 décembre à Beni, une tentative d'incendie d'un centre de transit Ebola a conduit à l'arrestation de quatre suspects ; le Dr Tedros, arrivé le 17 décembre pour sa troisième visite, appelle à la paix pour soutenir la riposte",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
-    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est recommandé que dans un protocole de recherche (OMS, 31/08/2026), le SAGE a examiné le 15 décembre de nouvelles données de protection croisée ; les essais TUMAINI et BRAVO se poursuivent en Ituri ; suivre les consignes du ministère de la Santé",
+    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche ; l'essai vaccinal TUMAINI a dépassé 530 participants (OMS) ; suivre les consignes du ministère de la Santé",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bilan au 13/12/2026 (Africa Radio ; Quartz Afrique) ; CDC, situation au 14/12/2026 (mise à jour du 16/12/2026) ; ECDC, point du 10/12/2026 ; OMS, réunion extraordinaire du SAGE du 15/12/2026 ; Actualite.cd du 13/12/2026 (MSF, Plaine Savo) ; Radio Okapi du 13/12 et du 15/12/2026 ; ONU Info du 10/12/2026",
+   "source": "INSP, bilan au 15/12/2026 publié le 17/12/2026 (Afreeque) ; OMS, communiqué du 17/12/2026 (retour du directeur général en RDC) ; Afreeque, décembre 2026 (138 attaques, OMS) ; Actualite.cd du 17/12/2026 (Beni) ; CDC, mise à jour du 12/12/2026 ; Bénin Web TV, décembre 2026 (essai TUMAINI)",
    "pictogramme": "virus"
   },
   {
    "etiquette": "ÉPIDÉMIE · TENDANCE À LA BAISSE",
    "titre": "Choléra en RDC",
-   "lieu": "RDC · Nord-Kivu et Sud-Kivu en tête · cas à Kinshasa",
+   "lieu": "RDC · Kivu en tête · foyers au Kasaï et au Haut-Katanga",
    "chiffre": "1 697 cas suspects et 12 décès en semaine 47 (ministère de la Santé, 07/12/2026)",
    "texte": "L'OMS qualifie l'épidémie de choléra en RDC de pire depuis des décennies (65 698 cas suspects et 1 892 décès en 2026 à la semaine 44) ; la tendance baisse depuis le pic de la semaine 38, mais la transmission persiste.",
    "details": [
     "Semaine 47 : 1 697 cas suspects et 12 décès (létalité 0,8 %), +17 cas par rapport à la semaine 46, tendance globale à la baisse depuis le pic de la semaine 38 (ministère de la Santé, 07/12/2026) ; cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès (OMS) ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
     "Sud-Kivu en semaine 46 : 584 cas et 7 décès (Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; la société civile signale 105 cas dont 57 décès à Kasika et Kilimbwe (Lwindi, Mwenga) du 5 au 21 novembre, chiffres non officiels",
-    "Kinshasa : 3 cas signalés à Kingabwa début novembre ; Kinshasa et Brazzaville ont mené du 24 au 28 novembre une campagne synchronisée de vaccination orale (projet « Fleuve sans choléra », INSP avec Gavi, OMS et UNICEF)",
+    "Foyers récents : 62 cas dont 12 décès dans le territoire de Dekese (Kasaï), épidémie confirmée par l'INRB (Actualite.cd, 13/12/2026) ; 6 cas dont 1 décès en trois jours à Kasumbalesa et Sakania (Haut-Katanga), à la frontière zambienne (Radio Okapi, 17/12/2026) ; campagne synchronisée de vaccination orale Kinshasa-Brazzaville du 24 au 28 novembre",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
     "Chloration de l'eau, désinfection des selles et vomissements (solutions chlorées 0,05 % et 0,5 %), notification immédiate de tout cas suspect"
    ],
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "Ministère de la Santé, bilan de la semaine 47 (Afreeque, 07/12/2026) ; OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville)",
+   "source": "Ministère de la Santé, bilan de la semaine 47 (Afreeque, 07/12/2026) ; OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga)",
    "pictogramme": "goutte"
   },
   {
