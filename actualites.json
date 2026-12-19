@@ -1,52 +1,52 @@
 {
- "dateActualites": "18 décembre 2026",
- "dateIsoActualites": "2026-12-18",
+ "dateActualites": "19 décembre 2026",
+ "dateIsoActualites": "2026-12-19",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DANS NATURE",
-   "titre": "TB : antibiotique inédit",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU JAMA",
+   "titre": "Carence en fer : seuils",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "10,6 millions de malades et 1,1 million de décès de tuberculose en 2025 ; RDC 3,9 % des cas mondiaux (OMS, rapport mondial 2026)",
-   "texte": "Une équipe de l'université McMaster (Canada) a publié cette semaine dans Nature la découverte de la saskémycine, une molécule d'un type entièrement nouveau, isolée d'une bactérie du sol, qui tue les mycobactéries de façon très sélective ; c'est une piste prometteuse, mais encore au stade du laboratoire.",
+   "chiffre": "Environ 30 % des femmes de 15 à 49 ans sont anémiées dans le monde (OMS) ; aux États-Unis, la carence en fer passe de 26,4 % à 47,0 % des femmes de 12 à 49 ans avec les nouveaux seuils (JAMA, 14/12/2026)",
+   "texte": "Les nouvelles recommandations 2026 de l'American Society of Hematology (ASH) relèvent le seuil de ferritine qui définit la carence en fer à 30 ng/ml chez la femme qui a ses règles et pendant la grossesse ; une analyse publiée cette semaine dans le JAMA montre qu'elles font presque doubler le nombre de femmes reconnues carencées.",
    "details": [
-    "La tuberculose reste la maladie infectieuse la plus meurtrière : 10,6 millions de personnes l'ont développée et 1,1 million en sont mortes en 2025 ; les décès ont baissé de 35 % depuis 2015, mais l'incidence n'a reculé que de 14 %, loin de l'objectif ; la RDC fait partie des 8 pays qui concentrent environ deux tiers des cas (3,9 % des cas mondiaux)",
-    "Nouveau : la saskémycine, produite par une bactérie Streptomyces trouvée dans un champ de la Saskatchewan, se fixe sur un site du ribosome propre aux mycobactéries et bloque la synthèse des protéines ; elle agit à très faible concentration sur le bacille tuberculeux et épargne la plupart des bactéries de la flore intestinale, ce qui pourrait limiter l'antibiorésistance",
-    "Il faudra encore des années d'études chez l'animal puis chez l'homme avant un éventuel médicament ; en parallèle, l'OMS et ses partenaires préparent le financement et la distribution des futurs vaccins antituberculeux, dont les résultats des essais les plus avancés sont attendus (sommet de New Delhi, 7-8 décembre 2026)",
-    "En pratique en RDC aujourd'hui : rechercher la tuberculose chez tout patient qui tousse depuis plus de 2 semaines (toute toux chez la personne vivant avec le VIH), avec un test moléculaire rapide (GeneXpert) qui détecte aussi la résistance à la rifampicine ; test VIH et glycémie systématiques",
-    "Traiter selon le programme national (traitement gratuit et supervisé de 6 mois : 2 mois RHZE puis 4 mois RH chez l'adulte), soutenir l'observance jusqu'au bout, dépister les contacts du foyer et proposer le traitement préventif (TPT) aux contacts et aux personnes vivant avec le VIH ; orienter tout cas résistant à la rifampicine vers la prise en charge de la TB pharmacorésistante"
+    "L'anémie touche environ 30 % des femmes non enceintes (539 millions) et 37 % des femmes enceintes (32 millions) de 15 à 49 ans dans le monde (OMS, estimations 2019) ; l'Afrique centrale fait partie des régions les plus touchées, et la carence en fer en est la première cause",
+    "Nouveau : l'ASH recommande de retenir une ferritine ≤ 30 ng/ml (et non plus ≤ 15 ng/ml, seuil de l'OMS) chez l'adolescente et la femme qui a ses règles et pendant la grossesse, et ≤ 50 ng/ml en cas de règles abondantes, de symptômes, de désir de grossesse ou d'anémie pendant la grossesse ; en cas d'inflammation, une carence reste possible jusqu'à 100 ng/ml",
+    "Selon l'analyse du JAMA (données nationales américaines 2021-2023), la prévalence de la carence en fer passe de 26,4 % à 47,0 % chez les femmes de 12 à 49 ans et de 28,8 % à 57,9 % chez les adolescentes ; 90 % des femmes nouvellement classées carencées n'ont pas d'anémie : la carence en fer précède l'anémie et doit être recherchée plus tôt",
+    "En pratique en RDC, où la ferritine est rarement disponible : mesurer l'hémoglobine (HemoCue) à chaque CPN et devant toute fatigue ou pâleur (anémie si Hb < 12 g/dl chez la femme non enceinte, < 11 g/dl pendant la grossesse) ; interroger sur l'abondance des règles, rechercher paludisme (TDR), vers, schistosomiase, drépanocytose et VIH",
+    "Traiter : sulfate ferreux (60 à 120 mg de fer élément par jour) avec acide folique pendant 3 mois après normalisation de l'Hb, à distance du thé et du lait ; déparasiter (albendazole) et traiter le paludisme ; prévention : fer et acide folique quotidiens pendant toute la grossesse, TPIp, moustiquaire et alimentation riche en fer (légumes à feuilles, haricots, viande, poisson) ; transfusion réservée aux anémies sévères mal tolérées"
    ],
-   "couleur": "#4E342E",
-   "icone": "🫁",
-   "pathologie": 5,
-   "source": "Nature, « A selective antimycobacterial agent targeting a unique site on the ribosome », 16/12/2026 ; Université McMaster et Medical Xpress, décembre 2026 ; OMS, rapport mondial sur la tuberculose 2026 (novembre 2026) ; OMS Asie du Sud-Est, communiqué du 14/12/2026 (vaccins antituberculeux)",
-   "pictogramme": "poumons"
+   "couleur": "#880E4F",
+   "icone": "🩸",
+   "pathologie": 33,
+   "source": "JAMA, « Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines », 14/12/2026 (Medical Xpress et Medscape, décembre 2026) ; ASH, recommandations 2026 pour le diagnostic de la carence en fer (Blood Advances, novembre 2026) ; OMS, aide-mémoire « Anémie » (estimations 2019)",
+   "pictogramme": "goutte"
   },
   {
    "etiquette": "DANS LE MONDE · PALUDISME",
-   "titre": "Bhoutan sans paludisme",
-   "lieu": "Bhoutan · Asie du Sud-Est",
-   "chiffre": "Certifié par l'OMS le 16/12/2026 : 48 pays et 1 territoire exempts de paludisme",
-   "texte": "L'OMS a certifié le 16 décembre le Bhoutan exempt de paludisme : le pays, qui comptait près de 40 000 cas au pic de 1994, n'a plus de transmission locale depuis novembre 2021.",
+   "titre": "SP africaine préqualifiée",
+   "lieu": "Nigeria · Afrique",
+   "chiffre": "Préqualification OMS de la SP du laboratoire nigérian Emzor (référence MA187, décembre 2026)",
+   "texte": "L'OMS a préqualifié la sulfadoxine-pyriméthamine (SP) fabriquée au Nigeria par Emzor pour le traitement préventif intermittent du paludisme pendant la grossesse (TPIp), ce qui renforce la production africaine de ce médicament essentiel.",
    "details": [
-    "La certification exige l'interruption de la transmission locale sur tout le territoire pendant au moins trois années consécutives ; le Bhoutan est le 4e pays de la Région OMS de l'Asie du Sud-Est certifié, après les Maldives, Sri Lanka et le Timor-Leste",
-    "Les clés du succès : programme national continu depuis 1964, dépistage et traitement rapides de chaque cas, moustiquaires imprégnées et pulvérisations, surveillance aux frontières",
-    "En RDC, où le paludisme reste la première cause de consultation, ces mêmes bases sauvent des vies : TDR avant tout traitement, ACT pour le paludisme simple, artésunate injectable pour le paludisme grave, moustiquaire chaque nuit, TPIp chez la femme enceinte et vaccin antipaludique là où il est introduit"
+    "Emzor devient le deuxième fabricant nigérian à obtenir une préqualification OMS pour un médicament ; selon Devex, 42 produits fabriqués par 17 laboratoires dans neuf pays africains sont aujourd'hui préqualifiés",
+    "La préqualification permet aux agences d'achat (Fonds mondial, UNICEF, PMI) d'acheter ce produit, ce qui peut améliorer l'approvisionnement des pays africains, dont la RDC",
+    "Rappel de conduite : TPIp à la SP (3 comprimés en une prise supervisée) à chaque CPN dès 13 semaines d'aménorrhée, à au moins un mois d'intervalle, jusqu'à l'accouchement (au moins 3 doses) ; pas de SP chez la femme sous cotrimoxazole ; associer moustiquaire imprégnée, fer et acide folique (acide folique à 0,4 mg/jour, pas à forte dose, avec la SP)"
    ],
    "couleur": "#1B5E20",
-   "icone": "🦟",
-   "pathologie": 1,
-   "source": "OMS, communiqué « Bhutan certified malaria-free by WHO » du 16/12/2026 ; ONU Info du 16/12/2026",
-   "pictogramme": "moustique"
+   "icone": "💊",
+   "pathologie": 207,
+   "source": "The Guardian Nigeria et Wisevoter du 14/12/2026 (préqualification Emzor) ; Devex du 10/12/2026",
+   "pictogramme": "comprime"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
    "titre": "Ebola : 13 392 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP, bilan au 15/12/2026 publié le 17/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; le directeur général de l'OMS est revenu en RDC le 17 décembre pour plaider pour la paix, condition d'une riposte efficace.",
+   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP, bilan au 15/12/2026) ; 33 nouveaux cas au Nord-Kivu le 17/12/2026",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; à Kinshasa le 18 décembre, le directeur général de l'OMS a lié la persistance de la transmission dans quatre provinces à l'insécurité.",
    "details": [
     "Bilan au 15 décembre : 13 392 cas confirmés et 6 710 décès (létalité environ 50 %), dont 46 nouveaux cas confirmés ; Ituri 8 647 cas et 4 137 décès, Nord-Kivu 3 982 cas et 2 273 décès, Haut-Uele 613 cas ; environ 74 % des contacts suivis (INSP) ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'OMS maintient l'urgence de santé publique de portée internationale",
-    "Insécurité : l'OMS recense 138 attaques contre les soins de santé en RDC depuis le début de l'épidémie ; le 17 décembre à Beni, une tentative d'incendie d'un centre de transit Ebola a conduit à l'arrestation de quatre suspects ; le Dr Tedros, arrivé le 17 décembre pour sa troisième visite, appelle à la paix pour soutenir la riposte",
+    "Insécurité : l'OMS recense 138 attaques contre les soins de santé en RDC depuis le début de l'épidémie ; le Nord-Kivu a encore notifié 33 nouveaux cas confirmés le 17 décembre (Beni 15, Oicha 8) ; le Dr Tedros, en RDC depuis le 17 décembre, a rencontré la Première ministre et les responsables religieux (CENCO) pour obtenir des trêves humanitaires",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
     "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche ; l'essai vaccinal TUMAINI a dépassé 530 participants (OMS) ; suivre les consignes du ministère de la Santé",
     "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
@@ -54,7 +54,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bilan au 15/12/2026 publié le 17/12/2026 (Afreeque) ; OMS, communiqué du 17/12/2026 (retour du directeur général en RDC) ; Afreeque, décembre 2026 (138 attaques, OMS) ; Actualite.cd du 17/12/2026 (Beni) ; CDC, mise à jour du 12/12/2026 ; Bénin Web TV, décembre 2026 (essai TUMAINI)",
+   "source": "INSP, bilan au 15/12/2026 (Afreeque ; Anadolu du 18/12/2026) ; Kivu Morning Post du 18/12/2026 (Nord-Kivu) ; OMS, communiqué du 17/12/2026 et Actualite.cd du 18/12/2026 (visite du directeur général) ; CDC, mise à jour du 12/12/2026 ; Bénin Web TV, décembre 2026 (essai TUMAINI)",
    "pictogramme": "virus"
   },
   {
