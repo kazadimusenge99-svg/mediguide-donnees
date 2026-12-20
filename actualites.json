@@ -1,61 +1,80 @@
 {
- "dateActualites": "19 décembre 2026",
- "dateIsoActualites": "2026-12-19",
+ "dateActualites": "20 décembre 2026",
+ "dateIsoActualites": "2026-12-20",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DU JAMA",
-   "titre": "Carence en fer : seuils",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET PUBLIC HEALTH",
+   "titre": "Alimentation : 7 M décès",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "Environ 30 % des femmes de 15 à 49 ans sont anémiées dans le monde (OMS) ; aux États-Unis, la carence en fer passe de 26,4 % à 47,0 % des femmes de 12 à 49 ans avec les nouveaux seuils (JAMA, 14/12/2026)",
-   "texte": "Les nouvelles recommandations 2026 de l'American Society of Hematology (ASH) relèvent le seuil de ferritine qui définit la carence en fer à 30 ng/ml chez la femme qui a ses règles et pendant la grossesse ; une analyse publiée cette semaine dans le JAMA montre qu'elles font presque doubler le nombre de femmes reconnues carencées.",
+   "chiffre": "7,34 millions de décès d'adultes de 25 ans et plus liés à une alimentation déséquilibrée en 2023, soit 13,8 % des décès de cette tranche d'âge (GBD 2023, The Lancet Public Health, 15/12/2026)",
+   "texte": "Une nouvelle analyse du Global Burden of Disease publiée le 15 décembre dans The Lancet Public Health relie environ un décès d'adulte sur sept dans le monde à une alimentation déséquilibrée ; le manque de fruits, l'excès de sel et le manque de céréales complètes sont les trois premiers facteurs.",
    "details": [
-    "L'anémie touche environ 30 % des femmes non enceintes (539 millions) et 37 % des femmes enceintes (32 millions) de 15 à 49 ans dans le monde (OMS, estimations 2019) ; l'Afrique centrale fait partie des régions les plus touchées, et la carence en fer en est la première cause",
-    "Nouveau : l'ASH recommande de retenir une ferritine ≤ 30 ng/ml (et non plus ≤ 15 ng/ml, seuil de l'OMS) chez l'adolescente et la femme qui a ses règles et pendant la grossesse, et ≤ 50 ng/ml en cas de règles abondantes, de symptômes, de désir de grossesse ou d'anémie pendant la grossesse ; en cas d'inflammation, une carence reste possible jusqu'à 100 ng/ml",
-    "Selon l'analyse du JAMA (données nationales américaines 2021-2023), la prévalence de la carence en fer passe de 26,4 % à 47,0 % chez les femmes de 12 à 49 ans et de 28,8 % à 57,9 % chez les adolescentes ; 90 % des femmes nouvellement classées carencées n'ont pas d'anémie : la carence en fer précède l'anémie et doit être recherchée plus tôt",
-    "En pratique en RDC, où la ferritine est rarement disponible : mesurer l'hémoglobine (HemoCue) à chaque CPN et devant toute fatigue ou pâleur (anémie si Hb < 12 g/dl chez la femme non enceinte, < 11 g/dl pendant la grossesse) ; interroger sur l'abondance des règles, rechercher paludisme (TDR), vers, schistosomiase, drépanocytose et VIH",
-    "Traiter : sulfate ferreux (60 à 120 mg de fer élément par jour) avec acide folique pendant 3 mois après normalisation de l'Hb, à distance du thé et du lait ; déparasiter (albendazole) et traiter le paludisme ; prévention : fer et acide folique quotidiens pendant toute la grossesse, TPIp, moustiquaire et alimentation riche en fer (légumes à feuilles, haricots, viande, poisson) ; transfusion réservée aux anémies sévères mal tolérées"
+    "En 2023, une alimentation déséquilibrée est associée à 7,34 millions de décès (intervalle d'incertitude 3,10 à 10,7 millions) et à 186 millions d'années de vie en bonne santé perdues (DALY) chez les adultes de 25 ans et plus ; en 1990, on comptait 5,04 millions de décès : la part relative baisse légèrement (15,4 % à 13,8 %), mais le nombre absolu continue d'augmenter avec la croissance et le vieillissement de la population",
+    "Les maladies cardiovasculaires représentent 5,9 millions de ces décès (31 % des décès cardiovasculaires sont liés à l'alimentation), devant le diabète et les maladies rénales",
+    "Ce qui est nouveau : le manque de fruits devient le premier facteur de risque alimentaire (47,9 millions de DALY), devant l'excès de sodium (38,3 millions) et le manque de céréales complètes (31,7 millions) ; la consommation mondiale de céréales complètes n'atteint que 22 % de l'apport de référence (185 g par jour) et celle de sodium le dépasse de 43 % ; la part du fardeau liée à l'alimentation va de 5,5 % des DALY en Afrique de l'Ouest à 15,1 % en Océanie",
+    "En pratique en RDC : mesurer la tension artérielle de tout adulte à chaque consultation (HTA si ≥ 140/90 mmHg à deux reprises), rechercher un diabète (glycémie) chez les adultes à risque (obésité, HTA, antécédents familiaux) et une atteinte rénale (bandelette urinaire : protéinurie) chez les hypertendus et les diabétiques",
+    "Conseiller à chaque patient : moins de 5 g de sel par jour (une cuillère à café, sel ajouté, cubes de bouillon, poisson salé et aliments industriels compris), au moins 400 g de fruits et légumes par jour (5 portions, en privilégiant les produits locaux de saison), des céréales complètes et des légumineuses (haricots, petits pois, soja) plutôt que du riz blanc ou du pain blanc, peu de boissons sucrées ; associer activité physique, arrêt du tabac et limitation de l'alcool, et traiter l'HTA selon la fiche si les mesures hygiéno-diététiques ne suffisent pas"
    ],
-   "couleur": "#880E4F",
-   "icone": "🩸",
-   "pathologie": 33,
-   "source": "JAMA, « Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines », 14/12/2026 (Medical Xpress et Medscape, décembre 2026) ; ASH, recommandations 2026 pour le diagnostic de la carence en fer (Blood Advances, novembre 2026) ; OMS, aide-mémoire « Anémie » (estimations 2019)",
-   "pictogramme": "goutte"
+   "couleur": "#2E7D32",
+   "icone": "🥗",
+   "pathologie": 42,
+   "source": "The Lancet Public Health, « Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023 », 15/12/2026 (IHME ; Medical Xpress, Nutrition Insight et Euronews, 16-17/12/2026) ; OMS, recommandations sur l'apport en sel (< 5 g/jour) et en fruits et légumes (≥ 400 g/jour)",
+   "pictogramme": "pomme"
   },
   {
    "etiquette": "DANS LE MONDE · PALUDISME",
-   "titre": "SP africaine préqualifiée",
-   "lieu": "Nigeria · Afrique",
-   "chiffre": "Préqualification OMS de la SP du laboratoire nigérian Emzor (référence MA187, décembre 2026)",
-   "texte": "L'OMS a préqualifié la sulfadoxine-pyriméthamine (SP) fabriquée au Nigeria par Emzor pour le traitement préventif intermittent du paludisme pendant la grossesse (TPIp), ce qui renforce la production africaine de ce médicament essentiel.",
+   "titre": "Bhoutan sans paludisme",
+   "lieu": "Bhoutan · Asie du Sud-Est",
+   "chiffre": "48e pays certifié exempt de paludisme par l'OMS (16/12/2026)",
+   "texte": "L'OMS a certifié le Bhoutan exempt de paludisme le 16 décembre : le pays, qui comptait près de 40 000 cas en 1994, n'a plus enregistré de cas autochtone depuis novembre 2021.",
    "details": [
-    "Emzor devient le deuxième fabricant nigérian à obtenir une préqualification OMS pour un médicament ; selon Devex, 42 produits fabriqués par 17 laboratoires dans neuf pays africains sont aujourd'hui préqualifiés",
-    "La préqualification permet aux agences d'achat (Fonds mondial, UNICEF, PMI) d'acheter ce produit, ce qui peut améliorer l'approvisionnement des pays africains, dont la RDC",
-    "Rappel de conduite : TPIp à la SP (3 comprimés en une prise supervisée) à chaque CPN dès 13 semaines d'aménorrhée, à au moins un mois d'intervalle, jusqu'à l'accouchement (au moins 3 doses) ; pas de SP chez la femme sous cotrimoxazole ; associer moustiquaire imprégnée, fer et acide folique (acide folique à 0,4 mg/jour, pas à forte dose, avec la SP)"
+    "Le Bhoutan devient le 48e pays certifié dans le monde et le quatrième de la Région OMS de l'Asie du Sud-Est, après les Maldives, Sri Lanka et le Timor-Leste ; ce succès repose sur des décennies de dépistage, de traitement rapide, de moustiquaires imprégnées et de pulvérisations intradomiciliaires",
+    "En RDC, deuxième pays le plus touché au monde, les mêmes piliers restent la base : confirmer tout cas fébrile par TDR ou goutte épaisse avant de traiter, traiter le paludisme simple par une combinaison à base d'artémisinine (artéméther-luméfantrine ou artésunate-amodiaquine) pendant 3 jours",
+    "Reconnaître tôt les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, prostration, anémie sévère, vomissements répétés) et administrer l'artésunate injectable (ou rectal avant transfert chez l'enfant)",
+    "Prévention : moustiquaire imprégnée pour toute la famille, TPIp à la SP pendant la grossesse, vaccin antipaludique chez l'enfant selon le calendrier du PEV"
    ],
    "couleur": "#1B5E20",
-   "icone": "💊",
-   "pathologie": 207,
-   "source": "The Guardian Nigeria et Wisevoter du 14/12/2026 (préqualification Emzor) ; Devex du 10/12/2026",
-   "pictogramme": "comprime"
+   "icone": "🦟",
+   "pathologie": 1,
+   "source": "OMS, certification du Bhoutan du 16/12/2026 (All India Radio News, Devdiscourse et National Tribune, 16/12/2026) ; ministère de la Santé du Bhoutan, mission indépendante de l'OMS du 24 au 31/08/2026",
+   "pictogramme": "moustique"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
    "titre": "Ebola : 13 392 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP, bilan au 15/12/2026) ; 33 nouveaux cas au Nord-Kivu le 17/12/2026",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; à Kinshasa le 18 décembre, le directeur général de l'OMS a lié la persistance de la transmission dans quatre provinces à l'insécurité.",
+   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP et OMS, bilan au 15/12/2026) ; 33 nouveaux cas au Nord-Kivu le 17/12/2026",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; selon l'ONU, elle recule dans les provinces épargnées par l'insécurité mais persiste dans les zones de violences, et le Nord-Kivu concentre désormais la majorité des nouveaux cas.",
    "details": [
-    "Bilan au 15 décembre : 13 392 cas confirmés et 6 710 décès (létalité environ 50 %), dont 46 nouveaux cas confirmés ; Ituri 8 647 cas et 4 137 décès, Nord-Kivu 3 982 cas et 2 273 décès, Haut-Uele 613 cas ; environ 74 % des contacts suivis (INSP) ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'OMS maintient l'urgence de santé publique de portée internationale",
-    "Insécurité : l'OMS recense 138 attaques contre les soins de santé en RDC depuis le début de l'épidémie ; le Nord-Kivu a encore notifié 33 nouveaux cas confirmés le 17 décembre (Beni 15, Oicha 8) ; le Dr Tedros, en RDC depuis le 17 décembre, a rencontré la Première ministre et les responsables religieux (CENCO) pour obtenir des trêves humanitaires",
+    "Bilan au 15 décembre : 13 392 cas confirmés et 6 710 décès (létalité environ 50 %), soit 842 cas et 501 décès de plus depuis le 4 décembre ; Ituri 8 647 cas et 4 137 décès, Haut-Uele 613 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'OMS maintient l'urgence de santé publique de portée internationale",
+    "Le Nord-Kivu est devenu la province qui notifie le plus de nouveaux cas : 801 cas en 21 jours, soit 58,4 % du total de la période, contre 507 en Ituri (OMS) ; 33 nouveaux cas confirmés y ont encore été notifiés le 17 décembre (Beni 15, Oicha 8) ; une grève d'agents de la riposte touche plusieurs zones de santé de la province",
+    "Insécurité : 125 attaques contre les services de santé vérifiées au 17 décembre (ONU) ; en visite en RDC depuis le 17 décembre, le directeur général de l'OMS plaide pour des trêves humanitaires afin de permettre la riposte",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
-    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche ; l'essai vaccinal TUMAINI a dépassé 530 participants (OMS) ; suivre les consignes du ministère de la Santé",
-    "Soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
+    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche (essai TUMAINI) ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bilan au 15/12/2026 (Afreeque ; Anadolu du 18/12/2026) ; Kivu Morning Post du 18/12/2026 (Nord-Kivu) ; OMS, communiqué du 17/12/2026 et Actualite.cd du 18/12/2026 (visite du directeur général) ; CDC, mise à jour du 12/12/2026 ; Bénin Web TV, décembre 2026 (essai TUMAINI)",
+   "source": "INSP et OMS, bilan au 15/12/2026 (ONU Info du 17/12 et du 18/12/2026 ; Afreeque, Anadolu du 18/12/2026) ; Kivu Morning Post et Afreeque du 18/12/2026 (Nord-Kivu) ; OMS, communiqué du 17/12/2026 (visite du directeur général) ; CDC, mise à jour du 12/12/2026",
    "pictogramme": "virus"
+  },
+  {
+   "etiquette": "SURVEILLANCE · AFRIQUE DE L'OUEST",
+   "titre": "Fièvre de Lassa",
+   "lieu": "Nigeria · 26 États",
+   "chiffre": "1 266 cas confirmés et 283 décès en 2026, létalité 22,4 % (NCDC, semaine 48, au 29/11/2026)",
+   "texte": "Le Nigeria enregistre en 2026 plus de cas et de décès de fièvre de Lassa qu'à la même période de 2025, avec une létalité en hausse ; la saison de forte transmission, de décembre à avril, commence.",
+   "details": [
+    "1 266 cas confirmés et 283 décès dans 26 États et 123 aires de gouvernement local (contre 1 036 cas et 187 décès à la même période de 2025) ; 87 % des cas proviennent de cinq États (Ondo, Bauchi, Taraba, Edo, Benue) ; létalité 22,4 % contre 18,1 % en 2025",
+    "La fièvre de Lassa est transmise par les rats (urine, excréments) et d'une personne à l'autre par les liquides biologiques, en particulier dans les structures de soins",
+    "Penser à une fièvre hémorragique virale devant une fièvre ne répondant pas aux antipaludiques et aux antibiotiques chez un voyageur venant d'Afrique de l'Ouest, avec mal de gorge, douleurs rétrosternales, œdème du visage ou saignements : isolement, EPI, notification immédiate",
+    "Prévention dans les structures de soins : précautions standard pour tous les patients, triage des fébriles, gestion sécurisée des déchets et des corps"
+   ],
+   "couleur": "#4E342E",
+   "icone": "🐀",
+   "pathologie": 152,
+   "source": "NCDC, rapport de situation de la semaine 48 (allAfrica, The Cable et Pharmanews, 16/12/2026)",
+   "pictogramme": "alerte"
   },
   {
    "etiquette": "ÉPIDÉMIE · TENDANCE À LA BAISSE",
