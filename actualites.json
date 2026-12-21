@@ -1,80 +1,63 @@
 {
- "dateActualites": "20 décembre 2026",
- "dateIsoActualites": "2026-12-20",
+ "dateActualites": "21 décembre 2026",
+ "dateIsoActualites": "2026-12-21",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET PUBLIC HEALTH",
-   "titre": "Alimentation : 7 M décès",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "7,34 millions de décès d'adultes de 25 ans et plus liés à une alimentation déséquilibrée en 2023, soit 13,8 % des décès de cette tranche d'âge (GBD 2023, The Lancet Public Health, 15/12/2026)",
-   "texte": "Une nouvelle analyse du Global Burden of Disease publiée le 15 décembre dans The Lancet Public Health relie environ un décès d'adulte sur sept dans le monde à une alimentation déséquilibrée ; le manque de fruits, l'excès de sel et le manque de céréales complètes sont les trois premiers facteurs.",
+   "etiquette": "SUJET DU JOUR · GRIPPE SAISONNIÈRE",
+   "titre": "Grippe : le pic de Noël",
+   "lieu": "Hémisphère Nord · Afrique · RDC",
+   "chiffre": "Au moins 8,2 millions de cas, 110 000 hospitalisations et 6 400 décès aux États-Unis depuis le début de la saison (CDC, semaine terminée le 05/12/2026) ; pic attendu en France la semaine du 21 au 27/12/2026",
+   "texte": "La saison grippale 2026-2027 s'intensifie dans l'hémisphère Nord à l'approche des fêtes, portée par le virus A(H1N1)pdm09 ; aux États-Unis comme en France, les hospitalisations et les passages aux urgences augmentent fortement et le pic est attendu autour de Noël. Les voyages de fin d'année favorisent la circulation du virus, qui circule aussi toute l'année en zone tropicale.",
    "details": [
-    "En 2023, une alimentation déséquilibrée est associée à 7,34 millions de décès (intervalle d'incertitude 3,10 à 10,7 millions) et à 186 millions d'années de vie en bonne santé perdues (DALY) chez les adultes de 25 ans et plus ; en 1990, on comptait 5,04 millions de décès : la part relative baisse légèrement (15,4 % à 13,8 %), mais le nombre absolu continue d'augmenter avec la croissance et le vieillissement de la population",
-    "Les maladies cardiovasculaires représentent 5,9 millions de ces décès (31 % des décès cardiovasculaires sont liés à l'alimentation), devant le diabète et les maladies rénales",
-    "Ce qui est nouveau : le manque de fruits devient le premier facteur de risque alimentaire (47,9 millions de DALY), devant l'excès de sodium (38,3 millions) et le manque de céréales complètes (31,7 millions) ; la consommation mondiale de céréales complètes n'atteint que 22 % de l'apport de référence (185 g par jour) et celle de sodium le dépasse de 43 % ; la part du fardeau liée à l'alimentation va de 5,5 % des DALY en Afrique de l'Ouest à 15,1 % en Océanie",
-    "En pratique en RDC : mesurer la tension artérielle de tout adulte à chaque consultation (HTA si ≥ 140/90 mmHg à deux reprises), rechercher un diabète (glycémie) chez les adultes à risque (obésité, HTA, antécédents familiaux) et une atteinte rénale (bandelette urinaire : protéinurie) chez les hypertendus et les diabétiques",
-    "Conseiller à chaque patient : moins de 5 g de sel par jour (une cuillère à café, sel ajouté, cubes de bouillon, poisson salé et aliments industriels compris), au moins 400 g de fruits et légumes par jour (5 portions, en privilégiant les produits locaux de saison), des céréales complètes et des légumineuses (haricots, petits pois, soja) plutôt que du riz blanc ou du pain blanc, peu de boissons sucrées ; associer activité physique, arrêt du tabac et limitation de l'alcool, et traiter l'HTA selon la fiche si les mesures hygiéno-diététiques ne suffisent pas"
+    "États-Unis : au moins 8,2 millions de cas, 110 000 hospitalisations et 6 400 décès depuis le début de la saison (CDC, semaine 48, au 05/12/2026) ; le taux cumulé d'hospitalisation (20,4 pour 100 000, 63,8 chez les 65 ans et plus) est le plus élevé à cette période depuis la saison 2010-2011 ; 99 % des virus A sous-typés sont des A(H1N1)pdm09 et les CDC prévoient encore une hausse des hospitalisations pendant la semaine de Noël",
+    "France : 8 317 passages aux urgences pour grippe ou syndrome grippal du 7 au 13 décembre, soit +64 % en une semaine (réseau Oscour, Santé publique France, 16/12/2026) ; le pic est le plus probable la semaine du 21 au 27 décembre (Santé publique France et Institut Pasteur) ; selon l'OMS, la grippe saisonnière cause chaque année dans le monde 3 à 5 millions de cas graves et 290 000 à 650 000 décès d'origine respiratoire",
+    "En RDC, la grippe circule pendant toute l'année et passe souvent inaperçue derrière le paludisme : devant une fièvre avec toux, mal de gorge et courbatures de début brutal, faire systématiquement un TDR paludisme, mesurer la SpO₂ et la fréquence respiratoire, et rechercher une pneumonie bactérienne ; penser à la grippe aviaire en cas de contact avec des volailles malades ou mortes (isoler et alerter)",
+    "Signes de gravité : essoufflement, FR > 30/min, SpO₂ < 94 %, confusion, aggravation après quelques jours ; chez l'enfant, tirage, refus de boire, léthargie ; personnes à risque : femmes enceintes, jeunes enfants, personnes âgées, malades chroniques (diabète, HTA, cardiopathie, insuffisance rénale, asthme, BPCO, drépanocytose), personnes vivant avec un VIH avancé",
+    "Traitement : forme simple, repos, hydratation, paracétamol et isolement jusqu'à 24 h sans fièvre ; forme grave, hospitalisée ou chez une personne à risque (femme enceinte comprise) : oseltamivir pendant 5 jours sans attendre de confirmation, idéalement dans les 48 h, 75 mg deux fois par jour chez l'adulte (dose selon le poids chez l'enfant, voir la fiche) ; oxygène si SpO₂ < 90 % ; antibiotiques seulement en cas de surinfection (amoxicilline + acide clavulanique ou ceftriaxone, ajouter la cloxacilline si un staphylocoque est suspecté)",
+    "Prévention : hygiène des mains, port du masque par le patient qui tousse et par le soignant, aération, triage des patients fébriles qui toussent ; la vaccination antigrippale, non incluse dans le PEV en RDC, reste la meilleure protection des personnes à risque et des soignants lorsqu'elle est disponible"
    ],
-   "couleur": "#2E7D32",
-   "icone": "🥗",
-   "pathologie": 42,
-   "source": "The Lancet Public Health, « Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023 », 15/12/2026 (IHME ; Medical Xpress, Nutrition Insight et Euronews, 16-17/12/2026) ; OMS, recommandations sur l'apport en sel (< 5 g/jour) et en fruits et légumes (≥ 400 g/jour)",
-   "pictogramme": "pomme"
+   "couleur": "#1A4D7A",
+   "icone": "🤧",
+   "pathologie": 91,
+   "source": "CDC, FluView de la semaine 48 se terminant le 05/12/2026 (Respiratory Therapy, 12/2026) et données FluSurv-NET de la semaine 47 (AJMC, 11/12/2026) ; Santé publique France, bulletin Oscour du 16/12/2026 et prévisions avec l'Institut Pasteur (Caducée, 12/2026) ; OMS, aide-mémoire « Grippe saisonnière »",
+   "pictogramme": "thermometre"
   },
   {
-   "etiquette": "DANS LE MONDE · PALUDISME",
-   "titre": "Bhoutan sans paludisme",
-   "lieu": "Bhoutan · Asie du Sud-Est",
-   "chiffre": "48e pays certifié exempt de paludisme par l'OMS (16/12/2026)",
-   "texte": "L'OMS a certifié le Bhoutan exempt de paludisme le 16 décembre : le pays, qui comptait près de 40 000 cas en 1994, n'a plus enregistré de cas autochtone depuis novembre 2021.",
+   "etiquette": "DANS LE MONDE · VIH",
+   "titre": "Lénacapavir générique",
+   "lieu": "Zambie · Ouganda · Zimbabwe",
+   "chiffre": "Environ 40 dollars par personne et par an pour deux injections ; 300 000 flacons dans la première livraison (Fonds mondial, 25/11/2026)",
+   "texte": "Les premières doses génériques de lénacapavir, injection de prophylaxie préexposition (PrEP) du VIH à faire tous les six mois, sont arrivées en Zambie le 25 novembre ; l'Ouganda et le Zimbabwe suivent.",
    "details": [
-    "Le Bhoutan devient le 48e pays certifié dans le monde et le quatrième de la Région OMS de l'Asie du Sud-Est, après les Maldives, Sri Lanka et le Timor-Leste ; ce succès repose sur des décennies de dépistage, de traitement rapide, de moustiquaires imprégnées et de pulvérisations intradomiciliaires",
-    "En RDC, deuxième pays le plus touché au monde, les mêmes piliers restent la base : confirmer tout cas fébrile par TDR ou goutte épaisse avant de traiter, traiter le paludisme simple par une combinaison à base d'artémisinine (artéméther-luméfantrine ou artésunate-amodiaquine) pendant 3 jours",
-    "Reconnaître tôt les signes de gravité (troubles de conscience, convulsions, détresse respiratoire, prostration, anémie sévère, vomissements répétés) et administrer l'artésunate injectable (ou rectal avant transfert chez l'enfant)",
-    "Prévention : moustiquaire imprégnée pour toute la famille, TPIp à la SP pendant la grossesse, vaccin antipaludique chez l'enfant selon le calendrier du PEV"
+    "Le fabricant indien Hetero a commencé des livraisons progressives : 300 000 flacons pour la Zambie, l'Ouganda et le Zimbabwe (début 2027 pour ce dernier), pour un prix annoncé d'environ 40 dollars par personne et par an, contre plus de 28 000 dollars pour le produit de marque aux États-Unis ; les comprimés oraux d'initiation génériques sont attendus en janvier 2027 et la préqualification OMS du produit est en cours",
+    "Le Fonds mondial prévoit que 24 pays auront reçu du lénacapavir d'ici fin 2026 ; une injection tous les six mois facilite l'observance par rapport à la PrEP orale quotidienne, en particulier chez les adolescentes et jeunes femmes, les femmes enceintes ou allaitantes à risque et les populations clés",
+    "En RDC, l'introduction dépend du programme national (PNLS) : en attendant, proposer la PrEP orale disponible aux personnes à risque élevé après un test VIH négatif, et le dépistage à chaque occasion (CPN, IST, tuberculose, violences sexuelles)",
+    "Toute personne dépistée positive doit commencer le traitement antirétroviral le jour même ou le plus tôt possible ; après une exposition à risque de moins de 72 h, prescrire une prophylaxie post-exposition"
    ],
-   "couleur": "#1B5E20",
-   "icone": "🦟",
-   "pathologie": 1,
-   "source": "OMS, certification du Bhoutan du 16/12/2026 (All India Radio News, Devdiscourse et National Tribune, 16/12/2026) ; ministère de la Santé du Bhoutan, mission indépendante de l'OMS du 24 au 31/08/2026",
-   "pictogramme": "moustique"
+   "couleur": "#6A1B9A",
+   "icone": "🎗️",
+   "pathologie": 6,
+   "source": "Fonds mondial, annonce de la première livraison en Zambie du 25/11/2026 (Pharmaphorum et The Telegraph Nigeria, 26/11/2026) ; Fonds mondial, mise à jour du 14/04/2026",
+   "pictogramme": "ruban"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 392 cas",
+   "titre": "Ebola : 13 566 cas",
    "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 392 cas confirmés et 6 710 décès, létalité environ 50 % (INSP et OMS, bilan au 15/12/2026) ; 33 nouveaux cas au Nord-Kivu le 17/12/2026",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 390 cas confirmés dans huit provinces ; selon l'ONU, elle recule dans les provinces épargnées par l'insécurité mais persiste dans les zones de violences, et le Nord-Kivu concentre désormais la majorité des nouveaux cas.",
+   "chiffre": "13 566 cas confirmés et 6 800 décès, létalité environ 50 % (OMS, bilan au 18/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 500 cas confirmés ; selon l'OMS, elle est maîtrisée dans les zones épargnées par la violence mais persiste dans les zones de conflit, et l'Ituri et le Nord-Kivu concentrent 97 % des nouveaux cas.",
    "details": [
-    "Bilan au 15 décembre : 13 392 cas confirmés et 6 710 décès (létalité environ 50 %), soit 842 cas et 501 décès de plus depuis le 4 décembre ; Ituri 8 647 cas et 4 137 décès, Haut-Uele 613 cas ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'OMS maintient l'urgence de santé publique de portée internationale",
-    "Le Nord-Kivu est devenu la province qui notifie le plus de nouveaux cas : 801 cas en 21 jours, soit 58,4 % du total de la période, contre 507 en Ituri (OMS) ; 33 nouveaux cas confirmés y ont encore été notifiés le 17 décembre (Beni 15, Oicha 8) ; une grève d'agents de la riposte touche plusieurs zones de santé de la province",
-    "Insécurité : 125 attaques contre les services de santé vérifiées au 17 décembre (ONU) ; en visite en RDC depuis le 17 décembre, le directeur général de l'OMS plaide pour des trêves humanitaires afin de permettre la riposte",
+    "Bilan au 18 décembre : 13 566 cas confirmés et 6 800 décès (létalité environ 50 %), soit 174 cas de plus depuis le 15 décembre ; l'Ituri et le Nord-Kivu concentrent 97 % des nouveaux cas ; 19 zones de santé n'ont plus de nouveau cas confirmé depuis au moins 42 jours ; six décès sur dix surviennent en dehors des centres de traitement ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
+    "Nord-Kivu : à Mabalako, les cas ont doublé et les décès triplé depuis deux attaques armées en novembre ; cinq patients confirmés et environ 1 000 contacts à haut risque ont fui, ce qui compromet le suivi (OMS, 20/12/2026)",
+    "Insécurité : 138 attaques contre les services de santé signalées depuis mai (7 morts, 42 blessés) ; le directeur général de l'OMS, qui a achevé sa visite en Ituri et au Nord-Kivu le 20 décembre, demande des trêves humanitaires d'au moins six mois",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
-    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche (essai TUMAINI) ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
+    "Vaccins : aucun vaccin n'est homologué contre le virus Bundibugyo ; Ervebo n'est utilisé que dans un protocole de recherche (essai TUMAINI, cinquième site ouvert à Rwampara en Ituri) ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP et OMS, bilan au 15/12/2026 (ONU Info du 17/12 et du 18/12/2026 ; Afreeque, Anadolu du 18/12/2026) ; Kivu Morning Post et Afreeque du 18/12/2026 (Nord-Kivu) ; OMS, communiqué du 17/12/2026 (visite du directeur général) ; CDC, mise à jour du 12/12/2026",
+   "source": "OMS, bilan au 18/12/2026 et communiqué de fin de visite du directeur général du 20/12/2026 (ONU Info du 19/12 et du 20/12/2026 ; Actualite.cd du 20/12/2026) ; CDC, mise à jour du 12/12/2026",
    "pictogramme": "virus"
-  },
-  {
-   "etiquette": "SURVEILLANCE · AFRIQUE DE L'OUEST",
-   "titre": "Fièvre de Lassa",
-   "lieu": "Nigeria · 26 États",
-   "chiffre": "1 266 cas confirmés et 283 décès en 2026, létalité 22,4 % (NCDC, semaine 48, au 29/11/2026)",
-   "texte": "Le Nigeria enregistre en 2026 plus de cas et de décès de fièvre de Lassa qu'à la même période de 2025, avec une létalité en hausse ; la saison de forte transmission, de décembre à avril, commence.",
-   "details": [
-    "1 266 cas confirmés et 283 décès dans 26 États et 123 aires de gouvernement local (contre 1 036 cas et 187 décès à la même période de 2025) ; 87 % des cas proviennent de cinq États (Ondo, Bauchi, Taraba, Edo, Benue) ; létalité 22,4 % contre 18,1 % en 2025",
-    "La fièvre de Lassa est transmise par les rats (urine, excréments) et d'une personne à l'autre par les liquides biologiques, en particulier dans les structures de soins",
-    "Penser à une fièvre hémorragique virale devant une fièvre ne répondant pas aux antipaludiques et aux antibiotiques chez un voyageur venant d'Afrique de l'Ouest, avec mal de gorge, douleurs rétrosternales, œdème du visage ou saignements : isolement, EPI, notification immédiate",
-    "Prévention dans les structures de soins : précautions standard pour tous les patients, triage des fébriles, gestion sécurisée des déchets et des corps"
-   ],
-   "couleur": "#4E342E",
-   "icone": "🐀",
-   "pathologie": 152,
-   "source": "NCDC, rapport de situation de la semaine 48 (allAfrica, The Cable et Pharmanews, 16/12/2026)",
-   "pictogramme": "alerte"
   },
   {
    "etiquette": "ÉPIDÉMIE · TENDANCE À LA BAISSE",
@@ -112,6 +95,24 @@
    "pathologie": 12,
    "source": "OMS, communiqué « Historic low in measles deaths, but immunization gaps threaten progress » du 27/11/2026 ; MSF, données de janvier à juillet 2026 (août 2026)",
    "pictogramme": "seringue"
+  },
+  {
+   "etiquette": "SURVEILLANCE · AFRIQUE DE L'OUEST",
+   "titre": "Fièvre de Lassa",
+   "lieu": "Nigeria · 26 États",
+   "chiffre": "1 266 cas confirmés et 283 décès en 2026, létalité 22,4 % (NCDC, semaine 48, au 29/11/2026)",
+   "texte": "Le Nigeria enregistre en 2026 plus de cas et de décès de fièvre de Lassa qu'à la même période de 2025, avec une létalité en hausse ; la saison de forte transmission, de décembre à avril, commence.",
+   "details": [
+    "1 266 cas confirmés et 283 décès dans 26 États et 123 aires de gouvernement local (contre 1 036 cas et 187 décès à la même période de 2025) ; 87 % des cas proviennent de cinq États (Ondo, Bauchi, Taraba, Edo, Benue) ; létalité 22,4 % contre 18,1 % en 2025",
+    "La fièvre de Lassa est transmise par les rats (urine, excréments) et d'une personne à l'autre par les liquides biologiques, en particulier dans les structures de soins",
+    "Penser à une fièvre hémorragique virale devant une fièvre ne répondant pas aux antipaludiques et aux antibiotiques chez un voyageur venant d'Afrique de l'Ouest, avec mal de gorge, douleurs rétrosternales, œdème du visage ou saignements : isolement, EPI, notification immédiate",
+    "Prévention dans les structures de soins : précautions standard pour tous les patients, triage des fébriles, gestion sécurisée des déchets et des corps"
+   ],
+   "couleur": "#4E342E",
+   "icone": "🐀",
+   "pathologie": 152,
+   "source": "NCDC, rapport de situation de la semaine 48 (allAfrica, The Cable et Pharmanews, 16/12/2026)",
+   "pictogramme": "alerte"
   },
   {
    "etiquette": "NOUVELLE ANALYSE IPC",
