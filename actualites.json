@@ -1,44 +1,43 @@
 {
- "dateActualites": "21 décembre 2026",
- "dateIsoActualites": "2026-12-21",
+ "dateActualites": "22 décembre 2026",
+ "dateIsoActualites": "2026-12-22",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · GRIPPE SAISONNIÈRE",
-   "titre": "Grippe : le pic de Noël",
-   "lieu": "Hémisphère Nord · Afrique · RDC",
-   "chiffre": "Au moins 8,2 millions de cas, 110 000 hospitalisations et 6 400 décès aux États-Unis depuis le début de la saison (CDC, semaine terminée le 05/12/2026) ; pic attendu en France la semaine du 21 au 27/12/2026",
-   "texte": "La saison grippale 2026-2027 s'intensifie dans l'hémisphère Nord à l'approche des fêtes, portée par le virus A(H1N1)pdm09 ; aux États-Unis comme en France, les hospitalisations et les passages aux urgences augmentent fortement et le pic est attendu autour de Noël. Les voyages de fin d'année favorisent la circulation du virus, qui circule aussi toute l'année en zone tropicale.",
+   "etiquette": "SUJET DU JOUR · INTOXICATION DES FÊTES",
+   "titre": "Méthanol : fêtes à risque",
+   "lieu": "Monde · Inde · RDC",
+   "chiffre": "Au moins 37 décès confirmés par autopsie (42 selon des sources officielles) et plus de 400 malades après un alcool frelaté en Odisha, Inde (Business Standard et The Federal, 08/12/2026)",
+   "texte": "Deux épidémies meurtrières d'intoxication au méthanol par alcool frelaté ont frappé l'Inde en décembre, dont la pire de l'Odisha depuis 1992 ; avec les fêtes de fin d'année, la consommation d'alcools artisanaux ou contrefaits augmente partout, y compris en RDC. Reconnaître tôt l'intoxication et donner l'antidote sauve la vue et la vie.",
    "details": [
-    "États-Unis : au moins 8,2 millions de cas, 110 000 hospitalisations et 6 400 décès depuis le début de la saison (CDC, semaine 48, au 05/12/2026) ; le taux cumulé d'hospitalisation (20,4 pour 100 000, 63,8 chez les 65 ans et plus) est le plus élevé à cette période depuis la saison 2010-2011 ; 99 % des virus A sous-typés sont des A(H1N1)pdm09 et les CDC prévoient encore une hausse des hospitalisations pendant la semaine de Noël",
-    "France : 8 317 passages aux urgences pour grippe ou syndrome grippal du 7 au 13 décembre, soit +64 % en une semaine (réseau Oscour, Santé publique France, 16/12/2026) ; le pic est le plus probable la semaine du 21 au 27 décembre (Santé publique France et Institut Pasteur) ; selon l'OMS, la grippe saisonnière cause chaque année dans le monde 3 à 5 millions de cas graves et 290 000 à 650 000 décès d'origine respiratoire",
-    "En RDC, la grippe circule pendant toute l'année et passe souvent inaperçue derrière le paludisme : devant une fièvre avec toux, mal de gorge et courbatures de début brutal, faire systématiquement un TDR paludisme, mesurer la SpO₂ et la fréquence respiratoire, et rechercher une pneumonie bactérienne ; penser à la grippe aviaire en cas de contact avec des volailles malades ou mortes (isoler et alerter)",
-    "Signes de gravité : essoufflement, FR > 30/min, SpO₂ < 94 %, confusion, aggravation après quelques jours ; chez l'enfant, tirage, refus de boire, léthargie ; personnes à risque : femmes enceintes, jeunes enfants, personnes âgées, malades chroniques (diabète, HTA, cardiopathie, insuffisance rénale, asthme, BPCO, drépanocytose), personnes vivant avec un VIH avancé",
-    "Traitement : forme simple, repos, hydratation, paracétamol et isolement jusqu'à 24 h sans fièvre ; forme grave, hospitalisée ou chez une personne à risque (femme enceinte comprise) : oseltamivir pendant 5 jours sans attendre de confirmation, idéalement dans les 48 h, 75 mg deux fois par jour chez l'adulte (dose selon le poids chez l'enfant, voir la fiche) ; oxygène si SpO₂ < 90 % ; antibiotiques seulement en cas de surinfection (amoxicilline + acide clavulanique ou ceftriaxone, ajouter la cloxacilline si un staphylocoque est suspecté)",
-    "Prévention : hygiène des mains, port du masque par le patient qui tousse et par le soignant, aération, triage des patients fébriles qui toussent ; la vaccination antigrippale, non incluse dans le PEV en RDC, reste la meilleure protection des personnes à risque et des soignants lorsqu'elle est disponible"
+    "Odisha (districts de Balasore et Bhadrak) : au moins 37 décès confirmés par les autopsies, 42 selon des sources officielles citées par l'agence PTI, et plus de 400 malades ; le laboratoire médico-légal a retrouvé du méthanol dans l'alcool et chez les victimes (08/12/2026) ; au Bengale-Occidental, six employés d'un traiteur sont morts et d'autres ont été admis en réanimation après avoir bu de l'alcool lors d'un mariage, méthanol suspecté (20-21/12/2026)",
+    "Selon MSF, les épidémies d'intoxication au méthanol touchent de 10 à plus de 800 victimes ; le méthanol mélangé à l'éthanol est invisible et sans goût particulier, et les alcools vendus bon marché sur les marchés ou dans les bars sont les plus en cause ; en RDC, les alcools artisanaux distillés et les boissons contrefaites exposent au même risque",
+    "Suspecter devant des cas groupés après un même alcool, ou une ivresse suivie 12 à 24 h plus tard de vomissements, douleurs abdominales, céphalées, respiration rapide et profonde (acidose), puis vision floue ou « tempête de neige », pupilles dilatées, coma ou convulsions ; éliminer une hypoglycémie et faire un TDR paludisme ; ne pas attendre un dosage du méthanol, rarement disponible",
+    "Traitement dès la suspicion : fomépizole si disponible (inscrit sur la liste OMS des médicaments essentiels depuis 2013 mais souvent introuvable), sinon éthanol par voie orale ou par sonde, dose de charge d'environ 2 ml/kg d'alcool à 40° dilué, puis entretien (voir la fiche) ; bicarbonate de sodium IV contre l'acidose, acide folique ou folinique 50 mg IV toutes les 6 h ; hémodialyse si acidose sévère, troubles visuels, coma ou insuffisance rénale ; surveiller glycémie et conscience",
+    "Santé publique : alerter immédiatement l'équipe de surveillance devant deux cas ou plus, identifier et retirer l'alcool en cause, rechercher activement les autres buveurs (y compris ceux encore sans symptômes) et informer la population ; assurer un suivi ophtalmologique des survivants"
+   ],
+   "couleur": "#4A148C",
+   "icone": "🍾",
+   "pathologie": 170,
+   "source": "Business Standard (PTI) et The Federal, 08/12/2026 (Odisha) ; reportage ETV Bharat repris par les médias américains, 20-21/12/2026 (Bengale-Occidental) ; MSF, Methanol Poisoning Initiative, fiche questions-réponses et page « Things Health Professionals Need to Know »",
+   "pictogramme": "alerte"
+  },
+  {
+   "etiquette": "DANS LE MONDE · GRIPPE",
+   "titre": "Grippe : 10 M de cas",
+   "lieu": "Hémisphère Nord · RDC",
+   "chiffre": "Au moins 10 millions de cas, 140 000 hospitalisations et 7 800 décès aux États-Unis cette saison (CDC, semaine se terminant le 12/12/2026)",
+   "texte": "La saison grippale, dominée par le virus A(H1N1)pdm09, reste très active dans l'hémisphère Nord pendant les fêtes ; en RDC, la grippe circule toute l'année et doit être évoquée devant toute fièvre avec toux après un TDR paludisme.",
+   "details": [
+    "États-Unis : au moins 10 millions de cas, 140 000 hospitalisations et 7 800 décès depuis le début de la saison (contre 8,2 millions, 110 000 et 6 400 une semaine plus tôt) ; 20 340 hospitalisations la semaine se terminant le 12 décembre, contre 22 607 la semaine précédente (CDC, 18/12/2026) ; en France, le pic est attendu la semaine du 21 au 27 décembre (Santé publique France et Institut Pasteur)",
+    "Devant une fièvre avec toux de début brutal : TDR paludisme, SpO₂ et fréquence respiratoire, recherche d'une pneumonie ; signes de gravité : FR > 30/min, SpO₂ < 94 %, confusion, chez l'enfant tirage, refus de boire, léthargie",
+    "Oseltamivir pendant 5 jours sans attendre de confirmation dans les formes graves et chez les personnes à risque (femmes enceintes, jeunes enfants, personnes âgées, malades chroniques, VIH avancé) ; oxygène si SpO₂ < 90 % ; antibiotiques seulement en cas de surinfection",
+    "Prévention : hygiène des mains, masque pour le patient qui tousse et pour le soignant, aération, triage des patients fébriles ; vaccination des personnes à risque et des soignants lorsqu'elle est disponible"
    ],
    "couleur": "#1A4D7A",
    "icone": "🤧",
    "pathologie": 91,
-   "source": "CDC, FluView de la semaine 48 se terminant le 05/12/2026 (Respiratory Therapy, 12/2026) et données FluSurv-NET de la semaine 47 (AJMC, 11/12/2026) ; Santé publique France, bulletin Oscour du 16/12/2026 et prévisions avec l'Institut Pasteur (Caducée, 12/2026) ; OMS, aide-mémoire « Grippe saisonnière »",
+   "source": "CDC, FluView de la semaine se terminant le 12/12/2026, publié le 18/12/2026 (CIDRAP et Chain Drug Review, 12/2026) ; Santé publique France et Institut Pasteur, prévisions de 12/2026",
    "pictogramme": "thermometre"
-  },
-  {
-   "etiquette": "DANS LE MONDE · VIH",
-   "titre": "Lénacapavir générique",
-   "lieu": "Zambie · Ouganda · Zimbabwe",
-   "chiffre": "Environ 40 dollars par personne et par an pour deux injections ; 300 000 flacons dans la première livraison (Fonds mondial, 25/11/2026)",
-   "texte": "Les premières doses génériques de lénacapavir, injection de prophylaxie préexposition (PrEP) du VIH à faire tous les six mois, sont arrivées en Zambie le 25 novembre ; l'Ouganda et le Zimbabwe suivent.",
-   "details": [
-    "Le fabricant indien Hetero a commencé des livraisons progressives : 300 000 flacons pour la Zambie, l'Ouganda et le Zimbabwe (début 2027 pour ce dernier), pour un prix annoncé d'environ 40 dollars par personne et par an, contre plus de 28 000 dollars pour le produit de marque aux États-Unis ; les comprimés oraux d'initiation génériques sont attendus en janvier 2027 et la préqualification OMS du produit est en cours",
-    "Le Fonds mondial prévoit que 24 pays auront reçu du lénacapavir d'ici fin 2026 ; une injection tous les six mois facilite l'observance par rapport à la PrEP orale quotidienne, en particulier chez les adolescentes et jeunes femmes, les femmes enceintes ou allaitantes à risque et les populations clés",
-    "En RDC, l'introduction dépend du programme national (PNLS) : en attendant, proposer la PrEP orale disponible aux personnes à risque élevé après un test VIH négatif, et le dépistage à chaque occasion (CPN, IST, tuberculose, violences sexuelles)",
-    "Toute personne dépistée positive doit commencer le traitement antirétroviral le jour même ou le plus tôt possible ; après une exposition à risque de moins de 72 h, prescrire une prophylaxie post-exposition"
-   ],
-   "couleur": "#6A1B9A",
-   "icone": "🎗️",
-   "pathologie": 6,
-   "source": "Fonds mondial, annonce de la première livraison en Zambie du 25/11/2026 (Pharmaphorum et The Telegraph Nigeria, 26/11/2026) ; Fonds mondial, mise à jour du 14/04/2026",
-   "pictogramme": "ruban"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
