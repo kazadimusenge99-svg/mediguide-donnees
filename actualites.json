@@ -1,52 +1,52 @@
 {
- "dateActualites": "22 décembre 2026",
- "dateIsoActualites": "2026-12-22",
+ "dateActualites": "23 décembre 2026",
+ "dateIsoActualites": "2026-12-23",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · INTOXICATION DES FÊTES",
-   "titre": "Méthanol : fêtes à risque",
-   "lieu": "Monde · Inde · RDC",
-   "chiffre": "Au moins 37 décès confirmés par autopsie (42 selon des sources officielles) et plus de 400 malades après un alcool frelaté en Odisha, Inde (Business Standard et The Federal, 08/12/2026)",
-   "texte": "Deux épidémies meurtrières d'intoxication au méthanol par alcool frelaté ont frappé l'Inde en décembre, dont la pire de l'Odisha depuis 1992 ; avec les fêtes de fin d'année, la consommation d'alcools artisanaux ou contrefaits augmente partout, y compris en RDC. Reconnaître tôt l'intoxication et donner l'antidote sauve la vue et la vie.",
+   "etiquette": "SUJET DU JOUR · HTA : ÉTUDES EN AFRIQUE RURALE",
+   "titre": "HTA : tension au village",
+   "lieu": "Afrique subsaharienne · RDC",
+   "chiffre": "1,4 milliard d'adultes hypertendus dans le monde, dont à peine plus d'un sur cinq contrôlé (OMS, rapport mondial sur l'hypertension, 23/09/2025)",
+   "texte": "Deux études récentes menées en Afrique rurale montrent que les agents de santé communautaires peuvent dépister et suivre l'hypertension au village de façon fiable ; pendant les fêtes, repas salés, alcool et ruptures de traitement font grimper la tension.",
    "details": [
-    "Odisha (districts de Balasore et Bhadrak) : au moins 37 décès confirmés par les autopsies, 42 selon des sources officielles citées par l'agence PTI, et plus de 400 malades ; le laboratoire médico-légal a retrouvé du méthanol dans l'alcool et chez les victimes (08/12/2026) ; au Bengale-Occidental, six employés d'un traiteur sont morts et d'autres ont été admis en réanimation après avoir bu de l'alcool lors d'un mariage, méthanol suspecté (20-21/12/2026)",
-    "Selon MSF, les épidémies d'intoxication au méthanol touchent de 10 à plus de 800 victimes ; le méthanol mélangé à l'éthanol est invisible et sans goût particulier, et les alcools vendus bon marché sur les marchés ou dans les bars sont les plus en cause ; en RDC, les alcools artisanaux distillés et les boissons contrefaites exposent au même risque",
-    "Suspecter devant des cas groupés après un même alcool, ou une ivresse suivie 12 à 24 h plus tard de vomissements, douleurs abdominales, céphalées, respiration rapide et profonde (acidose), puis vision floue ou « tempête de neige », pupilles dilatées, coma ou convulsions ; éliminer une hypoglycémie et faire un TDR paludisme ; ne pas attendre un dosage du méthanol, rarement disponible",
-    "Traitement dès la suspicion : fomépizole si disponible (inscrit sur la liste OMS des médicaments essentiels depuis 2013 mais souvent introuvable), sinon éthanol par voie orale ou par sonde, dose de charge d'environ 2 ml/kg d'alcool à 40° dilué, puis entretien (voir la fiche) ; bicarbonate de sodium IV contre l'acidose, acide folique ou folinique 50 mg IV toutes les 6 h ; hémodialyse si acidose sévère, troubles visuels, coma ou insuffisance rénale ; surveiller glycémie et conscience",
-    "Santé publique : alerter immédiatement l'équipe de surveillance devant deux cas ou plus, identifier et retirer l'alcool en cause, rechercher activement les autres buveurs (y compris ceux encore sans symptômes) et informer la population ; assurer un suivi ophtalmologique des survivants"
+    "Selon le dernier rapport mondial de l'OMS (septembre 2025), 1,4 milliard de personnes vivaient avec une hypertension en 2024 et à peine plus d'une sur cinq était contrôlée ; 99 pays sur 195 ont un taux de contrôle inférieur à 20 %, et seuls 28 % des pays à faible revenu disposent de tous les médicaments recommandés par l'OMS",
+    "Kenya et Gambie (The Lancet Global Health, en ligne le 06/11/2026, numéro de décembre) : une automesure à domicile organisée par des agents de santé communautaires, deux fois par jour pendant 3 à 7 jours, détecte l'hypertension avec une sensibilité modérée à élevée et une spécificité élevée par rapport à la mesure ambulatoire sur 24 heures",
+    "Lesotho (Nature Medicine, 2026, 103 villages) : chez des personnes dont la tension n'était pas contrôlée, des agents de santé communautaires qui débutaient, délivraient et ajustaient les antihypertenseurs à l'aide d'un logiciel d'aide à la décision ont obtenu à 12 mois un contrôle nettement plus fréquent que le simple référencement vers le centre de santé",
+    "En pratique : mesurer la tension de tout adulte à chaque consultation, correctement (assis depuis 5 minutes, brassard adapté, 2 mesures), et confirmer à une deuxième visite ou par automesure à domicile sauf si PA ≥ 180/110 ; débuter le traitement si PA ≥ 140/90 confirmée, d'emblée si ≥ 160/100, selon le protocole HEARTS : amlodipine 5 mg, puis 10 mg ou association avec un IEC/sartan ou un thiazidique, de préférence en association fixe",
+    "Avant les fêtes : renouveler les ordonnances pour éviter les ruptures, rappeler de limiter le sel (cubes de bouillon, poisson salé) et l'alcool ; devant une PA ≥ 180/110 avec douleur thoracique, déficit neurologique, essoufflement, troubles visuels ou confusion, il s'agit d'une urgence hypertensive : hospitaliser"
    ],
-   "couleur": "#4A148C",
-   "icone": "🍾",
-   "pathologie": 170,
-   "source": "Business Standard (PTI) et The Federal, 08/12/2026 (Odisha) ; reportage ETV Bharat repris par les médias américains, 20-21/12/2026 (Bengale-Occidental) ; MSF, Methanol Poisoning Initiative, fiche questions-réponses et page « Things Health Professionals Need to Know »",
-   "pictogramme": "alerte"
+   "couleur": "#880E4F",
+   "icone": "🩺",
+   "pathologie": 42,
+   "source": "OMS, Global report on hypertension 2025, 23/09/2025 ; Lucinde et al., The Lancet Global Health, publié en ligne le 06/11/2026 (Kenya, Gambie) ; essai ComBaCaL, Nature Medicine, publié en ligne le 12/02/2026 (Lesotho)",
+   "pictogramme": "coeur"
   },
   {
-   "etiquette": "DANS LE MONDE · GRIPPE",
-   "titre": "Grippe : 10 M de cas",
-   "lieu": "Hémisphère Nord · RDC",
-   "chiffre": "Au moins 10 millions de cas, 140 000 hospitalisations et 7 800 décès aux États-Unis cette saison (CDC, semaine se terminant le 12/12/2026)",
-   "texte": "La saison grippale, dominée par le virus A(H1N1)pdm09, reste très active dans l'hémisphère Nord pendant les fêtes ; en RDC, la grippe circule toute l'année et doit être évoquée devant toute fièvre avec toux après un TDR paludisme.",
+   "etiquette": "DANS LE MONDE · SURVEILLANCE",
+   "titre": "MERS : 3 cas en Chine",
+   "lieu": "Chine · Urumqi (Xinjiang)",
+   "chiffre": "3 cas confirmés dont 1 décès, premiers cas en Chine depuis 2015 (notification à l'OMS du 18/12/2026)",
+   "texte": "La Chine a signalé à l'OMS trois cas de coronavirus MERS à Urumqi, dont une patiente de 79 ans décédée, sans voyage ni contact connu avec des chameaux ; aucun autre cas n'a été détecté chez les contacts suivis.",
    "details": [
-    "États-Unis : au moins 10 millions de cas, 140 000 hospitalisations et 7 800 décès depuis le début de la saison (contre 8,2 millions, 110 000 et 6 400 une semaine plus tôt) ; 20 340 hospitalisations la semaine se terminant le 12 décembre, contre 22 607 la semaine précédente (CDC, 18/12/2026) ; en France, le pic est attendu la semaine du 21 au 27 décembre (Santé publique France et Institut Pasteur)",
-    "Devant une fièvre avec toux de début brutal : TDR paludisme, SpO₂ et fréquence respiratoire, recherche d'une pneumonie ; signes de gravité : FR > 30/min, SpO₂ < 94 %, confusion, chez l'enfant tirage, refus de boire, léthargie",
-    "Oseltamivir pendant 5 jours sans attendre de confirmation dans les formes graves et chez les personnes à risque (femmes enceintes, jeunes enfants, personnes âgées, malades chroniques, VIH avancé) ; oxygène si SpO₂ < 90 % ; antibiotiques seulement en cas de surinfection",
-    "Prévention : hygiène des mains, masque pour le patient qui tousse et pour le soignant, aération, triage des patients fébriles ; vaccination des personnes à risque et des soignants lorsqu'elle est disponible"
+    "Trois patients âgés de 54 à 83 ans, hospitalisés pour une pneumonie de cause inconnue à partir du 30 novembre, confirmés MERS le 17 décembre ; la source de l'infection n'est pas identifiée ; selon l'OMS, rien n'indique une transmission interhumaine soutenue",
+    "Depuis 2012, plus de 2 600 cas confirmés et environ 36 % de décès ont été recensés dans le monde, surtout au Moyen-Orient ; le réservoir est le dromadaire, et la transmission interhumaine survient surtout dans les structures de soins",
+    "Penser au MERS devant une infection respiratoire aiguë sévère chez une personne revenue d'un pays touché (péninsule Arabique ou zone concernée) dans les 14 jours, ou ayant eu un contact avec des dromadaires ou un cas : isolement, masque, précautions contact et gouttelettes, notification immédiate",
+    "Il n'existe ni vaccin ni traitement spécifique : soins de soutien (oxygène si SpO₂ < 90 %, prise en charge du sepsis) ; l'hygiène des mains et le triage des patients qui toussent protègent les soignants"
    ],
-   "couleur": "#1A4D7A",
-   "icone": "🤧",
+   "couleur": "#37474F",
+   "icone": "🐪",
    "pathologie": 91,
-   "source": "CDC, FluView de la semaine se terminant le 12/12/2026, publié le 18/12/2026 (CIDRAP et Chain Drug Review, 12/2026) ; Santé publique France et Institut Pasteur, prévisions de 12/2026",
-   "pictogramme": "thermometre"
+   "source": "OMS, Disease Outbreak News du 20/12/2026 et notification de la Chine du 18/12/2026 (The Standard, Nation Thailand et Taipei Times, 19-20/12/2026)",
+   "pictogramme": "masque"
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 566 cas",
-   "lieu": "RDC · 69 zones de santé · Ituri épicentre",
-   "chiffre": "13 566 cas confirmés et 6 800 décès, létalité environ 50 % (OMS, bilan au 18/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 500 cas confirmés ; selon l'OMS, elle est maîtrisée dans les zones épargnées par la violence mais persiste dans les zones de conflit, et l'Ituri et le Nord-Kivu concentrent 97 % des nouveaux cas.",
+   "titre": "Ebola : 13 637 cas",
+   "lieu": "RDC · Ituri et Nord-Kivu épicentres",
+   "chiffre": "13 637 cas confirmés et 6 843 décès, létalité 50,2 % (INSP, bilan au 19/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 600 cas confirmés ; elle est maîtrisée dans les zones épargnées par la violence mais persiste dans les zones de conflit, l'Ituri regroupant près des deux tiers des cas.",
    "details": [
-    "Bilan au 18 décembre : 13 566 cas confirmés et 6 800 décès (létalité environ 50 %), soit 174 cas de plus depuis le 15 décembre ; l'Ituri et le Nord-Kivu concentrent 97 % des nouveaux cas ; 19 zones de santé n'ont plus de nouveau cas confirmé depuis au moins 42 jours ; six décès sur dix surviennent en dehors des centres de traitement ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
+    "Bilan au 19 décembre : 13 637 cas confirmés et 6 843 décès (létalité 50,2 %), dont 8 723 cas en Ituri et 4 150 au Nord-Kivu (INSP) ; dans la zone de santé de Mandima (Ituri), 781 cas et 511 décès au 15 décembre, dont plus de 300 décès survenus dans la communauté ; l'Ituri et le Nord-Kivu concentrent 97 % des nouveaux cas (OMS, 18/12/2026) ; le Kenya compte 9 cas confirmés (CDC, 12/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
     "Nord-Kivu : à Mabalako, les cas ont doublé et les décès triplé depuis deux attaques armées en novembre ; cinq patients confirmés et environ 1 000 contacts à haut risque ont fui, ce qui compromet le suivi (OMS, 20/12/2026)",
     "Insécurité : 138 attaques contre les services de santé signalées depuis mai (7 morts, 42 blessés) ; le directeur général de l'OMS, qui a achevé sa visite en Ituri et au Nord-Kivu le 20 décembre, demande des trêves humanitaires d'au moins six mois",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants",
@@ -55,7 +55,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "OMS, bilan au 18/12/2026 et communiqué de fin de visite du directeur général du 20/12/2026 (ONU Info du 19/12 et du 20/12/2026 ; Actualite.cd du 20/12/2026) ; CDC, mise à jour du 12/12/2026",
+   "source": "INSP, bilan au 19/12/2026 (CDC, situation au 19/12/2026 ; Le Courrier du Vietnam, 21/12/2026) ; OMS, bilan au 18/12/2026 et communiqué de fin de visite du directeur général du 20/12/2026 (ONU Info du 19/12 et du 20/12/2026) ; Actualite.cd du 15/12/2026 (Mandima) ; CDC, mise à jour du 12/12/2026",
    "pictogramme": "virus"
   },
   {
