@@ -1,35 +1,35 @@
 {
- "dateActualites": "24 décembre 2026",
- "dateIsoActualites": "2026-12-24",
+ "dateActualites": "25 décembre 2026",
+ "dateIsoActualites": "2026-12-25",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · NOUVEL AVIS DE L'OMS",
-   "titre": "COVID-19 : variant PJ.2.1",
-   "lieu": "Monde · Europe et Amériques en hausse · RDC",
-   "chiffre": "PJ.2.1 : de 1,0 % à 11,6 % des séquences mondiales entre les semaines 33 et 41 (OMS, évaluation du 19/11/2026) ; antigène LP.8.1 maintenu (OMS, 23/12/2026)",
-   "texte": "L'OMS a annoncé le 23 décembre que les vaccins contre la COVID-19 actuels protègent toujours fortement contre les formes graves et les décès, y compris face au variant PJ.2.1 (surnommé « Perijove ») qui progresse en Europe et dans les Amériques ; l'antigène LP.8.1 reste recommandé et la vaccination des personnes à haut risque ne doit pas attendre de nouveaux vaccins.",
+   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET ET NOTE DE L'OMS",
+   "titre": "Mères : l'après-naissance",
+   "lieu": "Afrique subsaharienne · Sierra Leone · RDC",
+   "chiffre": "2 décès maternels sur 3 surviennent après la naissance (5 293 décès notifiés en Sierra Leone, 2016-2025 ; Lancet Regional Health – Africa, 17/12/2026)",
+   "texte": "Une analyse de dix ans de surveillance des décès maternels en Sierra Leone, publiée le 17 décembre, montre que deux décès sur trois surviennent après l'accouchement : les soins des premières heures et des premiers jours sont la priorité. L'OMS publie en parallèle une note d'orientation pour des soins continus assurés par les sages-femmes.",
    "details": [
-    "Le groupe consultatif technique de l'OMS sur la composition des vaccins (TAG-CO-VAC) maintient l'antigène monovalent LP.8.1 pour les vaccins contre la COVID-19 ; d'autres antigènes (XFG, NB.1.8.1) restent acceptables ; selon l'OMS, les vaccins homologués continuent d'offrir un haut niveau de protection contre les formes graves et les décès, y compris contre PJ.2.1",
-    "PJ.2.1 est classé « variant sous surveillance » depuis le 19 novembre 2026 : sa part dans les séquences mondiales est passée de 1,0 % à 11,6 % entre les semaines 33 et 41, avec 722 séquences issues de 18 pays au 8 novembre ; le risque supplémentaire pour la santé publique est jugé faible (avec un faible degré de confiance) ; les données ne permettent pas de dire s'il est plus grave, et les sérums des personnes vaccinées par LP.8.1 ou XFG le neutralisent en laboratoire",
-    "Sa progression s'accompagne d'une hausse de la positivité des tests, des détections dans les eaux usées et des hospitalisations dans plusieurs pays d'Europe et des Amériques, en même temps que la grippe ; les voyages des fêtes favorisent la circulation des virus respiratoires, y compris vers l'Afrique",
-    "En RDC : devant une fièvre avec toux, mal de gorge ou perte du goût ou de l'odorat, faire un TDR paludisme, mesurer la SpO₂ et la fréquence respiratoire, et faire un test antigénique COVID-19 ou grippe s'il est disponible, surtout chez les personnes âgées, les malades chroniques (diabète, HTA, obésité, insuffisance cardiaque ou rénale, VIH avancé) et les femmes enceintes",
-    "Forme non sévère : isolement, masque, paracétamol, hydratation, pas de corticoïdes ni d'antibiotiques ; forme sévère (SpO₂ < 90 %, FR > 30/min, détresse) : oxygène (cible 92 à 96 %), dexaméthasone 6 mg par jour pendant 7 à 10 jours, prévention des thromboses, antibiotiques seulement en cas de surinfection ; pas d'ivermectine ni d'hydroxychloroquine",
-    "Prévention : l'OMS recommande au moins une dose par an (si la dernière date de plus de 6 mois) pour les personnes les plus âgées, les adultes âgés avec comorbidités et les résidents de structures de soins, selon le programme national ; hygiène des mains, masque pour le patient qui tousse et le soignant, aération et triage des patients fébriles"
+    "L'étude porte sur les 5 293 décès maternels notifiés au système national de surveillance des décès maternels et périnatals (SDMPR) de la Sierra Leone de 2016 à 2025 : le nombre annuel de décès enregistrés est passé de 703 à 443, les causes obstétricales directes (hémorragie, troubles hypertensifs, infections) restent dominantes et deux décès sur trois surviennent après la naissance ; les auteurs concluent que les soins après l'accouchement sont la priorité la plus claire",
+    "Selon l'OMS et ses partenaires, environ 260 000 femmes sont mortes de causes liées à la grossesse et à l'accouchement en 2023, dont environ 70 % (182 000) en Afrique subsaharienne, où le ratio atteint 454 décès pour 100 000 naissances vivantes contre 197 dans le monde ; les progrès stagnent depuis 2016",
+    "Le 21 décembre, l'OMS a publié une note d'orientation qui propose six actions prioritaires pour réorganiser les soins maternels et néonatals autour de modèles de soins assurés par les sages-femmes : continuité des soins, qualité, travail en réseau avec les médecins et financement équitable",
+    "Après chaque accouchement : ocytocine 10 UI IM pour toutes les femmes, mesure objective des pertes avec un champ de recueil gradué, surveillance du pouls, de la PA, du globe utérin et des saignements toutes les 15 minutes pendant au moins 2 heures ; HPP si perte ≥ 500 ml, ou ≥ 300 ml avec un signe vital anormal : appliquer aussitôt l'ensemble MOTIVE (massage, ocytocique, acide tranexamique 1 g IV, perfusion, examen, escalade)",
+    "Ne pas laisser sortir la femme avant 24 heures après un accouchement en structure et organiser au moins 4 contacts postnatals (dans les 24 h, J2-J3, J7-J14, 6 semaines) : expliquer les signes de danger (saignement abondant, fièvre, pertes malodorantes, céphalées ou troubles visuels, convulsions, essoufflement, mollet douloureux) ; PA ≥ 140/90 : rechercher une pré-éclampsie du post-partum (sulfate de magnésium si signes de gravité) ; fièvre avec lochies malodorantes : traiter une infection puerpérale",
+    "À chaque contact : fer et acide folique pendant 3 mois, contrôle de l'hémoglobine si pâleur, soutien à l'allaitement exclusif, offre de contraception, dépistage de la dépression ; chaque décès maternel doit être notifié et revu (SDMPR) pour corriger les retards évitables"
    ],
-   "couleur": "#283593",
-   "icone": "😷",
-   "pathologie": 91,
-   "source": "OMS, « Update to COVID-19 vaccine composition » du 23/12/2026 (déclaration du TAG-CO-VAC) ; OMS, évaluation des risques du variant PJ.2.1 du 19/11/2026 ; OMS, recommandations du SAGE de mars 2026 (déclaration du 16/05/2026)",
-   "pictogramme": "virus"
+   "couleur": "#880E4F",
+   "icone": "🤱",
+   "pathologie": 265,
+   "source": "Moses et al., « Cause-specific trends in maternal deaths captured by national maternal death surveillance in Sierra Leone, 2016–2025 », The Lancet Regional Health – Africa, 17/12/2026 ; OMS, note d'orientation « Transitioning to midwifery models of care » du 21/12/2026 ; OMS, UNICEF, UNFPA, Banque mondiale, « Trends in maternal mortality 2000-2023 » (avril 2025)",
+   "pictogramme": "grossesse"
   },
   {
    "etiquette": "DANS LE MONDE · SURVEILLANCE",
    "titre": "MERS : 3 cas en Chine",
    "lieu": "Chine · Urumqi (Xinjiang)",
-   "chiffre": "3 cas confirmés dont 1 décès, 367 contacts suivis sans cas secondaire (OMS, Disease Outbreak News du 20/12/2026 ; autorités locales, 23/12/2026)",
-   "texte": "La Chine a signalé à l'OMS trois cas de coronavirus MERS à Urumqi, dont un décès, sans voyage ni contact connu avec des dromadaires ; aucun nouveau cas ni cas secondaire n'a été détecté parmi les 367 contacts identifiés.",
+   "chiffre": "3 cas confirmés dont 1 décès, 367 contacts suivis sans cas secondaire ; génome identique à 99,87 % à un virus de dromadaire du Kazakhstan (OMS, déclaration du TAG-VE du 24/12/2026)",
+   "texte": "La Chine a signalé à l'OMS trois cas de coronavirus MERS à Urumqi, dont un décès, sans voyage ni contact connu avec des dromadaires ; le groupe consultatif de l'OMS sur l'évolution des virus a examiné les données le 23 décembre et aucun cas secondaire n'a été détecté parmi les 367 contacts.",
    "details": [
-    "Trois patients âgés de 54 à 83 ans, hospitalisés pour une pneumonie à partir du 30 novembre, confirmés MERS mi-décembre ; aucun lien épidémiologique direct entre eux et source de l'infection non identifiée ; le séquençage d'un des virus le rapproche de souches circulant chez les dromadaires d'Asie centrale ; l'OMS ne recommande aucune restriction de voyage",
+    "Trois patients âgés de 54 à 83 ans, hospitalisés pour une pneumonie à partir du 30 novembre, confirmés MERS mi-décembre : un est décédé, un est guéri et le troisième s'améliore ; 367 contacts suivis, dont 124 contacts étroits (81 soignants), sans nouveau cas ; selon le TAG-VE (24/12/2026), un génome presque complet est identique à 99,87 % à une séquence issue d'un dromadaire du Kazakhstan, ce qui ne suffit pas à établir un lien épidémiologique ; la source reste inconnue et l'OMS ne recommande aucune restriction de voyage",
     "Depuis 2012, plus de 2 600 cas confirmés et environ 36 % de décès ont été recensés dans le monde, surtout au Moyen-Orient ; le réservoir est le dromadaire, et la transmission interhumaine survient surtout dans les structures de soins",
     "Penser au MERS devant une infection respiratoire aiguë sévère chez une personne revenue d'un pays touché (péninsule Arabique ou zone concernée) dans les 14 jours, ou ayant eu un contact avec des dromadaires ou un cas : isolement, masque, précautions contact et gouttelettes, notification immédiate",
     "Il n'existe ni vaccin ni traitement spécifique : soins de soutien (oxygène si SpO₂ < 90 %, prise en charge du sepsis) ; l'hygiène des mains et le triage des patients qui toussent protègent les soignants"
@@ -37,7 +37,7 @@
    "couleur": "#37474F",
    "icone": "🐪",
    "pathologie": 91,
-   "source": "OMS, Disease Outbreak News du 20/12/2026 ; Global Times et Al Jazeera, 22-23/12/2026",
+   "source": "OMS, déclaration du TAG-VE sur le MERS-CoV du 24/12/2026 ; OMS, Disease Outbreak News du 20/12/2026 ; Al Jazeera, 21-22/12/2026 ; Deccan Herald, 23/12/2026",
    "pictogramme": "masque"
   },
   {
