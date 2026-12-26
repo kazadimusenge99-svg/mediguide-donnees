@@ -1,26 +1,26 @@
 {
- "dateActualites": "25 décembre 2026",
- "dateIsoActualites": "2026-12-25",
+ "dateActualites": "26 décembre 2026",
+ "dateIsoActualites": "2026-12-26",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ÉTUDE DU LANCET ET NOTE DE L'OMS",
-   "titre": "Mères : l'après-naissance",
-   "lieu": "Afrique subsaharienne · Sierra Leone · RDC",
-   "chiffre": "2 décès maternels sur 3 surviennent après la naissance (5 293 décès notifiés en Sierra Leone, 2016-2025 ; Lancet Regional Health – Africa, 17/12/2026)",
-   "texte": "Une analyse de dix ans de surveillance des décès maternels en Sierra Leone, publiée le 17 décembre, montre que deux décès sur trois surviennent après l'accouchement : les soins des premières heures et des premiers jours sont la priorité. L'OMS publie en parallèle une note d'orientation pour des soins continus assurés par les sages-femmes.",
+   "etiquette": "SUJET DU JOUR · RAPPORT MONDIAL DE L'OMS SUR LA SÉCURITÉ SANITAIRE DES ALIMENTS",
+   "titre": "Aliments sûrs : 866 M",
+   "lieu": "Monde · Afrique très touchée · RDC",
+   "chiffre": "866 millions de maladies et 1,5 million de décès par an dus à des aliments contaminés (OMS, estimations 2026 pour l'année 2021)",
+   "texte": "Avec les repas de fête, l'OMS rappelle qu'environ une personne sur neuf tombe malade chaque année après avoir consommé un aliment contaminé ; son premier rapport mondial sur la sécurité sanitaire des aliments, publié le 15 décembre, montre que les pays restent loin des objectifs fixés pour 2030.",
    "details": [
-    "L'étude porte sur les 5 293 décès maternels notifiés au système national de surveillance des décès maternels et périnatals (SDMPR) de la Sierra Leone de 2016 à 2025 : le nombre annuel de décès enregistrés est passé de 703 à 443, les causes obstétricales directes (hémorragie, troubles hypertensifs, infections) restent dominantes et deux décès sur trois surviennent après la naissance ; les auteurs concluent que les soins après l'accouchement sont la priorité la plus claire",
-    "Selon l'OMS et ses partenaires, environ 260 000 femmes sont mortes de causes liées à la grossesse et à l'accouchement en 2023, dont environ 70 % (182 000) en Afrique subsaharienne, où le ratio atteint 454 décès pour 100 000 naissances vivantes contre 197 dans le monde ; les progrès stagnent depuis 2016",
-    "Le 21 décembre, l'OMS a publié une note d'orientation qui propose six actions prioritaires pour réorganiser les soins maternels et néonatals autour de modèles de soins assurés par les sages-femmes : continuité des soins, qualité, travail en réseau avec les médecins et financement équitable",
-    "Après chaque accouchement : ocytocine 10 UI IM pour toutes les femmes, mesure objective des pertes avec un champ de recueil gradué, surveillance du pouls, de la PA, du globe utérin et des saignements toutes les 15 minutes pendant au moins 2 heures ; HPP si perte ≥ 500 ml, ou ≥ 300 ml avec un signe vital anormal : appliquer aussitôt l'ensemble MOTIVE (massage, ocytocique, acide tranexamique 1 g IV, perfusion, examen, escalade)",
-    "Ne pas laisser sortir la femme avant 24 heures après un accouchement en structure et organiser au moins 4 contacts postnatals (dans les 24 h, J2-J3, J7-J14, 6 semaines) : expliquer les signes de danger (saignement abondant, fièvre, pertes malodorantes, céphalées ou troubles visuels, convulsions, essoufflement, mollet douloureux) ; PA ≥ 140/90 : rechercher une pré-éclampsie du post-partum (sulfate de magnésium si signes de gravité) ; fièvre avec lochies malodorantes : traiter une infection puerpérale",
-    "À chaque contact : fer et acide folique pendant 3 mois, contrôle de l'hémoglobine si pâleur, soutien à l'allaitement exclusif, offre de contraception, dépistage de la dépression ; chaque décès maternel doit être notifié et revu (SDMPR) pour corriger les retards évitables"
+    "Selon les nouvelles estimations de l'OMS (42 dangers biologiques et chimiques, 194 pays), les aliments contaminés provoquent environ 866 millions de maladies et 1,5 million de décès par an ; les Régions africaine et de l'Asie du Sud-Est concentrent près des trois quarts des maladies et 60 % des décès",
+    "Les enfants de moins de 5 ans, qui représentent 9 % de la population mondiale, subissent près d'un tiers des maladies d'origine alimentaire, surtout des diarrhées ; les bactéries, virus et parasites causent la grande majorité des maladies, mais les contaminants chimiques, surtout l'arsenic inorganique et le plomb, pèsent lourd dans les décès",
+    "Le premier rapport mondial de l'OMS sur la sécurité sanitaire des aliments (15 décembre), à mi-parcours de la stratégie 2022-2030, montre que les trois indicateurs principaux restent sous leurs cibles : seuls 45 % des pays disposent de la capacité visée de collaboration multisectorielle lors des incidents alimentaires (cible 2030 : 100 %) ; l'OMS demande d'investir dans la surveillance intégrée des maladies d'origine alimentaire, les laboratoires et le contrôle des aliments fondé sur le risque",
+    "Diarrhée aiguë : évaluer la déshydratation et appliquer les plans A, B ou C (SRO ; Ringer lactate IV si déshydratation sévère), zinc pendant 10 à 14 jours chez l'enfant, poursuite de l'allaitement et de l'alimentation ; pas d'antidiarrhéique chez l'enfant ni d'antibiotique pour une diarrhée aqueuse : antibiotique seulement si sang dans les selles (voir la fiche Dysenterie), choléra avec déshydratation sévère ou suspicion de fièvre typhoïde",
+    "Plusieurs malades après un même repas (fête, mariage, deuil, cantine) : penser à une toxi-infection alimentaire collective, interroger sur les aliments consommés, conserver les restes si possible et notifier sans délai la zone de santé ; vomissements précoces avec signes neurologiques, troubles visuels ou détresse respiratoire : penser à une intoxication (méthanol, pesticides, cyanure du manioc mal roui) et référer",
+    "Conseils à donner : les cinq clefs de l'OMS pour des aliments plus sûrs (se laver les mains au savon, séparer le cru du cuit, bien cuire viande, poisson et œufs, ne pas laisser les plats cuits plus de 2 heures à température ambiante, utiliser une eau sûre et laver fruits et légumes) ; bien rouir et sécher le manioc"
    ],
-   "couleur": "#880E4F",
-   "icone": "🤱",
-   "pathologie": 265,
-   "source": "Moses et al., « Cause-specific trends in maternal deaths captured by national maternal death surveillance in Sierra Leone, 2016–2025 », The Lancet Regional Health – Africa, 17/12/2026 ; OMS, note d'orientation « Transitioning to midwifery models of care » du 21/12/2026 ; OMS, UNICEF, UNFPA, Banque mondiale, « Trends in maternal mortality 2000-2023 » (avril 2025)",
-   "pictogramme": "grossesse"
+   "couleur": "#1B5E20",
+   "icone": "🍲",
+   "pathologie": 18,
+   "source": "OMS, « WHO global report on food safety: progress and pathways towards stronger food safety systems and global cooperation » du 15/12/2026 (ReliefWeb ; Food Safety Magazine, 12/2026) ; OMS, communiqué « Unsafe food causes 866 million illnesses and 1.5 million deaths annually » du 04/06/2026 et The Lancet Global Health, estimations 2000-2021 (2026) ; OMS, « Cinq clefs pour des aliments plus sûrs »",
+   "pictogramme": "estomac"
   },
   {
    "etiquette": "DANS LE MONDE · SURVEILLANCE",
@@ -42,12 +42,12 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 13 759 cas",
+   "titre": "Ebola : 13 828 cas",
    "lieu": "RDC · Ituri et Nord-Kivu épicentres",
-   "chiffre": "13 759 cas confirmés et 6 917 décès, létalité 50,3 % (données au 21/12/2026, ECDC, 23/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 700 cas confirmés et persiste surtout dans les zones de conflit de l'Ituri et du Nord-Kivu ; le Kenya a été déclaré indemne le 23 décembre.",
+   "chiffre": "13 828 cas confirmés et 6 955 décès (Africa CDC, données au 22/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, dépasse 13 800 cas confirmés et persiste surtout dans les zones de conflit de l'Ituri et du Nord-Kivu ; les nouveaux cas hebdomadaires diminuent légèrement selon l'OMS.",
    "details": [
-    "Bilan au 21 décembre : 13 759 cas confirmés et 6 917 décès (létalité 50,3 %) ; l'Ituri compte 8 761 cas et 4 193 décès dans 28 zones de santé sur 36 (au 22/12) ; dans la zone de santé de Mandima (Ituri), plus de 300 décès sont survenus dans la communauté ; l'urgence de santé publique de portée internationale est maintenue",
+    "Bilan au 22 décembre : 13 828 cas confirmés et 6 955 décès selon l'Africa CDC (ECDC : 13 759 cas et 6 917 décès, létalité 50,3 %, données au 21/12) ; huit provinces touchées, l'Ituri comptant 8 780 cas ; semaine du 7 au 13 décembre : 437 nouveaux cas confirmés et 250 décès, en baisse de 7,8 % et 17,2 % par rapport à la semaine précédente (OMS Afrique, 24/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
     "Kenya : fin de l'épidémie déclarée le 23 décembre, 42 jours après la sortie du dernier patient (9 cas dont 2 décès, tous liés à un cas importé de RDC) ; la surveillance aux frontières est maintenue au moins trois mois ; le Nigeria avait déclaré la fin de son épidémie importée le 7 décembre",
     "Nord-Kivu : à Mabalako, les cas ont doublé et les décès triplé depuis deux attaques armées en novembre ; cinq patients confirmés et environ 1 000 contacts à haut risque ont fui, ce qui compromet le suivi (OMS, 20/12/2026)",
     "Insécurité : 138 attaques contre les services de santé signalées depuis mai (7 morts, 42 blessés) ; le directeur général de l'OMS, qui a achevé sa visite en Ituri et au Nord-Kivu le 20 décembre, demande des trêves humanitaires d'au moins six mois",
@@ -57,7 +57,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "ECDC, mise à jour du 23/12/2026 (données au 21-22/12/2026) ; OMS, bilan au 18/12/2026 et communiqué du directeur général du 20/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 (France 24, PBS, 23/12/2026) ; CEPI, 08/12/2026 (Xinhua, 08/12/2026) ; Vidal, 12/2026 ; Actualite.cd du 15/12/2026 (Mandima)",
+   "source": "Africa CDC, données au 22/12/2026 (Afreeque, 12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ECDC, mise à jour du 23/12/2026 (données au 21-22/12/2026) ; OMS, communiqué du directeur général du 20/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 (France 24, PBS) ; CEPI, 08/12/2026 (Xinhua)",
    "pictogramme": "virus"
   },
   {
@@ -68,7 +68,7 @@
    "texte": "L'OMS qualifie l'épidémie de choléra en RDC de pire depuis des décennies (65 698 cas suspects et 1 892 décès en 2026 à la semaine 44) ; la tendance baisse depuis le pic de la semaine 38, mais la transmission persiste.",
    "details": [
     "Semaine 47 : 1 697 cas suspects et 12 décès (létalité 0,8 %), +17 cas par rapport à la semaine 46, tendance globale à la baisse depuis le pic de la semaine 38 (ministère de la Santé, 07/12/2026) ; cumul 2026 à la semaine 44 : 65 698 cas suspects et 1 892 décès (OMS) ; Nord-Kivu, Sud-Kivu, Haut-Katanga, Haut-Lomami et Tanganyika en tête",
-    "Sud-Kivu en semaine 46 : 584 cas et 7 décès (Uvira en tête) ; cumul 2026 de la province : 18 942 cas suspects et 325 décès ; la société civile signale 105 cas dont 57 décès à Kasika et Kilimbwe (Lwindi, Mwenga) du 5 au 21 novembre, chiffres non officiels",
+    "Sud-Kivu en semaine 50 : 402 cas suspects et 5 décès, soit 12 cas de plus que la semaine 49 ; cumul 2026 de la province : 20 718 cas suspects et 342 décès dans 31 de ses 34 zones de santé (autorités sanitaires provinciales, 12/2026)",
     "Foyers récents : 62 cas dont 12 décès dans le territoire de Dekese (Kasaï), épidémie confirmée par l'INRB (Actualite.cd, 13/12/2026) ; 6 cas dont 1 décès en trois jours à Kasumbalesa et Sakania (Haut-Katanga), à la frontière zambienne (Radio Okapi, 17/12/2026) ; campagne synchronisée de vaccination orale Kinshasa-Brazzaville du 24 au 28 novembre",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
     "Chloration de l'eau, désinfection des selles et vomissements (solutions chlorées 0,05 % et 0,5 %), notification immédiate de tout cas suspect"
@@ -76,7 +76,7 @@
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "Ministère de la Santé, bilan de la semaine 47 (Afreeque, 07/12/2026) ; OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; OMS, déclaration du 04/11/2026 ; allAfrica du 06/11 et du 11/11/2026 (Kinshasa) ; Division provinciale de la santé du Sud-Kivu, semaine 46 (Congo Quotidien du 28/11/2026) ; Congo Quotidien du 29/11/2026 (Kasika, Kilimbwe) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga)",
+   "source": "Ministère de la Santé, bilan de la semaine 47 (Afreeque, 07/12/2026) ; OMS, rapport de situation de la semaine 44 (Reporter.cd, 17/11/2026) ; Division provinciale de la santé du Sud-Kivu, semaine 50 (Outbreak News Today, 12/2026) ; Congo Quotidien du 02/12/2026 (vaccination Kinshasa-Brazzaville) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga)",
    "pictogramme": "goutte"
   },
   {
