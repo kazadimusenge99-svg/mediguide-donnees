@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-10-30",
-  "cible": "pathologie",
-  "id": 173,
-  "champ": "traitement",
-  "valeur": [
-   "Schéma de 6 mois BPaLM (≥ 14 ans) : bédaquiline + prétomanide + linézolide 600 mg + moxifloxacine (sans moxifloxacine si résistance aux fluoroquinolones)",
-   "Schéma oral de 6 mois BDLLfxC (tous âges, y compris enfant, femme enceinte ou allaitante et PVVIH, avec ou sans résistance aux fluoroquinolones) : bédaquiline + délamanid + linézolide + lévofloxacine + clofazimine (lévofloxacine retirée si résistance aux fluoroquinolones confirmée)",
-   "Schéma oral de 9 mois (seulement si la résistance aux fluoroquinolones est exclue ; enfant et femme enceinte compris) : bédaquiline + linézolide + pyrazinamide, associés à moxifloxacine (BLMZ), à lévofloxacine + clofazimine (BLLfxCZ) ou à délamanid + lévofloxacine (BDLLfxZ), selon le protocole national",
-   "Traitement sous observation directe, soutien nutritionnel et social",
-   "Suivi mensuel : crachats (culture), ECG, NFS, vision et neuropathie (linézolide)",
-   "ARV chez les PVVIH dans les 2 semaines"
-  ],
-  "source": "OMS, Consolidated guidelines on tuberculosis, Module 4: treatment and care (mise à jour 2025 ; 2e édition 2026), recommandations 1.2 (BDLLfxC) et 2.2-2.3 (schémas de 9 mois BLMZ, BLLfxCZ, BDLLfxZ) : https://tbksp.who.int/en/node/2976 ; https://tbksp.who.int/en/node/2977 ; https://www.who.int/publications/i/item/9789240125124",
-  "motif": "Le schéma de 9 mois de la fiche ne correspondait à aucun schéma OMS (absence de pyrazinamide, cyclosérine/éthionamide relevant des schémas longs, pas d'exigence d'exclure la résistance aux fluoroquinolones) ; ajout du schéma de 6 mois BDLLfxC recommandé par l'OMS pour tous les âges, y compris enfant et femme enceinte."
- },
- {
   "date": "2026-12-08",
   "cible": "pathologie",
   "id": 1,
@@ -999,5 +983,23 @@
   ],
   "source": "Partogramme utilisé en RDC (Ministère de la Santé publique), présentation du Dr Bishweka K. B.-P. : https://www.slideshare.net/slideshow/partogramme-utilise-en-rdc-by-dr-bishweka-k-blaise-pdf/283028209",
   "motif": "Alignement sur la fiche de partogramme nationale utilisée en RDC (phase active à 4 cm)."
+ },
+ {
+  "date": "2026-12-27",
+  "cible": "pathologie",
+  "id": 173,
+  "champ": "traitement",
+  "valeur": [
+   "Schéma de 6 mois BPaLM, préféré pour la plupart des patients (OMS 2026) : bédaquiline + prétomanide + linézolide 600 mg + moxifloxacine ; adulte et adolescent de 14 ans et plus, hors grossesse et allaitement ; tuberculose pulmonaire et extrapulmonaire, sauf atteinte du système nerveux central, ostéo-articulaire ou disséminée à plusieurs organes",
+   "Tuberculose pré-ultrarésistante (résistance aux fluoroquinolones), 14 ans et plus, hors grossesse et allaitement (OMS 2026) : forme pulmonaire non sévère : BPaL (bédaquiline + prétomanide + linézolide, sans moxifloxacine) pendant 6 mois ; forme sévère : BPaLC (BPaL + clofazimine) pendant 6 mois. Forme sévère : cavernes à la radiographie avec frottis 1+ ou plus, ou frottis 2+ ou plus (ou résultat moléculaire équivalent) même sans caverne ; chez l'enfant de moins de 10 ans, la forme sévère peut se présenter autrement",
+   "Schéma oral de 6 mois BDLLfxC, alternative quand le BPaLM n'est pas utilisable (tous âges, y compris enfant, femme enceinte ou allaitante et PVVIH) : bédaquiline + délamanid + linézolide + lévofloxacine + clofazimine. Si résistance aux fluoroquinolones confirmée : BDLC (lévofloxacine retirée) pendant 6 mois seulement pour une forme pulmonaire non sévère ; pas de BDLC dans les formes sévères (schéma plus long selon le protocole national) (OMS 2026)",
+   "Schéma oral de 9 mois (seulement si la résistance aux fluoroquinolones est exclue ; enfant et femme enceinte compris) : bédaquiline + linézolide + pyrazinamide, associés à moxifloxacine (BLMZ), à lévofloxacine + clofazimine (BLLfxCZ) ou à délamanid + lévofloxacine (BDLLfxZ), selon le protocole national",
+   "Traitement sous observation directe, soutien nutritionnel et social",
+   "Suivi mensuel : crachats (culture), ECG, NFS, vision et neuropathie (linézolide)",
+   "ARV chez les PVVIH dans les 2 semaines",
+   "Soins palliatifs intégrés au traitement, par un personnel formé : évaluer et soulager la douleur, la dyspnée, la toux, la détresse psychologique et sociale, en plus du traitement antituberculeux efficace (OMS 2026)"
+  ],
+  "source": "OMS, WHO consolidated guidelines on tuberculosis. Module 4: treatment and care, 2nd edition (25 septembre 2026), recommandations B1.1, B1.1a, B1.1b, B1.2, B1.2a, B1.2b et C4.1 : https://www.who.int/publications/i/item/9789240125124",
+  "motif": "Nouveaux schémas OMS 2026 de la tuberculose pré-ultrarésistante selon la gravité (BPaL si non sévère, BPaLC si sévère ; BDLC seulement si non sévère et déconseillé dans les formes sévères), précision des critères d'éligibilité du BPaLM (pas pendant la grossesse ni l'allaitement, exclusions extrapulmonaires) et première recommandation OMS sur les soins palliatifs dans la TB-MR/RR. Remplace l'entrée du 2026-10-30 pour ce champ."
  }
 ]

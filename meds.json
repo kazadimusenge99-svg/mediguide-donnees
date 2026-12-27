@@ -1,6 +1,6 @@
 {
- "version": 111,
- "dateMiseAJour": "2026-12-08",
+ "version": 112,
+ "dateMiseAJour": "2026-12-27",
  "sources": [
   "Liste modèle OMS des médicaments essentiels (2025)",
   "OMS – Lignes directrices pour le paludisme",
@@ -65267,12 +65267,14 @@
     "Enquête autour du cas : dépister tous les contacts du foyer"
    ],
    "traitement": [
-    "Schéma de 6 mois BPaLM (≥ 14 ans) : bédaquiline + prétomanide + linézolide 600 mg + moxifloxacine (sans moxifloxacine si résistance aux fluoroquinolones)",
-    "Schéma oral de 6 mois BDLLfxC (tous âges, y compris enfant, femme enceinte ou allaitante et PVVIH, avec ou sans résistance aux fluoroquinolones) : bédaquiline + délamanid + linézolide + lévofloxacine + clofazimine (lévofloxacine retirée si résistance aux fluoroquinolones confirmée)",
+    "Schéma de 6 mois BPaLM, préféré pour la plupart des patients (OMS 2026) : bédaquiline + prétomanide + linézolide 600 mg + moxifloxacine ; adulte et adolescent de 14 ans et plus, hors grossesse et allaitement ; tuberculose pulmonaire et extrapulmonaire, sauf atteinte du système nerveux central, ostéo-articulaire ou disséminée à plusieurs organes",
+    "Tuberculose pré-ultrarésistante (résistance aux fluoroquinolones), 14 ans et plus, hors grossesse et allaitement (OMS 2026) : forme pulmonaire non sévère : BPaL (bédaquiline + prétomanide + linézolide, sans moxifloxacine) pendant 6 mois ; forme sévère : BPaLC (BPaL + clofazimine) pendant 6 mois. Forme sévère : cavernes à la radiographie avec frottis 1+ ou plus, ou frottis 2+ ou plus (ou résultat moléculaire équivalent) même sans caverne ; chez l'enfant de moins de 10 ans, la forme sévère peut se présenter autrement",
+    "Schéma oral de 6 mois BDLLfxC, alternative quand le BPaLM n'est pas utilisable (tous âges, y compris enfant, femme enceinte ou allaitante et PVVIH) : bédaquiline + délamanid + linézolide + lévofloxacine + clofazimine. Si résistance aux fluoroquinolones confirmée : BDLC (lévofloxacine retirée) pendant 6 mois seulement pour une forme pulmonaire non sévère ; pas de BDLC dans les formes sévères (schéma plus long selon le protocole national) (OMS 2026)",
     "Schéma oral de 9 mois (seulement si la résistance aux fluoroquinolones est exclue ; enfant et femme enceinte compris) : bédaquiline + linézolide + pyrazinamide, associés à moxifloxacine (BLMZ), à lévofloxacine + clofazimine (BLLfxCZ) ou à délamanid + lévofloxacine (BDLLfxZ), selon le protocole national",
     "Traitement sous observation directe, soutien nutritionnel et social",
     "Suivi mensuel : crachats (culture), ECG, NFS, vision et neuropathie (linézolide)",
-    "ARV chez les PVVIH dans les 2 semaines"
+    "ARV chez les PVVIH dans les 2 semaines",
+    "Soins palliatifs intégrés au traitement, par un personnel formé : évaluer et soulager la douleur, la dyspnée, la toux, la détresse psychologique et sociale, en plus du traitement antituberculeux efficace (OMS 2026)"
    ],
    "gravite": [
     "Hémoptysie abondante, insuffisance respiratoire",
