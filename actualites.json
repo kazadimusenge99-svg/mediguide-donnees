@@ -1,26 +1,45 @@
 {
- "dateActualites": "27 décembre 2026",
- "dateIsoActualites": "2026-12-27",
+ "dateActualites": "28 décembre 2026",
+ "dateIsoActualites": "2026-12-28",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · JOURNÉE INTERNATIONALE DE LA PRÉPARATION AUX ÉPIDÉMIES",
-   "titre": "Épidémies : être prêts",
-   "lieu": "Monde · RDC en première ligne",
-   "chiffre": "Ebola : 13 946 cas confirmés et 7 021 décès en RDC (ministère de la Santé, données au 24/12/2026) ; choléra : 72 093 cas suspects en 2026 (ONU, au 13/12/2026)",
-   "texte": "Proclamée par l'Assemblée générale des Nations unies, la journée du 27 décembre rappelle que la prochaine épidémie se prépare avant qu'elle n'éclate ; en 2026, la RDC affronte à la fois l'épidémie d'Ebola la plus meurtrière de son histoire, une flambée de choléra et la rougeole.",
+   "etiquette": "SUJET DU JOUR · CLASSEMENT DU CIRC (OMS)",
+   "titre": "Cannabis fumé et cancer",
+   "lieu": "Monde · Lyon (CIRC)",
+   "chiffre": "Groupe 2A, « probablement cancérogène » (CIRC, The Lancet Oncology, 04/12/2026) ; 256 millions de consommateurs dans le monde en 2024 (ONUDC, 26/06/2026)",
+   "texte": "Pour la première fois, le Centre international de recherche sur le cancer (CIRC), agence de l'OMS, a évalué la fumée de cannabis : il la classe « probablement cancérogène pour l'homme » (groupe 2A), en s'appuyant surtout sur les tumeurs germinales du testicule ; le cannabis mélangé au tabac relève du groupe 1.",
    "details": [
-    "La Journée internationale de la préparation aux épidémies a été instituée par la résolution 75/27 de l'Assemblée générale des Nations unies (décembre 2020), après la pandémie de COVID-19 ; elle appelle à investir dans la surveillance, les laboratoires, la formation des soignants et la confiance des communautés",
-    "En RDC, l'épidémie due au virus Bundibugyo a franchi le cap des 7 000 décès (13 946 cas confirmés, létalité 50,3 %, données au 24 décembre selon le ministère de la Santé) ; du 1er janvier au 13 décembre, 72 093 cas suspects de choléra et 1 779 décès ont été notifiés dans 225 zones de santé de 20 provinces (ONU, 24/12/2026)",
-    "Sur le plan mondial, les amendements au Règlement sanitaire international sont entrés en vigueur le 19 septembre 2025 (création d'un niveau d'« urgence pandémique ») et l'Accord de l'OMS sur les pandémies a été adopté le 20 mai 2025 ; son annexe sur l'accès aux agents pathogènes et le partage des avantages est toujours en négociation, condition de l'ouverture à la signature",
-    "Dans chaque structure de santé : triage à l'entrée avec isolement immédiat de tout patient fébrile avec signes hémorragiques, diarrhée aqueuse abondante, éruption ou toux sévère ; définitions de cas du ministère affichées ; précautions standard pour tous les patients et hygiène des mains aux 5 moments",
-    "Notifier tout cas suspect de maladie à potentiel épidémique sans délai au bureau central de la zone de santé (surveillance intégrée des maladies et riposte), relever les signaux inhabituels (décès groupés, cas chez les soignants) et lister les contacts ; la cible internationale 7-1-7 vise à détecter une flambée en 7 jours, la notifier en 1 jour et lancer la riposte en 7 jours",
-    "Préparer le stock de base : équipements de protection, savon et solution hydroalcoolique, chlore (solutions à 0,05 % et 0,5 %), SRO et Ringer lactate, TDR paludisme, matériel de prélèvement et boîtes de sécurité ; vérifier la vaccination des enfants (rougeole) et des soignants, et entretenir le dialogue avec les leaders communautaires"
+    "Un groupe de travail de 20 experts de 10 pays, réuni à Lyon du 3 au 10 novembre 2026, a classé le fait de fumer du cannabis (joint, pipe, pipe à eau) dans le groupe 2A ; le résumé a été publié le 4 décembre 2026 dans The Lancet Oncology et la monographie complète (volume 143) paraîtra ultérieurement",
+    "Ce classement repose sur des indications limitées chez l'homme pour les tumeurs germinales du testicule et sur des données mécanistiques solides ; les données ont été jugées insuffisantes pour les autres cancers, y compris le cancer du poumon, et chez l'animal ; le cannabis fumé avec du tabac doit être considéré comme cancérogène certain (groupe 1), comme tout tabac fumé ; les huiles, extraits, produits comestibles et cannabinoïdes de synthèse n'ont pas été évalués",
+    "Le classement du CIRC exprime la solidité des preuves, non l'ampleur du risque ; le cannabis reste la drogue la plus consommée au monde, avec 256 millions d'usagers en 2024, soit 40 % de plus en dix ans (Rapport mondial sur les drogues de l'ONUDC, 26/06/2026), et le bangi est la drogue illicite la plus consommée en RDC",
+    "En consultation, surtout chez l'adolescent et l'adulte jeune : interroger sans jugement et en toute confidentialité sur la consommation (outil ASSIST de l'OMS ou CAST), rechercher l'association avec le tabac, l'alcool ou le tramadol, une dépression ou des symptômes psychotiques ; proposer une intervention brève motivationnelle et conseiller au minimum de ne jamais mélanger le cannabis au tabac",
+    "Chez tout homme de 15 à 40 ans, a fortiori consommateur : enseigner l'autopalpation des testicules ; devant un nodule dur et indolore ou une augmentation de volume d'un testicule, demander une échographie scrotale et les marqueurs (βhCG, alpha-fœtoprotéine, LDH) et orienter vers la chirurgie (orchidectomie par voie inguinale, jamais par le scrotum) : ces cancers guérissent dans la grande majorité des cas, même au stade métastatique",
+    "Devant une toux chronique chez un fumeur de cannabis, ne pas l'attribuer d'emblée à la fumée : rechercher une tuberculose (GeneXpert) ; tout épisode psychotique, idée suicidaire ou intoxication d'un jeune enfant (gâteaux au cannabis) relève d'une prise en charge urgente"
    ],
-   "couleur": "#1A237E",
-   "icone": "🛡️",
-   "pathologie": 221,
-   "source": "Nations unies, résolution A/RES/75/27 (Journée internationale de la préparation aux épidémies, 27 décembre) ; ministère de la Santé de la RDC, bilan Ebola au 24/12/2026 (Radio Okapi du 26-27/12/2026 ; Xinhua du 26/12/2026) ; Nations unies, communiqué sur le choléra en RDC du 24/12/2026 (Afreeque, 12/2026) ; OMS, entrée en vigueur des amendements au RSI le 19/09/2025 ; OMS, Accord sur les pandémies adopté le 20/05/2025 et prolongation des négociations sur l'annexe PABS (communiqués des 28/03 et 01/05/2026)",
-   "pictogramme": "bouclier"
+   "couleur": "#4A148C",
+   "icone": "🚭",
+   "pathologie": 278,
+   "source": "CIRC (OMS), communiqué de presse n° 390 et résumé de l'évaluation du volume 143 des Monographies (Samet et al., The Lancet Oncology) du 04/12/2026 ; ONUDC, Rapport mondial sur les drogues 2026 du 26/06/2026",
+   "pictogramme": "ruban"
+  },
+  {
+   "etiquette": "DANS LE MONDE · MALADIES TROPICALES NÉGLIGÉES",
+   "titre": "Trachome : la Namibie",
+   "lieu": "Namibie · Afrique australe",
+   "chiffre": "12e pays de la Région africaine et 35e dans le monde à éliminer le trachome comme problème de santé publique (OMS, 02/12/2026)",
+   "texte": "L'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, première maladie tropicale négligée éliminée par ce pays ; le trachome, première cause infectieuse de cécité, reste présent dans plusieurs zones de santé de la RDC.",
+   "details": [
+    "La Namibie a intégré la surveillance et la prise en charge du trachome dans ses services de soins oculaires et dans la surveillance intégrée des maladies et riposte ; les enquêtes dans les régions de Kunene et du Zambèze ont montré des niveaux inférieurs aux seuils d'élimination de l'OMS",
+    "Le pays devient le 24e de la Région africaine et le 67e au monde à avoir éliminé au moins une maladie tropicale négligée ; en janvier 2026, l'OMS annonçait que la population nécessitant des interventions contre le trachome était passée pour la première fois sous les 100 millions",
+    "Rechercher le trachome chez l'enfant qui a les yeux rouges et sales et chez l'adulte, surtout la femme, qui se plaint de cils qui frottent l'œil : retourner la paupière supérieure (follicules, cicatrices, trichiasis)",
+    "Trachome actif : azithromycine en dose unique (20 mg/kg, maximum 1 g) ou tétracycline pommade ophtalmique 1 % deux fois par jour pendant 6 semaines, en traitant toute la famille ; trichiasis : orienter vers la chirurgie de rotation de la paupière, gratuite dans les programmes",
+    "Prévention selon la stratégie CHANCE : chirurgie, antibiotiques, nettoyage quotidien du visage des enfants à l'eau et au savon, changement de l'environnement (eau, latrines, lutte contre les mouches)"
+   ],
+   "couleur": "#00695C",
+   "icone": "👁️",
+   "pathologie": 54,
+   "source": "OMS Afrique, communiqué « Namibia eliminates trachoma as a public health problem » du 02/12/2026 ; OMS, communiqué du 06/01/2026 sur la population nécessitant des interventions contre le trachome",
+   "pictogramme": "oeil"
   },
   {
    "etiquette": "DANS LE MONDE · SURVEILLANCE",
@@ -42,22 +61,22 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 7 021 décès",
+   "titre": "Ebola : 14 001 cas",
    "lieu": "RDC · Ituri et Nord-Kivu épicentres",
-   "chiffre": "13 946 cas confirmés et 7 021 décès, létalité 50,3 % (ministère de la Santé, données au 24/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus meurtrière de l'histoire de la RDC, a franchi le cap des 7 000 décès ; elle persiste surtout dans les zones de conflit de l'Ituri et du Nord-Kivu, tandis que les nouveaux cas hebdomadaires diminuent légèrement selon l'OMS.",
+   "chiffre": "14 001 cas confirmés et 7 066 décès, létalité 50,5 % (ministère de la Santé, bilan publié le 27/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés ; elle persiste surtout dans les zones de conflit de l'Ituri et du Nord-Kivu, où l'insécurité et les violences contre les structures de santé freinent la riposte.",
    "details": [
-    "Bilan au 24 décembre : 13 946 cas confirmés et 7 021 décès selon le ministère de la Santé (Africa CDC : 13 977 cas, 7 025 décès et 3 964 guérisons) ; huit provinces touchées, l'Ituri et le Nord-Kivu concentrant la majorité des cas, quatre provinces sans nouveau cas depuis au moins 42 jours ; semaine du 7 au 13 décembre : 437 nouveaux cas confirmés et 250 décès, en baisse de 7,8 % et 17,2 % par rapport à la semaine précédente (OMS Afrique, 24/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
+    "Bilan publié le 27 décembre par le ministère de la Santé : 14 001 cas confirmés et 7 066 décès dans huit provinces (létalité 50,5 %) ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés, suivi du Nord-Kivu avec près de 4 400 cas ; semaine du 7 au 13 décembre : 437 nouveaux cas confirmés et 250 décès, en baisse de 7,8 % et 17,2 % par rapport à la semaine précédente (OMS Afrique, 24/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
     "Tshopo : le 26 décembre, les autorités provinciales ont annoncé des cas confirmés sur l'île de Kisanga, aux portes de Kisangani ; la province compte plus de 120 cas confirmés depuis juin",
     "Kenya : fin de l'épidémie déclarée le 23 décembre, 42 jours après la sortie du dernier patient (9 cas dont 2 décès, tous liés à un cas importé de RDC) ; la surveillance aux frontières est maintenue au moins trois mois ; le Nigeria avait déclaré la fin de son épidémie importée le 7 décembre",
-    "Nord-Kivu : à Mabalako, les cas ont doublé et les décès triplé depuis deux attaques armées en novembre ; cinq patients confirmés et environ 1 000 contacts à haut risque ont fui, ce qui compromet le suivi (OMS, 20/12/2026)",
+    "Nord-Kivu : le Nord-Kivu a concentré près de 60 % des nouveaux cas du pays au cours des trois semaines précédant le 15 décembre ; à Beni, une structure de santé a été vandalisée après le décès d'un proche (ACP, 12/2026) et, à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026)",
     "Vaccins : aucun vaccin n'est encore homologué contre le virus Bundibugyo ; deux vaccins spécifiques sont en essai d'efficacité en RDC (essai TUMAINI) : ChAdOx1 BDBV (Oxford, Serum Institute of India) depuis le 30 novembre à Bunia, et le vaccin à ARN messager mRNA-1469 depuis le 8 décembre, l'essai évaluant aussi Ervebo ; premiers résultats attendus début 2027 ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Ministère de la Santé de la RDC, bilan au 24/12/2026 (Radio Okapi du 26-27/12/2026 ; Xinhua du 26/12/2026) ; Africa CDC, données au 24/12/2026 (CNews du 26/12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 ; OMS, communiqués des 20/12/2026 (Nord-Kivu) ; CEPI, 08/12/2026 (Xinhua) ; Bénin Web TV du 26/12/2026 (Tshopo)",
+   "source": "Ministère de la Santé de la RDC, bilan publié le 27/12/2026 (Reuters/US News, Actualite.cd et Xinhua du 27/12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 ; OMS, communiqué du 20/12/2026 (Nord-Kivu) ; ACP, 12/2026 (Beni) ; CEPI, 08/12/2026 (Xinhua) ; Bénin Web TV du 26/12/2026 (Tshopo)",
    "pictogramme": "virus"
   },
   {
@@ -114,24 +133,6 @@
    "pathologie": 152,
    "source": "NCDC, rapport de situation de la semaine 50 (Outbreak News Today, 23/12/2026) et de la semaine 48 (Channels TV et Vanguard, 23/12/2026)",
    "pictogramme": "alerte"
-  },
-  {
-   "etiquette": "NOUVELLE ANALYSE IPC",
-   "titre": "Faim record en RDC",
-   "lieu": "RDC · Nord-Kivu, Sud-Kivu, Ituri en tête",
-   "chiffre": "28,8 millions de personnes en insécurité alimentaire aiguë (IPC, 12/11/2026)",
-   "texte": "La 25e analyse IPC, présentée le 12 novembre à Kinshasa, estime que 28,8 millions de personnes (23 % de la population) sont en insécurité alimentaire aiguë de septembre à décembre 2026 ; conflits et Ebola aggravent la crise.",
-   "details": [
-    "Environ 3 millions de personnes en phase d'urgence ; Nord-Kivu, Sud-Kivu et Ituri regroupent environ 10,4 millions de personnes en phase 3 ou plus",
-    "Projection : 30,3 millions de personnes en insécurité alimentaire aiguë de janvier à juin 2027",
-    "Dépister chaque enfant de 6 à 59 mois (PB, œdèmes, poids/taille) : PB < 115 mm ou œdèmes bilatéraux = malnutrition aiguë sévère ; complications ou test de l'appétit négatif = hospitalisation",
-    "MAS sans complication : ATPE, amoxicilline, suivi hebdomadaire ; vérifier la vaccination (rougeole) et traiter le paludisme : les enfants malnutris sont plus exposés au choléra, à la rougeole et au paludisme grave"
-   ],
-   "couleur": "#E65100",
-   "icone": "🥣",
-   "pathologie": 30,
-   "source": "IPC, 25e cycle d'analyse présenté le 12/11/2026 (Radio Okapi du 13/11/2026 ; Actualite.cd du 14/11/2026)",
-   "pictogramme": "pomme"
   }
  ]
 }
