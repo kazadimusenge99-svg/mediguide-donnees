@@ -1,45 +1,44 @@
 {
- "dateActualites": "28 décembre 2026",
- "dateIsoActualites": "2026-12-28",
+ "dateActualites": "29 décembre 2026",
+ "dateIsoActualites": "2026-12-29",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · CLASSEMENT DU CIRC (OMS)",
-   "titre": "Cannabis fumé et cancer",
-   "lieu": "Monde · Lyon (CIRC)",
-   "chiffre": "Groupe 2A, « probablement cancérogène » (CIRC, The Lancet Oncology, 04/12/2026) ; 256 millions de consommateurs dans le monde en 2024 (ONUDC, 26/06/2026)",
-   "texte": "Pour la première fois, le Centre international de recherche sur le cancer (CIRC), agence de l'OMS, a évalué la fumée de cannabis : il la classe « probablement cancérogène pour l'homme » (groupe 2A), en s'appuyant surtout sur les tumeurs germinales du testicule ; le cannabis mélangé au tabac relève du groupe 1.",
+   "etiquette": "SUJET DU JOUR · ROUTES DES FÊTES",
+   "titre": "Routes des fêtes",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "1,16 million de décès sur les routes en 2025 ; décès en hausse de 17 % dans la Région africaine de l'OMS entre 2011 et 2025 (OMS, 20/07/2026)",
+   "texte": "Entre Noël et le Nouvel An, les accidents de la circulation se multiplient : vitesse, alcool au volant, motos sans casque et véhicules surchargés. Selon les dernières estimations de l'OMS, la mortalité routière recule dans le monde, mais l'Afrique est la seule région où le nombre de décès a nettement augmenté.",
    "details": [
-    "Un groupe de travail de 20 experts de 10 pays, réuni à Lyon du 3 au 10 novembre 2026, a classé le fait de fumer du cannabis (joint, pipe, pipe à eau) dans le groupe 2A ; le résumé a été publié le 4 décembre 2026 dans The Lancet Oncology et la monographie complète (volume 143) paraîtra ultérieurement",
-    "Ce classement repose sur des indications limitées chez l'homme pour les tumeurs germinales du testicule et sur des données mécanistiques solides ; les données ont été jugées insuffisantes pour les autres cancers, y compris le cancer du poumon, et chez l'animal ; le cannabis fumé avec du tabac doit être considéré comme cancérogène certain (groupe 1), comme tout tabac fumé ; les huiles, extraits, produits comestibles et cannabinoïdes de synthèse n'ont pas été évalués",
-    "Le classement du CIRC exprime la solidité des preuves, non l'ampleur du risque ; le cannabis reste la drogue la plus consommée au monde, avec 256 millions d'usagers en 2024, soit 40 % de plus en dix ans (Rapport mondial sur les drogues de l'ONUDC, 26/06/2026), et le bangi est la drogue illicite la plus consommée en RDC",
-    "En consultation, surtout chez l'adolescent et l'adulte jeune : interroger sans jugement et en toute confidentialité sur la consommation (outil ASSIST de l'OMS ou CAST), rechercher l'association avec le tabac, l'alcool ou le tramadol, une dépression ou des symptômes psychotiques ; proposer une intervention brève motivationnelle et conseiller au minimum de ne jamais mélanger le cannabis au tabac",
-    "Chez tout homme de 15 à 40 ans, a fortiori consommateur : enseigner l'autopalpation des testicules ; devant un nodule dur et indolore ou une augmentation de volume d'un testicule, demander une échographie scrotale et les marqueurs (βhCG, alpha-fœtoprotéine, LDH) et orienter vers la chirurgie (orchidectomie par voie inguinale, jamais par le scrotum) : ces cancers guérissent dans la grande majorité des cas, même au stade métastatique",
-    "Devant une toux chronique chez un fumeur de cannabis, ne pas l'attribuer d'emblée à la fumée : rechercher une tuberculose (GeneXpert) ; tout épisode psychotique, idée suicidaire ou intoxication d'un jeune enfant (gâteaux au cannabis) relève d'une prise en charge urgente"
+    "Les estimations mondiales publiées par l'OMS le 20 juillet 2026 font état d'environ 1,16 million de décès dus aux accidents de la route en 2025 ; le taux de mortalité routière a baissé de 21 % entre 2011 et 2025 malgré plus d'un milliard de véhicules supplémentaires, mais les décès ont augmenté de 17 % dans la Région africaine sur la même période ; plus de 90 % des décès surviennent dans les pays à revenu faible ou intermédiaire",
+    "Les accidents de la route sont la première cause de décès des enfants et des jeunes de 5 à 29 ans ; les usagers vulnérables (piétons, cyclistes, motocyclistes) représentent plus de la moitié des décès, et les motocyclistes près d'un décès sur trois dans le monde ; en RDC, les autorités appellent à la prudence pendant les fêtes après plusieurs accidents mortels, dont celui de la RN1 à Mont-Ngafula (Kinshasa) le 22 décembre",
+    "Le risque d'accident augmente dès une faible alcoolémie et nettement à partir de 0,4 g/l ; la vitesse accroît à la fois la probabilité et la gravité de l'accident ; le casque bien attaché, la ceinture de sécurité et les dispositifs de retenue pour enfants réduisent fortement les décès et les traumatismes crâniens : les rappeler à chaque consultation, surtout aux taxis-motos",
+    "Aux urgences, devant un blessé de la route : bilan primaire ABCDE (arrêt des hémorragies externes par compression ou garrot, voies aériennes avec maintien du rachis cervical, oxygène, deux voies veineuses, Glasgow, pupilles et glycémie, prévention de l'hypothermie) et réévaluation permanente",
+    "Choc hémorragique : petits bolus de Ringer lactate (au maximum 1 litre avant le sang), transfusion précoce et acide tranexamique 1 g IV en 10 min dans les 3 heures, puis 1 g en 8 heures ; ceinture pelvienne si fracture du bassin suspectée ; chirurgie d'hémostase si le choc persiste",
+    "Préparer l'afflux de blessés des fêtes : triage, stock de sang, de solutés et d'antalgiques, équipes de garde renforcées ; rechercher systématiquement une alcoolisation ou un traumatisme crânien chez le blessé agité ou somnolent, et ne jamais attribuer un trouble de conscience à l'alcool seul"
    ],
-   "couleur": "#4A148C",
-   "icone": "🚭",
-   "pathologie": 278,
-   "source": "CIRC (OMS), communiqué de presse n° 390 et résumé de l'évaluation du volume 143 des Monographies (Samet et al., The Lancet Oncology) du 04/12/2026 ; ONUDC, Rapport mondial sur les drogues 2026 du 26/06/2026",
-   "pictogramme": "ruban"
+   "couleur": "#BF360C",
+   "icone": "🏍️",
+   "pathologie": 96,
+   "source": "OMS, communiqué « Road deaths fall by 21% globally but stronger action is needed to save lives » et aide-mémoire « Traumatismes dus aux accidents de la circulation » du 20/07/2026 ; Vanguard, 07/2026 (Région africaine) ; ACP, 22/12/2026 (Kinshasa)",
+   "pictogramme": "patient"
   },
   {
-   "etiquette": "DANS LE MONDE · MALADIES TROPICALES NÉGLIGÉES",
-   "titre": "Trachome : la Namibie",
-   "lieu": "Namibie · Afrique australe",
-   "chiffre": "12e pays de la Région africaine et 35e dans le monde à éliminer le trachome comme problème de santé publique (OMS, 02/12/2026)",
-   "texte": "L'OMS a validé l'élimination du trachome comme problème de santé publique en Namibie, première maladie tropicale négligée éliminée par ce pays ; le trachome, première cause infectieuse de cécité, reste présent dans plusieurs zones de santé de la RDC.",
+   "etiquette": "DANS LE MONDE · VACCINS",
+   "titre": "COVID-19 : vaccin LP.8.1",
+   "lieu": "Monde · avis de l'OMS",
+   "chiffre": "Antigène monovalent LP.8.1 maintenu pour les vaccins contre la COVID-19 (OMS, TAG-CO-VAC, déclaration du 22/12/2026)",
+   "texte": "Réuni le 7 décembre, le groupe consultatif technique de l'OMS sur la composition des vaccins contre la COVID-19 recommande de conserver l'antigène LP.8.1, alors que la circulation du virus augmente dans plusieurs pays avec le variant PJ.2.1.",
    "details": [
-    "La Namibie a intégré la surveillance et la prise en charge du trachome dans ses services de soins oculaires et dans la surveillance intégrée des maladies et riposte ; les enquêtes dans les régions de Kunene et du Zambèze ont montré des niveaux inférieurs aux seuils d'élimination de l'OMS",
-    "Le pays devient le 24e de la Région africaine et le 67e au monde à avoir éliminé au moins une maladie tropicale négligée ; en janvier 2026, l'OMS annonçait que la population nécessitant des interventions contre le trachome était passée pour la première fois sous les 100 millions",
-    "Rechercher le trachome chez l'enfant qui a les yeux rouges et sales et chez l'adulte, surtout la femme, qui se plaint de cils qui frottent l'œil : retourner la paupière supérieure (follicules, cicatrices, trichiasis)",
-    "Trachome actif : azithromycine en dose unique (20 mg/kg, maximum 1 g) ou tétracycline pommade ophtalmique 1 % deux fois par jour pendant 6 semaines, en traitant toute la famille ; trichiasis : orienter vers la chirurgie de rotation de la paupière, gratuite dans les programmes",
-    "Prévention selon la stratégie CHANCE : chirurgie, antibiotiques, nettoyage quotidien du visage des enfants à l'eau et au savon, changement de l'environnement (eau, latrines, lutte contre les mouches)"
+    "Le groupe a examiné l'évolution génétique et antigénique du SARS-CoV-2 et l'efficacité des vaccins : l'antigène monovalent LP.8.1 reste la composition recommandée, d'autres antigènes pouvant aussi offrir une protection large",
+    "L'OMS n'indique pas que le variant PJ.2.1 provoque des formes plus graves que les autres variants en circulation, malgré la hausse de la positivité des tests, des détections dans les eaux usées et des hospitalisations dans certains pays",
+    "Les pays doivent envisager la vaccination régulière des groupes les plus à risque de forme grave (personnes âgées, maladies chroniques, immunodépression dont VIH avancé, femmes enceintes, soignants) sans attendre l'accès aux vaccins à la composition mise à jour",
+    "Devant une infection respiratoire aiguë sévère : oxygène si SpO₂ < 90 %, rechercher une pneumonie bactérienne et une tuberculose, masque pour le patient et les soignants, hygiène des mains"
    ],
-   "couleur": "#00695C",
-   "icone": "👁️",
-   "pathologie": 54,
-   "source": "OMS Afrique, communiqué « Namibia eliminates trachoma as a public health problem » du 02/12/2026 ; OMS, communiqué du 06/01/2026 sur la population nécessitant des interventions contre le trachome",
-   "pictogramme": "oeil"
+   "couleur": "#1A237E",
+   "icone": "💉",
+   "pathologie": 91,
+   "source": "OMS, déclaration sur la composition antigénique des vaccins contre la COVID-19 du 22/12/2026 (Mirage News, 22/12/2026 ; Business Today, 24/12/2026)",
+   "pictogramme": "seringue"
   },
   {
    "etiquette": "DANS LE MONDE · SURVEILLANCE",
@@ -61,13 +60,13 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 14 001 cas",
+   "titre": "Ebola : 14 032 cas",
    "lieu": "RDC · Ituri et Nord-Kivu épicentres",
-   "chiffre": "14 001 cas confirmés et 7 066 décès, létalité 50,5 % (ministère de la Santé, bilan publié le 27/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés ; elle persiste surtout dans les zones de conflit de l'Ituri et du Nord-Kivu, où l'insécurité et les violences contre les structures de santé freinent la riposte.",
+   "chiffre": "14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons (Africa CDC, rapport de situation du 28/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés ; selon l'OMS, la transmission s'est arrêtée dans quatre provinces sans troubles mais se poursuit dans quatre provinces en proie à l'insécurité, dont l'Ituri et le Nord-Kivu.",
    "details": [
-    "Bilan publié le 27 décembre par le ministère de la Santé : 14 001 cas confirmés et 7 066 décès dans huit provinces (létalité 50,5 %) ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés, suivi du Nord-Kivu avec près de 4 400 cas ; semaine du 7 au 13 décembre : 437 nouveaux cas confirmés et 250 décès, en baisse de 7,8 % et 17,2 % par rapport à la semaine précédente (OMS Afrique, 24/12/2026) ; l'urgence de santé publique de portée internationale est maintenue",
-    "Tshopo : le 26 décembre, les autorités provinciales ont annoncé des cas confirmés sur l'île de Kisanga, aux portes de Kisangani ; la province compte plus de 120 cas confirmés depuis juin",
+    "Rapport de situation n° 225 d'Africa CDC (28 décembre) : 14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons, l'immense majorité en RDC ; plus de 60 % des décès surviennent hors des centres de traitement ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés, suivi du Nord-Kivu avec près de 4 400 cas ; l'urgence de santé publique de portée internationale est maintenue",
+    "Tshopo : le 26 décembre, le ministre provincial de la Santé a confirmé des cas sur l'île de Kisanga, aux portes de Kisangani, après plus de 30 décès communautaires depuis fin novembre ; 11 cas suspects non isolés signalés à Kabondo (au 18 décembre) ; la province compte plus de 120 cas confirmés depuis fin juin",
     "Kenya : fin de l'épidémie déclarée le 23 décembre, 42 jours après la sortie du dernier patient (9 cas dont 2 décès, tous liés à un cas importé de RDC) ; la surveillance aux frontières est maintenue au moins trois mois ; le Nigeria avait déclaré la fin de son épidémie importée le 7 décembre",
     "Nord-Kivu : le Nord-Kivu a concentré près de 60 % des nouveaux cas du pays au cours des trois semaines précédant le 15 décembre ; à Beni, une structure de santé a été vandalisée après le décès d'un proche (ACP, 12/2026) et, à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026)",
     "Vaccins : aucun vaccin n'est encore homologué contre le virus Bundibugyo ; deux vaccins spécifiques sont en essai d'efficacité en RDC (essai TUMAINI) : ChAdOx1 BDBV (Oxford, Serum Institute of India) depuis le 30 novembre à Bunia, et le vaccin à ARN messager mRNA-1469 depuis le 8 décembre, l'essai évaluant aussi Ervebo ; premiers résultats attendus début 2027 ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours",
@@ -76,7 +75,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Ministère de la Santé de la RDC, bilan publié le 27/12/2026 (Reuters/US News, Actualite.cd et Xinhua du 27/12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 ; OMS, communiqué du 20/12/2026 (Nord-Kivu) ; ACP, 12/2026 (Beni) ; CEPI, 08/12/2026 (Xinhua) ; Bénin Web TV du 26/12/2026 (Tshopo)",
+   "source": "Africa CDC, rapport de situation n° 225 du 28/12/2026 (Premium Times, 28/12/2026) ; ministère de la Santé de la RDC, bilan publié le 27/12/2026 (Xinhua, 27/12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 ; OMS, communiqué du 20/12/2026 (Nord-Kivu) ; Actualite.cd du 26/12/2026 et ACP du 21/12/2026 (Tshopo) ; CEPI, 08/12/2026",
    "pictogramme": "virus"
   },
   {
@@ -87,6 +86,7 @@
    "texte": "Les Nations unies appellent à une réponse urgente face à la persistance du choléra en RDC : plus de 72 000 cas suspects en 2026, avec plus de 1 000 cas par semaine depuis plusieurs semaines, bien au-dessus du seuil d'alerte.",
    "details": [
     "Du 1er janvier au 13 décembre : 72 093 cas suspects, dont 7 408 confirmés en laboratoire, et 1 779 décès dans 225 zones de santé de 20 des 26 provinces ; semaine du 23 au 29 novembre : 1 380 nouveaux cas suspects, dont près de 58 % dans cinq provinces endémiques (Nations unies, 24/12/2026) ; la tendance baisse depuis le pic de la semaine 38, mais la transmission persiste",
+    "Les enfants paient un lourd tribut : 16 614 cas suspects et 383 décès chez les moins de 17 ans entre le 1er janvier et le 29 novembre 2026 (OMS, 24/12/2026)",
     "Sud-Kivu en semaine 50 : 402 cas suspects et 5 décès, soit 12 cas de plus que la semaine 49 ; cumul 2026 de la province : 20 718 cas suspects et 342 décès dans 31 de ses 34 zones de santé (autorités sanitaires provinciales, 12/2026)",
     "Foyers récents : 62 cas dont 12 décès dans le territoire de Dekese (Kasaï), épidémie confirmée par l'INRB (Actualite.cd, 13/12/2026) ; 6 cas dont 1 décès en trois jours à Kasumbalesa et Sakania (Haut-Katanga), à la frontière zambienne (Radio Okapi, 17/12/2026) ; campagne synchronisée de vaccination orale Kinshasa-Brazzaville du 24 au 28 novembre",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
@@ -95,7 +95,7 @@
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "Nations unies et OMS en RDC, communiqué « RDC : face à la persistance du choléra… » du 24/12/2026 (Afreeque, 12/2026) ; Division provinciale de la santé du Sud-Kivu, semaine 50 (Outbreak News Today, 12/2026) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga)",
+   "source": "Nations unies et OMS en RDC, communiqué « RDC : face à la persistance du choléra… » du 24/12/2026 (Afreeque, 12/2026) ; Division provinciale de la santé du Sud-Kivu, semaine 50 (Outbreak News Today, 12/2026) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga) ; Actualite.cd du 25/12/2026 (enfants)",
    "pictogramme": "goutte"
   },
   {
