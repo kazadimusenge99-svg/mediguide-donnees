@@ -1,26 +1,26 @@
 {
- "dateActualites": "29 décembre 2026",
- "dateIsoActualites": "2026-12-29",
+ "dateActualites": "30 décembre 2026",
+ "dateIsoActualites": "2026-12-30",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · ROUTES DES FÊTES",
-   "titre": "Routes des fêtes",
-   "lieu": "Monde · Afrique · RDC",
-   "chiffre": "1,16 million de décès sur les routes en 2025 ; décès en hausse de 17 % dans la Région africaine de l'OMS entre 2011 et 2025 (OMS, 20/07/2026)",
-   "texte": "Entre Noël et le Nouvel An, les accidents de la circulation se multiplient : vitesse, alcool au volant, motos sans casque et véhicules surchargés. Selon les dernières estimations de l'OMS, la mortalité routière recule dans le monde, mais l'Afrique est la seule région où le nombre de décès a nettement augmenté.",
+   "etiquette": "SUJET DU JOUR · BILAN DE L'OMS",
+   "titre": "Vaccins : le rattrapage",
+   "lieu": "Monde · 36 pays · Afrique",
+   "chiffre": "159 millions de doses de rattrapage administrées à environ 21 millions d'enfants de 12 à 59 mois dans 36 pays (OMS et UNICEF, rapport final du Big Catch-Up, 12/2026)",
+   "texte": "L'OMS, l'UNICEF et Gavi dressent le bilan final du « Big Catch-Up », la plus grande opération de rattrapage vaccinal jamais menée pour les enfants privés de vaccins pendant la pandémie de COVID-19. Le 16 décembre, le directeur général de l'OMS a annoncé que la couverture vaccinale mondiale était presque revenue à son niveau d'avant la pandémie, mais des millions d'enfants restent « zéro dose ».",
    "details": [
-    "Les estimations mondiales publiées par l'OMS le 20 juillet 2026 font état d'environ 1,16 million de décès dus aux accidents de la route en 2025 ; le taux de mortalité routière a baissé de 21 % entre 2011 et 2025 malgré plus d'un milliard de véhicules supplémentaires, mais les décès ont augmenté de 17 % dans la Région africaine sur la même période ; plus de 90 % des décès surviennent dans les pays à revenu faible ou intermédiaire",
-    "Les accidents de la route sont la première cause de décès des enfants et des jeunes de 5 à 29 ans ; les usagers vulnérables (piétons, cyclistes, motocyclistes) représentent plus de la moitié des décès, et les motocyclistes près d'un décès sur trois dans le monde ; en RDC, les autorités appellent à la prudence pendant les fêtes après plusieurs accidents mortels, dont celui de la RN1 à Mont-Ngafula (Kinshasa) le 22 décembre",
-    "Le risque d'accident augmente dès une faible alcoolémie et nettement à partir de 0,4 g/l ; la vitesse accroît à la fois la probabilité et la gravité de l'accident ; le casque bien attaché, la ceinture de sécurité et les dispositifs de retenue pour enfants réduisent fortement les décès et les traumatismes crâniens : les rappeler à chaque consultation, surtout aux taxis-motos",
-    "Aux urgences, devant un blessé de la route : bilan primaire ABCDE (arrêt des hémorragies externes par compression ou garrot, voies aériennes avec maintien du rachis cervical, oxygène, deux voies veineuses, Glasgow, pupilles et glycémie, prévention de l'hypothermie) et réévaluation permanente",
-    "Choc hémorragique : petits bolus de Ringer lactate (au maximum 1 litre avant le sang), transfusion précoce et acide tranexamique 1 g IV en 10 min dans les 3 heures, puis 1 g en 8 heures ; ceinture pelvienne si fracture du bassin suspectée ; chirurgie d'hémostase si le choc persiste",
-    "Préparer l'afflux de blessés des fêtes : triage, stock de sang, de solutés et d'antalgiques, équipes de garde renforcées ; rechercher systématiquement une alcoolisation ou un traumatisme crânien chez le blessé agité ou somnolent, et ne jamais attribuer un trouble de conscience à l'alcool seul"
+    "Selon le rapport final de l'OMS et de l'UNICEF, le Big Catch-Up a permis de livrer 236 millions de doses et d'administrer environ 159 millions de doses de rattrapage dans 36 pays, surtout en Afrique et en Asie, dont 125 millions de doses de pentavalent, de vaccin antipoliomyélitique et de vaccin contre la rougeole ; environ 21 millions d'enfants de 12 à 59 mois ont reçu au moins une dose de rattrapage",
+    "Au bilan intermédiaire d'avril 2026, sur 18,3 millions d'enfants rattrapés, 12,3 millions n'avaient jamais reçu aucun vaccin et 15 millions n'avaient jamais été vaccinés contre la rougeole ; ces 36 pays concentrent environ 60 % des enfants zéro dose du monde ; l'opération s'est achevée le 31 mars 2026",
+    "Les estimations OMS-UNICEF publiées le 15 juillet 2026 rappellent que 74 pays comptaient en 2025 plus d'enfants zéro dose qu'en 2019 ; l'OMS souligne que les décès par rougeole sont au plus bas, mais augmentent là où la couverture a reculé, et que 83 % des filles du monde vivent désormais dans un pays où la vaccination contre le VPH est systématique (16/12/2026)",
+    "Le rattrapage continue en routine : à chaque consultation, hospitalisation, CPN ou consultation de l'enfant malade, vérifier le carnet de l'enfant et de ses frères et sœurs ; un enfant sans carnet est considéré comme non vacciné ; rattraper sans recommencer le schéma (« une dose donnée est une dose comptée »), en respectant 4 semaines entre deux doses d'un même vaccin, et donner le même jour tous les vaccins dus",
+    "Ne pas différer la vaccination pour un rhume, une fièvre modérée, une diarrhée, une malnutrition, une prématurité ou un traitement antibiotique ; chez l'enfant malnutri ou hospitalisé, vacciner contre la rougeole dès 6 mois ; surveiller 15 à 30 minutes après l'injection avec de l'adrénaline à portée de main et notifier les MAPI graves",
+    "Recenser activement les enfants zéro dose avec les relais communautaires (stratégies avancées et mobiles), lutter contre la désinformation et notifier immédiatement tout cas de rougeole ou de paralysie flasque aiguë"
    ],
-   "couleur": "#BF360C",
-   "icone": "🏍️",
-   "pathologie": 96,
-   "source": "OMS, communiqué « Road deaths fall by 21% globally but stronger action is needed to save lives » et aide-mémoire « Traumatismes dus aux accidents de la circulation » du 20/07/2026 ; Vanguard, 07/2026 (Région africaine) ; ACP, 22/12/2026 (Kinshasa)",
-   "pictogramme": "patient"
+   "couleur": "#00695C",
+   "icone": "💉",
+   "pathologie": 166,
+   "source": "OMS et UNICEF, rapport « Delivering on immunization recovery: Big Catch-Up results, lessons and way forward », 12/2026 ; OMS, allocution du directeur général au point de presse de l'ACANU du 16/12/2026 ; OMS, UNICEF et Gavi, communiqué du 24/04/2026 ; OMS et UNICEF, estimations WUENIC du 15/07/2026",
+   "pictogramme": "seringue"
   },
   {
    "etiquette": "DANS LE MONDE · VACCINS",
@@ -63,19 +63,19 @@
    "titre": "Ebola : 14 032 cas",
    "lieu": "RDC · Ituri et Nord-Kivu épicentres",
    "chiffre": "14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons (Africa CDC, rapport de situation du 28/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés ; selon l'OMS, la transmission s'est arrêtée dans quatre provinces sans troubles mais se poursuit dans quatre provinces en proie à l'insécurité, dont l'Ituri et le Nord-Kivu.",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés et 7 000 décès ; la transmission se poursuit dans les provinces en proie à l'insécurité, et Beni (Nord-Kivu) est devenue le principal foyer actif.",
    "details": [
     "Rapport de situation n° 225 d'Africa CDC (28 décembre) : 14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons, l'immense majorité en RDC ; plus de 60 % des décès surviennent hors des centres de traitement ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés, suivi du Nord-Kivu avec près de 4 400 cas ; l'urgence de santé publique de portée internationale est maintenue",
-    "Tshopo : le 26 décembre, le ministre provincial de la Santé a confirmé des cas sur l'île de Kisanga, aux portes de Kisangani, après plus de 30 décès communautaires depuis fin novembre ; 11 cas suspects non isolés signalés à Kabondo (au 18 décembre) ; la province compte plus de 120 cas confirmés depuis fin juin",
-    "Kenya : fin de l'épidémie déclarée le 23 décembre, 42 jours après la sortie du dernier patient (9 cas dont 2 décès, tous liés à un cas importé de RDC) ; la surveillance aux frontières est maintenue au moins trois mois ; le Nigeria avait déclaré la fin de son épidémie importée le 7 décembre",
-    "Nord-Kivu : le Nord-Kivu a concentré près de 60 % des nouveaux cas du pays au cours des trois semaines précédant le 15 décembre ; à Beni, une structure de santé a été vandalisée après le décès d'un proche (ACP, 12/2026) et, à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026)",
+    "Beni : un troisième centre de traitement de 40 lits, dont la moitié pour les cas suspects, a ouvert le 29 décembre à Sose (ALIMA), alors que 91 % des lits du Nord-Kivu étaient occupés ; la zone de santé compte plus de 1 600 cas confirmés et plus de 700 décès communautaires, et 1 107 contacts n'avaient jamais été visités au 27 décembre en raison des réticences et des refus de suivi",
+    "Bilan du ministère de la Santé au 27 décembre : 14 001 cas confirmés et 7 066 décès ; Tshopo : cas confirmés sur l'île de Kisanga, aux portes de Kisangani (26 décembre) ; Kenya (23 décembre), Nigeria (7 décembre) et Ouganda (28 juillet) ont déclaré la fin de leurs épidémies importées, la surveillance aux frontières étant maintenue",
+    "Nord-Kivu : à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026) ; l'OMS appelle à une pause dans les combats, les structures de santé ayant été attaquées plus de 130 fois depuis mai",
     "Vaccins : aucun vaccin n'est encore homologué contre le virus Bundibugyo ; deux vaccins spécifiques sont en essai d'efficacité en RDC (essai TUMAINI) : ChAdOx1 BDBV (Oxford, Serum Institute of India) depuis le 30 novembre à Bunia, et le vaccin à ARN messager mRNA-1469 depuis le 8 décembre, l'essai évaluant aussi Ervebo ; premiers résultats attendus début 2027 ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants"
    ],
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Africa CDC, rapport de situation n° 225 du 28/12/2026 (Premium Times, 28/12/2026) ; ministère de la Santé de la RDC, bilan publié le 27/12/2026 (Xinhua, 27/12/2026) ; OMS Afrique, bulletin hebdomadaire du 24/12/2026 ; ministère de la Santé du Kenya, 23/12/2026 ; OMS, communiqué du 20/12/2026 (Nord-Kivu) ; Actualite.cd du 26/12/2026 et ACP du 21/12/2026 (Tshopo) ; CEPI, 08/12/2026",
+   "source": "Africa CDC, rapport de situation n° 225 du 28/12/2026 (allAfrica, 29/12/2026) ; ministère de la Santé de la RDC, bilan au 27/12/2026 (Al Jazeera, 12/2026) ; Actualite.cd et Bénin Web TV, 29/12/2026 (Beni) ; OMS, communiqué du 20/12/2026 et déclaration du directeur général (Democracy Now, 21/12/2026) ; Actualite.cd du 26/12/2026 (Tshopo) ; ministère de la Santé du Kenya, 23/12/2026 ; CEPI, 08/12/2026",
    "pictogramme": "virus"
   },
   {
