@@ -1,26 +1,25 @@
 {
- "dateActualites": "30 décembre 2026",
- "dateIsoActualites": "2026-12-30",
+ "dateActualites": "31 décembre 2026",
+ "dateIsoActualites": "2026-12-31",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · BILAN DE L'OMS",
-   "titre": "Vaccins : le rattrapage",
-   "lieu": "Monde · 36 pays · Afrique",
-   "chiffre": "159 millions de doses de rattrapage administrées à environ 21 millions d'enfants de 12 à 59 mois dans 36 pays (OMS et UNICEF, rapport final du Big Catch-Up, 12/2026)",
-   "texte": "L'OMS, l'UNICEF et Gavi dressent le bilan final du « Big Catch-Up », la plus grande opération de rattrapage vaccinal jamais menée pour les enfants privés de vaccins pendant la pandémie de COVID-19. Le 16 décembre, le directeur général de l'OMS a annoncé que la couverture vaccinale mondiale était presque revenue à son niveau d'avant la pandémie, mais des millions d'enfants restent « zéro dose ».",
+   "etiquette": "SUJET DU JOUR · RÉVEILLON ET ALCOOL",
+   "titre": "Réveillon : l'alcool",
+   "lieu": "Monde · Afrique · RDC",
+   "chiffre": "+1,4 unité d'alcool par jour pendant les fêtes, pic de consommation le soir du réveillon et pire « gueule de bois » le 1er janvier (BMC Research Notes, 22/12/2026) ; 2,6 millions de décès par an dans le monde dus à l'alcool (OMS, 2024)",
+   "texte": "Une étude britannique publiée le 22 décembre, portant sur plus de 14 000 adultes, confirme que la consommation d'alcool culmine entre Noël et le réveillon du Nouvel An. Ce soir, les services d'urgence doivent se préparer aux intoxications aiguës, aux traumatismes et aux violences liés à l'alcool.",
    "details": [
-    "Selon le rapport final de l'OMS et de l'UNICEF, le Big Catch-Up a permis de livrer 236 millions de doses et d'administrer environ 159 millions de doses de rattrapage dans 36 pays, surtout en Afrique et en Asie, dont 125 millions de doses de pentavalent, de vaccin antipoliomyélitique et de vaccin contre la rougeole ; environ 21 millions d'enfants de 12 à 59 mois ont reçu au moins une dose de rattrapage",
-    "Au bilan intermédiaire d'avril 2026, sur 18,3 millions d'enfants rattrapés, 12,3 millions n'avaient jamais reçu aucun vaccin et 15 millions n'avaient jamais été vaccinés contre la rougeole ; ces 36 pays concentrent environ 60 % des enfants zéro dose du monde ; l'opération s'est achevée le 31 mars 2026",
-    "Les estimations OMS-UNICEF publiées le 15 juillet 2026 rappellent que 74 pays comptaient en 2025 plus d'enfants zéro dose qu'en 2019 ; l'OMS souligne que les décès par rougeole sont au plus bas, mais augmentent là où la couverture a reculé, et que 83 % des filles du monde vivent désormais dans un pays où la vaccination contre le VPH est systématique (16/12/2026)",
-    "Le rattrapage continue en routine : à chaque consultation, hospitalisation, CPN ou consultation de l'enfant malade, vérifier le carnet de l'enfant et de ses frères et sœurs ; un enfant sans carnet est considéré comme non vacciné ; rattraper sans recommencer le schéma (« une dose donnée est une dose comptée »), en respectant 4 semaines entre deux doses d'un même vaccin, et donner le même jour tous les vaccins dus",
-    "Ne pas différer la vaccination pour un rhume, une fièvre modérée, une diarrhée, une malnutrition, une prématurité ou un traitement antibiotique ; chez l'enfant malnutri ou hospitalisé, vacciner contre la rougeole dès 6 mois ; surveiller 15 à 30 minutes après l'injection avec de l'adrénaline à portée de main et notifier les MAPI graves",
-    "Recenser activement les enfants zéro dose avec les relais communautaires (stratégies avancées et mobiles), lutter contre la désinformation et notifier immédiatement tout cas de rougeole ou de paralysie flasque aiguë"
+    "L'étude, menée par l'université de Bristol avec Bath, Birmingham, UCL et le Karolinska Institutet, a analysé 506 561 entrées du journal de 14 389 adultes utilisant l'application Drink Less entre 2017 et 2024 : ils buvaient en moyenne 6,21 unités par jour pendant les fêtes contre 4,77 le reste de l'année (+1,44 unité), avec un pic du 24 au 26 décembre puis le 31 décembre ; sommeil, humeur, productivité et clarté d'esprit étaient plus altérés le lendemain et s'amélioraient en janvier avec la baisse de la consommation (étude observationnelle chez des personnes souhaitant déjà réduire)",
+    "Selon l'OMS, l'alcool a causé environ 2,6 millions de décès dans le monde en 2019 (4,7 % de tous les décès), dont 2 millions chez les hommes ; la Région africaine a l'un des taux de mortalité attribuable à l'alcool les plus élevés, avec 52,2 décès pour 100 000 habitants ; l'alcool favorise accidents de la route, violences, noyades, cirrhose, cancers, tuberculose et VIH",
+    "Intoxication aiguë aux urgences : protéger les voies aériennes (position latérale de sécurité, risque d'inhalation), mesurer la glycémie et corriger une hypoglycémie en donnant la thiamine avant le glucose ; ne pas attribuer un trouble de conscience à l'ivresse sans avoir recherché un traumatisme crânien, une hypoglycémie, une infection ou une intoxication associée, notamment au méthanol (troubles visuels, acidose) avec les alcools artisanaux",
+    "Chez le buveur régulier hospitalisé, surveiller l'apparition d'un sevrage 6 à 24 h après le dernier verre (tremblements, sueurs, agitation) : diazépam selon les symptômes, thiamine 100 mg, hydratation et correction du potassium ; le delirium tremens (48 à 72 h) est une urgence",
+    "Profiter de chaque consultation pour dépister l'usage nocif (AUDIT-C) et proposer une intervention brève ; rappeler l'abstinence complète pendant la grossesse et l'interdiction de conduire après avoir bu"
    ],
-   "couleur": "#00695C",
-   "icone": "💉",
-   "pathologie": 166,
-   "source": "OMS et UNICEF, rapport « Delivering on immunization recovery: Big Catch-Up results, lessons and way forward », 12/2026 ; OMS, allocution du directeur général au point de presse de l'ACANU du 16/12/2026 ; OMS, UNICEF et Gavi, communiqué du 24/04/2026 ; OMS et UNICEF, estimations WUENIC du 15/07/2026",
-   "pictogramme": "seringue"
+   "couleur": "#4A148C",
+   "icone": "🍺",
+   "pathologie": 112,
+   "source": "Université de Bristol, communiqué du 22/12/2026 sur l'étude parue dans BMC Research Notes (ITV News, 21/12/2026 ; News-Medical, 22/12/2026) ; OMS, rapport mondial sur l'alcool, la santé et le traitement des troubles liés à l'usage de substances du 25/06/2024 et aide-mémoire « Alcool »",
+   "pictogramme": "psy"
   },
   {
    "etiquette": "DANS LE MONDE · VACCINS",
@@ -60,14 +59,14 @@
   },
   {
    "etiquette": "ALERTE · URGENCE INTERNATIONALE",
-   "titre": "Ebola : 14 032 cas",
+   "titre": "Ebola : 14 195 cas",
    "lieu": "RDC · Ituri et Nord-Kivu épicentres",
-   "chiffre": "14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons (Africa CDC, rapport de situation du 28/12/2026)",
-   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, a dépassé 14 000 cas confirmés et 7 000 décès ; la transmission se poursuit dans les provinces en proie à l'insécurité, et Beni (Nord-Kivu) est devenue le principal foyer actif.",
+   "chiffre": "14 195 cas confirmés et 7 184 décès (létalité 50,6 %) dans 8 provinces (INSP, bilan au 28/12/2026 ; ONU Info, 30/12/2026)",
+   "texte": "L'épidémie due au virus Bundibugyo, la plus importante de l'histoire de la RDC, approche 14 200 cas confirmés et dépasse 7 180 décès ; une nouvelle zone de santé, Kamango (Nord-Kivu), est touchée, et Beni reste le principal foyer actif.",
    "details": [
-    "Rapport de situation n° 225 d'Africa CDC (28 décembre) : 14 032 cas confirmés, 7 070 décès (létalité 50,4 %) et 3 972 guérisons, l'immense majorité en RDC ; plus de 60 % des décès surviennent hors des centres de traitement ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés, suivi du Nord-Kivu avec près de 4 400 cas ; l'urgence de santé publique de portée internationale est maintenue",
+    "Bilan national au 28 décembre : 14 195 cas confirmés et 7 184 décès dans 8 des 26 provinces, dont 55 nouveaux cas confirmés ce jour-là (18 en Ituri, 37 au Nord-Kivu) ; près de deux décès sur trois surviennent hors des centres de traitement ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés ; la zone de santé de Kamango (Nord-Kivu) est nouvellement touchée ; 297 agents de santé de première ligne ont été infectés depuis avril ; l'urgence de santé publique de portée internationale est maintenue",
     "Beni : un troisième centre de traitement de 40 lits, dont la moitié pour les cas suspects, a ouvert le 29 décembre à Sose (ALIMA), alors que 91 % des lits du Nord-Kivu étaient occupés ; la zone de santé compte plus de 1 600 cas confirmés et plus de 700 décès communautaires, et 1 107 contacts n'avaient jamais été visités au 27 décembre en raison des réticences et des refus de suivi",
-    "Bilan du ministère de la Santé au 27 décembre : 14 001 cas confirmés et 7 066 décès ; Tshopo : cas confirmés sur l'île de Kisanga, aux portes de Kisangani (26 décembre) ; Kenya (23 décembre), Nigeria (7 décembre) et Ouganda (28 juillet) ont déclaré la fin de leurs épidémies importées, la surveillance aux frontières étant maintenue",
+    "Selon l'OMS, quatre provinces, dont le Sud-Kivu et le Bas-Uélé, ont atteint 42 jours sans nouveau cas ; Tshopo : cas confirmés sur l'île de Kisanga, aux portes de Kisangani (26 décembre) ; plus de 3,2 millions de voyageurs ont été dépistés aux postes de contrôle du parc des Virunga (Actualite.cd, 30/12/2026) ; Kenya (23 décembre), Nigeria (7 décembre) et Ouganda (28 juillet) ont déclaré la fin de leurs épidémies importées",
     "Nord-Kivu : à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026) ; l'OMS appelle à une pause dans les combats, les structures de santé ayant été attaquées plus de 130 fois depuis mai",
     "Vaccins : aucun vaccin n'est encore homologué contre le virus Bundibugyo ; deux vaccins spécifiques sont en essai d'efficacité en RDC (essai TUMAINI) : ChAdOx1 BDBV (Oxford, Serum Institute of India) depuis le 30 novembre à Bunia, et le vaccin à ARN messager mRNA-1469 depuis le 8 décembre, l'essai évaluant aussi Ervebo ; premiers résultats attendus début 2027 ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants"
@@ -75,7 +74,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "Africa CDC, rapport de situation n° 225 du 28/12/2026 (allAfrica, 29/12/2026) ; ministère de la Santé de la RDC, bilan au 27/12/2026 (Al Jazeera, 12/2026) ; Actualite.cd et Bénin Web TV, 29/12/2026 (Beni) ; OMS, communiqué du 20/12/2026 et déclaration du directeur général (Democracy Now, 21/12/2026) ; Actualite.cd du 26/12/2026 (Tshopo) ; ministère de la Santé du Kenya, 23/12/2026 ; CEPI, 08/12/2026",
+   "source": "INSP, bulletin au 28/12/2026 (Demócrata, 30/12/2026) ; ONU Info, « RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts », 30/12/2026 ; ministère de la Santé de la RDC, bilan au 27/12/2026 (Al Jazeera, 27/12/2026) ; Actualite.cd et Bénin Web TV, 29/12/2026 (Beni) ; Actualite.cd du 30/12/2026 (Virunga) ; OMS, communiqué du 20/12/2026 ; Actualite.cd du 26/12/2026 (Tshopo) ; CEPI, 08/12/2026",
    "pictogramme": "virus"
   },
   {
@@ -87,15 +86,15 @@
    "details": [
     "Du 1er janvier au 13 décembre : 72 093 cas suspects, dont 7 408 confirmés en laboratoire, et 1 779 décès dans 225 zones de santé de 20 des 26 provinces ; semaine du 23 au 29 novembre : 1 380 nouveaux cas suspects, dont près de 58 % dans cinq provinces endémiques (Nations unies, 24/12/2026) ; la tendance baisse depuis le pic de la semaine 38, mais la transmission persiste",
     "Les enfants paient un lourd tribut : 16 614 cas suspects et 383 décès chez les moins de 17 ans entre le 1er janvier et le 29 novembre 2026 (OMS, 24/12/2026)",
-    "Sud-Kivu en semaine 50 : 402 cas suspects et 5 décès, soit 12 cas de plus que la semaine 49 ; cumul 2026 de la province : 20 718 cas suspects et 342 décès dans 31 de ses 34 zones de santé (autorités sanitaires provinciales, 12/2026)",
     "Foyers récents : 62 cas dont 12 décès dans le territoire de Dekese (Kasaï), épidémie confirmée par l'INRB (Actualite.cd, 13/12/2026) ; 6 cas dont 1 décès en trois jours à Kasumbalesa et Sakania (Haut-Katanga), à la frontière zambienne (Radio Okapi, 17/12/2026) ; campagne synchronisée de vaccination orale Kinshasa-Brazzaville du 24 au 28 novembre",
+    "Pays voisin : le Burundi signale une recrudescence du choléra à Bujumbura, avec des cas confirmés dans les quartiers de Kinama et Gihosha et 2 855 cas dans 13 districts sanitaires du 1er janvier au 3 novembre 2026 (OMS) ; vigilance renforcée au Sud-Kivu, à la frontière",
     "Réhydratation précoce (SRO ; Ringer lactate si déshydratation sévère), azithromycine ou doxycycline dans les formes sévères, zinc chez l'enfant",
     "Chloration de l'eau, désinfection des selles et vomissements (solutions chlorées 0,05 % et 0,5 %), notification immédiate de tout cas suspect"
    ],
    "couleur": "#0277BD",
    "icone": "💧",
    "pathologie": 19,
-   "source": "Nations unies et OMS en RDC, communiqué « RDC : face à la persistance du choléra… » du 24/12/2026 (Afreeque, 12/2026) ; Division provinciale de la santé du Sud-Kivu, semaine 50 (Outbreak News Today, 12/2026) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga) ; Actualite.cd du 25/12/2026 (enfants)",
+   "source": "Nations unies et OMS en RDC, communiqué « RDC : face à la persistance du choléra… » du 24/12/2026 (Afreeque, 12/2026) ; Division provinciale de la santé du Sud-Kivu, semaine 50 (Outbreak News Today, 12/2026) ; Actualite.cd du 13/12/2026 (Dekese) ; Radio Okapi du 17/12/2026 (Haut-Katanga) ; Actualite.cd du 25/12/2026 (enfants) ; UNICEF Burundi, 01/12/2026, et OMS (MesVaccins.net, 11/2026) pour le Burundi",
    "pictogramme": "goutte"
   },
   {
