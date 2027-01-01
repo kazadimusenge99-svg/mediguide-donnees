@@ -1,25 +1,25 @@
 {
- "dateActualites": "31 décembre 2026",
- "dateIsoActualites": "2026-12-31",
+ "dateActualites": "1er janvier 2027",
+ "dateIsoActualites": "2027-01-01",
  "actualites": [
   {
-   "etiquette": "SUJET DU JOUR · RÉVEILLON ET ALCOOL",
-   "titre": "Réveillon : l'alcool",
+   "etiquette": "SUJET DU JOUR · RÉSOLUTION DU NOUVEL AN",
+   "titre": "Tabac : arrêter en 2027",
    "lieu": "Monde · Afrique · RDC",
-   "chiffre": "+1,4 unité d'alcool par jour pendant les fêtes, pic de consommation le soir du réveillon et pire « gueule de bois » le 1er janvier (BMC Research Notes, 22/12/2026) ; 2,6 millions de décès par an dans le monde dus à l'alcool (OMS, 2024)",
-   "texte": "Une étude britannique publiée le 22 décembre, portant sur plus de 14 000 adultes, confirme que la consommation d'alcool culmine entre Noël et le réveillon du Nouvel An. Ce soir, les services d'urgence doivent se préparer aux intoxications aiguës, aux traumatismes et aux violences liés à l'alcool.",
+   "chiffre": "Plus de 7 millions de décès par an dus au tabac (OMS, aide-mémoire 2026) ; 1,2 milliard de consommateurs en 2024, dont environ 80 % dans les pays à revenu faible ou intermédiaire (OMS, rapport sur les tendances du 06/10/2025)",
+   "texte": "Le 1er janvier est le jour des bonnes résolutions, et arrêter de fumer est l'une des plus fréquentes : c'est le moment de proposer à chaque fumeur une aide concrète. Depuis 2024, l'OMS recommande quatre médicaments et un conseil bref systématique par les soignants.",
    "details": [
-    "L'étude, menée par l'université de Bristol avec Bath, Birmingham, UCL et le Karolinska Institutet, a analysé 506 561 entrées du journal de 14 389 adultes utilisant l'application Drink Less entre 2017 et 2024 : ils buvaient en moyenne 6,21 unités par jour pendant les fêtes contre 4,77 le reste de l'année (+1,44 unité), avec un pic du 24 au 26 décembre puis le 31 décembre ; sommeil, humeur, productivité et clarté d'esprit étaient plus altérés le lendemain et s'amélioraient en janvier avec la baisse de la consommation (étude observationnelle chez des personnes souhaitant déjà réduire)",
-    "Selon l'OMS, l'alcool a causé environ 2,6 millions de décès dans le monde en 2019 (4,7 % de tous les décès), dont 2 millions chez les hommes ; la Région africaine a l'un des taux de mortalité attribuable à l'alcool les plus élevés, avec 52,2 décès pour 100 000 habitants ; l'alcool favorise accidents de la route, violences, noyades, cirrhose, cancers, tuberculose et VIH",
-    "Intoxication aiguë aux urgences : protéger les voies aériennes (position latérale de sécurité, risque d'inhalation), mesurer la glycémie et corriger une hypoglycémie en donnant la thiamine avant le glucose ; ne pas attribuer un trouble de conscience à l'ivresse sans avoir recherché un traumatisme crânien, une hypoglycémie, une infection ou une intoxication associée, notamment au méthanol (troubles visuels, acidose) avec les alcools artisanaux",
-    "Chez le buveur régulier hospitalisé, surveiller l'apparition d'un sevrage 6 à 24 h après le dernier verre (tremblements, sueurs, agitation) : diazépam selon les symptômes, thiamine 100 mg, hydratation et correction du potassium ; le delirium tremens (48 à 72 h) est une urgence",
-    "Profiter de chaque consultation pour dépister l'usage nocif (AUDIT-C) et proposer une intervention brève ; rappeler l'abstinence complète pendant la grossesse et l'interdiction de conduire après avoir bu"
+    "Selon l'OMS, le tabac tue plus de 7 millions de personnes par an, et le tabagisme passif tue aussi des non-fumeurs ; environ 80 % des consommateurs vivent dans des pays à revenu faible ou intermédiaire ; le nombre de consommateurs est passé de 1,38 milliard en 2000 à 1,2 milliard en 2024 (rapport de l'OMS du 06/10/2025), mais l'industrie cible désormais les jeunes avec de nouveaux produits nicotiniques",
+    "Plus de 60 % des fumeurs interrogés dans les enquêtes mondiales disent vouloir arrêter, mais rares sont ceux qui reçoivent une aide : un conseil bref du soignant (30 secondes à 3 minutes) et un traitement multiplient les chances de réussite",
+    "La première ligne directrice clinique de l'OMS (02/07/2024) recommande la varénicline, les substituts nicotiniques, le bupropion et la cytisine, associés à un soutien comportemental (conseil individuel, de groupe, par téléphone ou SMS) ; elle ne recommande pas la cigarette électronique pour arrêter",
+    "En pratique : demander à chaque consultation « Fumez-vous ou utilisez-vous du tabac ? » et le noter dans le dossier, conseiller clairement l'arrêt, fixer une date d'arrêt dans les 2 semaines, prescrire un traitement si la dépendance est forte (1re cigarette dans les 30 minutes après le réveil) et revoir le patient dans les premières semaines ; en cas de rechute, ne pas culpabiliser et recommencer",
+    "Priorités : femme enceinte (soutien intensif, substituts nicotiniques si nécessaire), patients tuberculeux, diabétiques, hypertendus, cardiaques ou atteints de BPCO, chez qui l'arrêt apporte un bénéfice majeur ; rechercher aussi l'usage du tabac à chiquer ou à priser, de la chicha et du cannabis, et rappeler que les structures de santé doivent être sans tabac"
    ],
-   "couleur": "#4A148C",
-   "icone": "🍺",
-   "pathologie": 112,
-   "source": "Université de Bristol, communiqué du 22/12/2026 sur l'étude parue dans BMC Research Notes (ITV News, 21/12/2026 ; News-Medical, 22/12/2026) ; OMS, rapport mondial sur l'alcool, la santé et le traitement des troubles liés à l'usage de substances du 25/06/2024 et aide-mémoire « Alcool »",
-   "pictogramme": "psy"
+   "couleur": "#263238",
+   "icone": "🚭",
+   "pathologie": 197,
+   "source": "OMS, aide-mémoire « Tabac » (26/06/2026) ; OMS, rapport mondial sur les tendances de la prévalence du tabagisme du 06/10/2025 ; OMS, ligne directrice clinique pour le sevrage tabagique chez l'adulte du 02/07/2024",
+   "pictogramme": "poumons"
   },
   {
    "etiquette": "DANS LE MONDE · VACCINS",
@@ -41,12 +41,12 @@
   },
   {
    "etiquette": "DANS LE MONDE · SURVEILLANCE",
-   "titre": "MERS : 3 cas en Chine",
+   "titre": "MERS : cas en Chine",
    "lieu": "Chine · Urumqi (Xinjiang)",
-   "chiffre": "3 cas confirmés dont 1 décès, 367 contacts suivis sans cas secondaire ; génome identique à 99,87 % à un virus de dromadaire du Kazakhstan (OMS, déclaration du TAG-VE du 24/12/2026)",
-   "texte": "La Chine a signalé à l'OMS trois cas de coronavirus MERS à Urumqi, dont un décès, sans voyage ni contact connu avec des dromadaires ; le groupe consultatif de l'OMS sur l'évolution des virus a examiné les données le 23 décembre et aucun cas secondaire n'a été détecté parmi les 367 contacts.",
+   "chiffre": "3 cas confirmés dont 1 décès ; anticorps neutralisants chez un membre du foyer d'un patient, infection à confirmer (OMS, Disease Outbreak News du 31/12/2026)",
+   "texte": "La Chine a signalé à l'OMS trois cas de coronavirus MERS à Urumqi, dont un décès, sans voyage ni contact connu avec des dromadaires ; le 31 décembre, l'OMS a indiqué qu'un proche vivant avec l'un des patients, sans symptômes, présente des anticorps neutralisants, ce qui fait envisager une transmission interhumaine encore non établie.",
    "details": [
-    "Trois patients âgés de 54 à 83 ans, hospitalisés pour une pneumonie à partir du 30 novembre, confirmés MERS mi-décembre : un est décédé, un est guéri et le troisième s'améliore ; 367 contacts suivis, dont 124 contacts étroits (81 soignants), sans nouveau cas ; selon le TAG-VE (24/12/2026), un génome presque complet est identique à 99,87 % à une séquence issue d'un dromadaire du Kazakhstan, ce qui ne suffit pas à établir un lien épidémiologique ; la source reste inconnue et l'OMS ne recommande aucune restriction de voyage",
+    "Trois patients âgés de 54 à 83 ans, hospitalisés pour une pneumonie à partir du 30 novembre, confirmés MERS mi-décembre : un est décédé ; 367 contacts suivis, dont 124 contacts étroits ; le 31 décembre, l'OMS signale qu'un échantillon de sang d'un adulte du foyer d'un patient, asymptomatique et sans exposition animale ni voyage, est positif pour les anticorps neutralisants anti-MERS-CoV : des examens complémentaires sont en cours pour confirmer une infection supplémentaire et évaluer une transmission interhumaine ; un génome est identique à 99,87 % à une séquence issue d'un dromadaire du Kazakhstan, sans lien épidémiologique établi ; la source reste inconnue et l'OMS ne recommande aucune restriction de voyage",
     "Depuis 2012, plus de 2 600 cas confirmés et environ 36 % de décès ont été recensés dans le monde, surtout au Moyen-Orient ; le réservoir est le dromadaire, et la transmission interhumaine survient surtout dans les structures de soins",
     "Penser au MERS devant une infection respiratoire aiguë sévère chez une personne revenue d'un pays touché (péninsule Arabique ou zone concernée) dans les 14 jours, ou ayant eu un contact avec des dromadaires ou un cas : isolement, masque, précautions contact et gouttelettes, notification immédiate",
     "Il n'existe ni vaccin ni traitement spécifique : soins de soutien (oxygène si SpO₂ < 90 %, prise en charge du sepsis) ; l'hygiène des mains et le triage des patients qui toussent protègent les soignants"
@@ -54,7 +54,7 @@
    "couleur": "#37474F",
    "icone": "🐪",
    "pathologie": 91,
-   "source": "OMS, déclaration du TAG-VE sur le MERS-CoV du 24/12/2026 ; OMS, Disease Outbreak News du 20/12/2026 ; Al Jazeera, 21-22/12/2026 ; Deccan Herald, 23/12/2026",
+   "source": "OMS, Disease Outbreak News du 31/12/2026 (Geo TV et Health and Me, 01/01/2027) ; OMS, déclaration du TAG-VE sur le MERS-CoV du 24/12/2026 ; OMS, Disease Outbreak News du 20/12/2026",
    "pictogramme": "masque"
   },
   {
@@ -66,7 +66,7 @@
    "details": [
     "Bilan national au 28 décembre : 14 195 cas confirmés et 7 184 décès dans 8 des 26 provinces, dont 55 nouveaux cas confirmés ce jour-là (18 en Ituri, 37 au Nord-Kivu) ; près de deux décès sur trois surviennent hors des centres de traitement ; l'Ituri reste l'épicentre avec plus de 8 800 cas confirmés ; la zone de santé de Kamango (Nord-Kivu) est nouvellement touchée ; 297 agents de santé de première ligne ont été infectés depuis avril ; l'urgence de santé publique de portée internationale est maintenue",
     "Beni : un troisième centre de traitement de 40 lits, dont la moitié pour les cas suspects, a ouvert le 29 décembre à Sose (ALIMA), alors que 91 % des lits du Nord-Kivu étaient occupés ; la zone de santé compte plus de 1 600 cas confirmés et plus de 700 décès communautaires, et 1 107 contacts n'avaient jamais été visités au 27 décembre en raison des réticences et des refus de suivi",
-    "Selon l'OMS, quatre provinces, dont le Sud-Kivu et le Bas-Uélé, ont atteint 42 jours sans nouveau cas ; Tshopo : cas confirmés sur l'île de Kisanga, aux portes de Kisangani (26 décembre) ; plus de 3,2 millions de voyageurs ont été dépistés aux postes de contrôle du parc des Virunga (Actualite.cd, 30/12/2026) ; Kenya (23 décembre), Nigeria (7 décembre) et Ouganda (28 juillet) ont déclaré la fin de leurs épidémies importées",
+    "Selon l'OMS, quatre provinces, dont le Sud-Kivu et le Bas-Uélé, ont atteint 42 jours sans nouveau cas ; Haut-Uélé, troisième province la plus touchée : 621 cas confirmés et 260 décès au 30 décembre (rapport provincial n° 230) ; Tshopo : cas confirmés sur l'île de Kisanga, aux portes de Kisangani (26 décembre) ; plus de 3,2 millions de voyageurs ont été dépistés aux postes de contrôle du parc des Virunga (Actualite.cd, 30/12/2026) ; Kenya (23 décembre), Nigeria (7 décembre) et Ouganda (28 juillet) ont déclaré la fin de leurs épidémies importées",
     "Nord-Kivu : à Mabalako, des patients confirmés et environ 1 000 contacts à haut risque ont fui après des attaques armées (OMS, 20/12/2026) ; l'OMS appelle à une pause dans les combats, les structures de santé ayant été attaquées plus de 130 fois depuis mai",
     "Vaccins : aucun vaccin n'est encore homologué contre le virus Bundibugyo ; deux vaccins spécifiques sont en essai d'efficacité en RDC (essai TUMAINI) : ChAdOx1 BDBV (Oxford, Serum Institute of India) depuis le 30 novembre à Bunia, et le vaccin à ARN messager mRNA-1469 depuis le 8 décembre, l'essai évaluant aussi Ervebo ; premiers résultats attendus début 2027 ; soins de soutien précoces (réhydratation, correction électrolytique, antalgiques, traitement des infections associées), enterrements dignes et sécurisés, suivi des contacts pendant 21 jours",
     "Tout patient fébrile ayant eu un contact avec un cas, ou présentant des signes hémorragiques, une diarrhée ou des vomissements en zone touchée : isolement immédiat, EPI complet, alerte de l'équipe de riposte, TDR paludisme ; hygiène des mains et triage stricts pour protéger les soignants"
@@ -74,7 +74,7 @@
    "couleur": "#B71C1C",
    "icone": "🦠",
    "pathologie": 63,
-   "source": "INSP, bulletin au 28/12/2026 (Demócrata, 30/12/2026) ; ONU Info, « RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts », 30/12/2026 ; ministère de la Santé de la RDC, bilan au 27/12/2026 (Al Jazeera, 27/12/2026) ; Actualite.cd et Bénin Web TV, 29/12/2026 (Beni) ; Actualite.cd du 30/12/2026 (Virunga) ; OMS, communiqué du 20/12/2026 ; Actualite.cd du 26/12/2026 (Tshopo) ; CEPI, 08/12/2026",
+   "source": "INSP, bulletin au 28/12/2026 (Demócrata, 30/12/2026) ; ONU Info, « RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts », 30/12/2026 ; ministère de la Santé de la RDC, bilan au 27/12/2026 (Al Jazeera, 27/12/2026) ; Actualite.cd et Bénin Web TV, 29/12/2026 (Beni) ; Actualite.cd du 30/12/2026 (Virunga) ; rapport de situation du Haut-Uélé n° 230 au 30/12/2026 ; OMS, communiqué du 20/12/2026 ; Actualite.cd du 26/12/2026 (Tshopo) ; CEPI, 08/12/2026",
    "pictogramme": "virus"
   },
   {
